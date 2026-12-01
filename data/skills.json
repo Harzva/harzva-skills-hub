@@ -547,7 +547,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 5957,
+          "downloadCount": 5991,
           "contentType": "application/x-gtar"
         }
       ]
@@ -592,7 +592,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5766,
+          "downloadCount": 5801,
           "contentType": "application/x-gtar"
         }
       ]
@@ -637,7 +637,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5092,
+          "downloadCount": 5126,
           "contentType": "application/x-gtar"
         }
       ]
@@ -881,7 +881,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5476,
+          "downloadCount": 5510,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1229,7 +1229,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6008,
+          "downloadCount": 6044,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1576,7 +1576,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-29T11:56:50Z",
+    "pushedAt": "2026-11-30T13:40:26Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -1734,13 +1734,13 @@
       "name": "Python"
     },
     "pushedAt": "2026-06-18T14:22:07Z",
-    "updatedAt": "2026-11-02T09:06:21Z",
+    "updatedAt": "2026-12-01T00:47:29Z",
     "createdAt": "2026-06-18T12:35:39Z",
     "defaultBranchRef": {
       "name": "main"
     },
     "homepageUrl": "https://harzva.github.io/pami-skill-suites/",
-    "stargazerCount": 4,
+    "stargazerCount": 5,
     "forkCount": 0,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/pami-skill-suites",
@@ -1773,7 +1773,7 @@
           "name": "ieee-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
           "size": 92831483,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/zip"
         },
         {
