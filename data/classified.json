@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generatedAt": "2026-12-01T21:02:45.596900+00:00",
+    "generatedAt": "2026-12-03T02:15:39.125932+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 169,
-    "forks": 48,
+    "publicRepositories": 170,
+    "forks": 49,
     "pages": 36,
     "releases": 25,
     "skills": 56,
@@ -619,6 +619,161 @@
     ],
     "Pages and Live Demos": [
       {
+        "name": "learn-likecc",
+        "nameWithOwner": "Harzva/learn-likecc",
+        "url": "https://github.com/Harzva/learn-likecc",
+        "description": "Claude Code 源码逆向恢复项目 | Source Map 逆向 · 架构分析 · 可运行版本 | 1900+ 文件 · 51万行代码 · 12章节课程",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-02T21:48:11Z",
+        "updatedAt": "2026-11-15T16:07:43Z",
+        "createdAt": "2026-04-01T03:55:26Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 57,
+        "forkCount": 8,
+        "repositoryTopics": [
+          "agent-loop",
+          "ai-coding",
+          "anthropic",
+          "bun",
+          "claude-code",
+          "cli-tool",
+          "mcp-protocol",
+          "reverse-engineering",
+          "source-map",
+          "typescript"
+        ],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/learn-likecc/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "v1.0.2-likecode",
+          "tagName": "v1.0.2-likecode",
+          "url": "https://github.com/Harzva/learn-likecc/releases/tag/v1.0.2-likecode",
+          "publishedAt": "2026-04-07T12:27:48Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": []
+        }
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-02T11:47:31Z",
+        "updatedAt": "2026-11-12T09:19:57Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 7,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-release-hub",
+        "nameWithOwner": "Harzva/harzva-release-hub",
+        "url": "https://github.com/Harzva/harzva-release-hub",
+        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-01T21:22:46Z",
+        "updatedAt": "2026-11-12T12:26:19Z",
+        "createdAt": "2026-05-14T09:29:34Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-release-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-pages-hub",
+        "nameWithOwner": "Harzva/harzva-pages-hub",
+        "url": "https://github.com/Harzva/harzva-pages-hub",
+        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-01T21:08:08Z",
+        "updatedAt": "2026-11-12T12:15:33Z",
+        "createdAt": "2026-05-14T09:29:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "harzva-project-atlas",
         "nameWithOwner": "Harzva/harzva-project-atlas",
         "url": "https://github.com/Harzva/harzva-project-atlas",
@@ -677,161 +832,6 @@
         "pages": {
           "enabled": true,
           "url": "https://harzva.github.io/game-ddl/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "learn-likecc",
-        "nameWithOwner": "Harzva/learn-likecc",
-        "url": "https://github.com/Harzva/learn-likecc",
-        "description": "Claude Code 源码逆向恢复项目 | Source Map 逆向 · 架构分析 · 可运行版本 | 1900+ 文件 · 51万行代码 · 12章节课程",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-01T16:21:05Z",
-        "updatedAt": "2026-11-15T16:07:43Z",
-        "createdAt": "2026-04-01T03:55:26Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "",
-        "stargazerCount": 57,
-        "forkCount": 8,
-        "repositoryTopics": [
-          "agent-loop",
-          "ai-coding",
-          "anthropic",
-          "bun",
-          "claude-code",
-          "cli-tool",
-          "mcp-protocol",
-          "reverse-engineering",
-          "source-map",
-          "typescript"
-        ],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/learn-likecc/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "v1.0.2-likecode",
-          "tagName": "v1.0.2-likecode",
-          "url": "https://github.com/Harzva/learn-likecc/releases/tag/v1.0.2-likecode",
-          "publishedAt": "2026-04-07T12:27:48Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": []
-        }
-      },
-      {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-01T03:50:43Z",
-        "updatedAt": "2026-11-12T09:19:57Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 7,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-release-hub",
-        "nameWithOwner": "Harzva/harzva-release-hub",
-        "url": "https://github.com/Harzva/harzva-release-hub",
-        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-11-30T13:54:25Z",
-        "updatedAt": "2026-11-12T12:26:19Z",
-        "createdAt": "2026-05-14T09:29:34Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-release-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-pages-hub",
-        "nameWithOwner": "Harzva/harzva-pages-hub",
-        "url": "https://github.com/Harzva/harzva-pages-hub",
-        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-11-30T13:44:27Z",
-        "updatedAt": "2026-11-12T12:15:33Z",
-        "createdAt": "2026-05-14T09:29:39Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-pages-hub/",
           "status": null,
           "source": {
             "branch": "main",
@@ -942,7 +942,7 @@
               "name": "WeChat-Bot-3.2.0-macOS-arm64.zip",
               "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
               "size": 10248118,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/zip"
             }
           ]
@@ -2048,7 +2048,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-11-30T13:40:26Z",
+        "pushedAt": "2026-12-01T21:02:46Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2784,7 +2784,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 5801,
+              "downloadCount": 5838,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2832,7 +2832,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 5991,
+              "downloadCount": 6028,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2922,7 +2922,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5126,
+              "downloadCount": 5163,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3043,7 +3043,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6044,
+              "downloadCount": 6082,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3090,7 +3090,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5510,
+              "downloadCount": 5550,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3414,7 +3414,7 @@
               "name": "ieee-skills-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
               "size": 92831483,
-              "downloadCount": 9,
+              "downloadCount": 10,
               "contentType": "application/zip"
             },
             {
@@ -4536,16 +4536,18 @@
     ],
     "Forks": [
       {
-        "name": "Mika",
-        "nameWithOwner": "Harzva/Mika",
-        "url": "https://github.com/Harzva/Mika",
+        "name": "wemika",
+        "nameWithOwner": "Harzva/wemika",
+        "url": "https://github.com/Harzva/wemika",
         "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
         "isPrivate": false,
         "isArchived": false,
         "isFork": true,
-        "primaryLanguage": null,
-        "pushedAt": "2026-11-28T18:51:00Z",
-        "updatedAt": "2026-11-28T23:49:37Z",
+        "primaryLanguage": {
+          "name": "Kotlin"
+        },
+        "pushedAt": "2026-12-02T16:44:11Z",
+        "updatedAt": "2026-12-02T16:11:05Z",
         "createdAt": "2026-11-28T23:49:37Z",
         "defaultBranchRef": {
           "name": "main"
@@ -4554,7 +4556,32 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Mika",
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/wemika",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "WeChatBridge",
+        "nameWithOwner": "Harzva/WeChatBridge",
+        "url": "https://github.com/Harzva/WeChatBridge",
+        "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": true,
+        "primaryLanguage": null,
+        "pushedAt": "2026-12-01T22:24:01Z",
+        "updatedAt": "2026-12-01T22:22:37Z",
+        "createdAt": "2026-12-01T22:22:37Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://render.qmuse.pub/p/muse/2413870555736078/index.html",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/WeChatBridge",
         "pages": {
           "enabled": false
         },
@@ -5968,7 +5995,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 5991,
+      "downloadCount": 6028,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6004,7 +6031,7 @@
       "assetName": "ieee-skills-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
       "size": 92831483,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6076,7 +6103,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 5801,
+      "downloadCount": 5838,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6148,7 +6175,7 @@
       "assetName": "WeChat-Bot-3.2.0-macOS-arm64.zip",
       "assetUrl": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
       "size": 10248118,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
       "releaseName": "WeChat Bot v3.2.0 — AI 对话建流程、一句话改流程与多渠道泛化",
@@ -6742,7 +6769,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5126,
+      "downloadCount": 5163,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -6814,7 +6841,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6044,
+      "downloadCount": 6082,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -6886,7 +6913,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5510,
+      "downloadCount": 5550,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7125,7 +7152,7 @@
         "assetName": "WeChat-Bot-3.2.0-macOS-arm64.zip",
         "assetUrl": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
         "size": 10248118,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
         "releaseName": "WeChat Bot v3.2.0 — AI 对话建流程、一句话改流程与多渠道泛化",
@@ -7505,7 +7532,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 5801,
+        "downloadCount": 5838,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -7723,7 +7750,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 5991,
+        "downloadCount": 6028,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -7759,7 +7786,7 @@
         "assetName": "ieee-skills-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
         "size": 92831483,
-        "downloadCount": 9,
+        "downloadCount": 10,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -7833,7 +7860,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5510,
+        "downloadCount": 5550,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8177,7 +8204,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5126,
+        "downloadCount": 5163,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -8213,7 +8240,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6044,
+        "downloadCount": 6082,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8236,7 +8263,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-01T03:50:43Z",
+      "pushedAt": "2026-12-02T11:47:31Z",
       "updatedAt": "2026-11-12T09:19:57Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -8483,7 +8510,7 @@
             "name": "WeChat-Bot-3.2.0-macOS-arm64.zip",
             "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
             "size": 10248118,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/zip"
           }
         ]
@@ -9184,7 +9211,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-30T13:44:27Z",
+      "pushedAt": "2026-12-01T21:08:08Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -9252,7 +9279,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-30T13:54:25Z",
+      "pushedAt": "2026-12-01T21:22:46Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -9286,7 +9313,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-30T13:40:26Z",
+      "pushedAt": "2026-12-01T21:02:46Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -9437,7 +9464,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-01T16:21:05Z",
+      "pushedAt": "2026-12-02T21:48:11Z",
       "updatedAt": "2026-11-15T16:07:43Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -9704,7 +9731,7 @@
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           },
           {
@@ -9918,7 +9945,7 @@
             "name": "WeChat-Bot-3.2.0-macOS-arm64.zip",
             "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
             "size": 10248118,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/zip"
           }
         ]
@@ -10309,7 +10336,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 5991,
+            "downloadCount": 6028,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10354,7 +10381,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5801,
+            "downloadCount": 5838,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10399,7 +10426,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5126,
+            "downloadCount": 5163,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10658,7 +10685,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5510,
+            "downloadCount": 5550,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10748,7 +10775,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6044,
+            "downloadCount": 6082,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11038,7 +11065,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-01T16:21:05Z",
+      "pushedAt": "2026-12-02T21:48:11Z",
       "updatedAt": "2026-11-15T16:07:43Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11275,7 +11302,7 @@
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           },
           {
@@ -11902,7 +11929,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 5991,
+            "downloadCount": 6028,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11947,7 +11974,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5801,
+            "downloadCount": 5838,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11992,7 +12019,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5126,
+            "downloadCount": 5163,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12236,7 +12263,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5510,
+            "downloadCount": 5550,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12584,7 +12611,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6044,
+            "downloadCount": 6082,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12931,7 +12958,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-30T13:40:26Z",
+      "pushedAt": "2026-12-01T21:02:46Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -13128,7 +13155,7 @@
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           },
           {
@@ -14234,31 +14261,6 @@
       "latestRelease": null
     },
     {
-      "name": "Mika",
-      "nameWithOwner": "Harzva/Mika",
-      "url": "https://github.com/Harzva/Mika",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-      "isPrivate": false,
-      "isArchived": false,
-      "isFork": true,
-      "primaryLanguage": null,
-      "pushedAt": "2026-11-28T18:51:00Z",
-      "updatedAt": "2026-11-28T23:49:37Z",
-      "createdAt": "2026-11-28T23:49:37Z",
-      "defaultBranchRef": {
-        "name": "main"
-      },
-      "homepageUrl": "https://mikaphone.com",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "repositoryTopics": [],
-      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Mika",
-      "pages": {
-        "enabled": false
-      },
-      "latestRelease": null
-    },
-    {
       "name": "mmdetection",
       "nameWithOwner": "Harzva/mmdetection",
       "url": "https://github.com/Harzva/mmdetection",
@@ -14680,6 +14682,58 @@
       "forkCount": 0,
       "repositoryTopics": [],
       "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/vscode-remote-release",
+      "pages": {
+        "enabled": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "WeChatBridge",
+      "nameWithOwner": "Harzva/WeChatBridge",
+      "url": "https://github.com/Harzva/WeChatBridge",
+      "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": true,
+      "primaryLanguage": null,
+      "pushedAt": "2026-12-01T22:24:01Z",
+      "updatedAt": "2026-12-01T22:22:37Z",
+      "createdAt": "2026-12-01T22:22:37Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://render.qmuse.pub/p/muse/2413870555736078/index.html",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/WeChatBridge",
+      "pages": {
+        "enabled": false
+      },
+      "latestRelease": null
+    },
+    {
+      "name": "wemika",
+      "nameWithOwner": "Harzva/wemika",
+      "url": "https://github.com/Harzva/wemika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": true,
+      "primaryLanguage": {
+        "name": "Kotlin"
+      },
+      "pushedAt": "2026-12-02T16:44:11Z",
+      "updatedAt": "2026-12-02T16:11:05Z",
+      "createdAt": "2026-11-28T23:49:37Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://mikaphone.com",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/wemika",
       "pages": {
         "enabled": false
       },

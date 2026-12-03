@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-01T03:50:43Z",
+    "pushedAt": "2026-12-02T11:47:31Z",
     "updatedAt": "2026-11-12T09:19:57Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -480,7 +480,7 @@
           "name": "WeChat-Bot-3.2.0-macOS-arm64.zip",
           "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
           "size": 10248118,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/zip"
         }
       ]
@@ -1500,7 +1500,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 5991,
+          "downloadCount": 6028,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1545,7 +1545,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5801,
+          "downloadCount": 5838,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1590,7 +1590,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5126,
+          "downloadCount": 5163,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1966,7 +1966,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5510,
+          "downloadCount": 5550,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2314,7 +2314,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6044,
+          "downloadCount": 6082,
           "contentType": "application/x-gtar"
         }
       ]
@@ -3138,7 +3138,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-30T13:44:27Z",
+    "pushedAt": "2026-12-01T21:08:08Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3206,7 +3206,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-30T13:54:25Z",
+    "pushedAt": "2026-12-01T21:22:46Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3240,7 +3240,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-30T13:40:26Z",
+    "pushedAt": "2026-12-01T21:02:46Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3484,7 +3484,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-01T16:21:05Z",
+    "pushedAt": "2026-12-02T21:48:11Z",
     "updatedAt": "2026-11-15T16:07:43Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -4076,7 +4076,7 @@
           "name": "ieee-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
           "size": 92831483,
-          "downloadCount": 9,
+          "downloadCount": 10,
           "contentType": "application/zip"
         },
         {
@@ -5275,31 +5275,6 @@
     "latestRelease": null
   },
   {
-    "name": "Mika",
-    "nameWithOwner": "Harzva/Mika",
-    "url": "https://github.com/Harzva/Mika",
-    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-    "isPrivate": false,
-    "isArchived": false,
-    "isFork": true,
-    "primaryLanguage": null,
-    "pushedAt": "2026-11-28T18:51:00Z",
-    "updatedAt": "2026-11-28T23:49:37Z",
-    "createdAt": "2026-11-28T23:49:37Z",
-    "defaultBranchRef": {
-      "name": "main"
-    },
-    "homepageUrl": "https://mikaphone.com",
-    "stargazerCount": 0,
-    "forkCount": 0,
-    "repositoryTopics": [],
-    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Mika",
-    "pages": {
-      "enabled": false
-    },
-    "latestRelease": null
-  },
-  {
     "name": "mmdetection",
     "nameWithOwner": "Harzva/mmdetection",
     "url": "https://github.com/Harzva/mmdetection",
@@ -5721,6 +5696,58 @@
     "forkCount": 0,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/vscode-remote-release",
+    "pages": {
+      "enabled": false
+    },
+    "latestRelease": null
+  },
+  {
+    "name": "WeChatBridge",
+    "nameWithOwner": "Harzva/WeChatBridge",
+    "url": "https://github.com/Harzva/WeChatBridge",
+    "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": true,
+    "primaryLanguage": null,
+    "pushedAt": "2026-12-01T22:24:01Z",
+    "updatedAt": "2026-12-01T22:22:37Z",
+    "createdAt": "2026-12-01T22:22:37Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://render.qmuse.pub/p/muse/2413870555736078/index.html",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/WeChatBridge",
+    "pages": {
+      "enabled": false
+    },
+    "latestRelease": null
+  },
+  {
+    "name": "wemika",
+    "nameWithOwner": "Harzva/wemika",
+    "url": "https://github.com/Harzva/wemika",
+    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": true,
+    "primaryLanguage": {
+      "name": "Kotlin"
+    },
+    "pushedAt": "2026-12-02T16:44:11Z",
+    "updatedAt": "2026-12-02T16:11:05Z",
+    "createdAt": "2026-11-28T23:49:37Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://mikaphone.com",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/wemika",
     "pages": {
       "enabled": false
     },
