@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generatedAt": "2026-12-03T02:15:39.125932+00:00",
+    "generatedAt": "2026-12-04T04:16:53.752340+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 170,
+    "publicRepositories": 171,
     "forks": 49,
-    "pages": 36,
-    "releases": 25,
+    "pages": 37,
+    "releases": 26,
     "skills": 56,
-    "artifacts": 68,
+    "artifacts": 72,
     "privateOmitted": 13
   },
   "categories": {
@@ -629,14 +629,14 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-02T21:48:11Z",
-        "updatedAt": "2026-11-15T16:07:43Z",
+        "pushedAt": "2026-12-04T01:17:15Z",
+        "updatedAt": "2026-12-03T07:02:03Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
           "name": "main"
         },
         "homepageUrl": "",
-        "stargazerCount": 57,
+        "stargazerCount": 58,
         "forkCount": 8,
         "repositoryTopics": [
           "agent-loop",
@@ -682,14 +682,14 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-02T11:47:31Z",
-        "updatedAt": "2026-11-12T09:19:57Z",
+        "pushedAt": "2026-12-03T15:52:16Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
         "createdAt": "2026-05-12T09:49:47Z",
         "defaultBranchRef": {
           "name": "main"
         },
         "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 7,
+        "stargazerCount": 8,
         "forkCount": 0,
         "repositoryTopics": [],
         "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
@@ -706,176 +706,6 @@
         "latestRelease": null
       },
       {
-        "name": "harzva-release-hub",
-        "nameWithOwner": "Harzva/harzva-release-hub",
-        "url": "https://github.com/Harzva/harzva-release-hub",
-        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-01T21:22:46Z",
-        "updatedAt": "2026-11-12T12:26:19Z",
-        "createdAt": "2026-05-14T09:29:34Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-release-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-pages-hub",
-        "nameWithOwner": "Harzva/harzva-pages-hub",
-        "url": "https://github.com/Harzva/harzva-pages-hub",
-        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-01T21:08:08Z",
-        "updatedAt": "2026-11-12T12:15:33Z",
-        "createdAt": "2026-05-14T09:29:39Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-pages-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-project-atlas",
-        "nameWithOwner": "Harzva/harzva-project-atlas",
-        "url": "https://github.com/Harzva/harzva-project-atlas",
-        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-01T21:01:22Z",
-        "updatedAt": "2026-11-12T12:07:09Z",
-        "createdAt": "2026-05-14T09:27:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-project-atlas/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "game-ddl",
-        "nameWithOwner": "Harzva/game-ddl",
-        "url": "https://github.com/Harzva/game-ddl",
-        "description": "Game DDL topic family mirror with esports, game versions, and Steam upcoming releases",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-12-01T19:48:13Z",
-        "updatedAt": "2026-11-10T10:16:45Z",
-        "createdAt": "2026-06-19T08:47:36Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/game-ddl",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/game-ddl/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "Harzva.github.io",
-        "nameWithOwner": "Harzva/Harzva.github.io",
-        "url": "https://github.com/Harzva/Harzva.github.io",
-        "description": "Personal portfolio, papers, Agent projects, and article collections.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-11-28T05:24:28Z",
-        "updatedAt": "2026-10-29T07:27:16Z",
-        "createdAt": "2022-10-29T13:10:46Z",
-        "defaultBranchRef": {
-          "name": "master"
-        },
-        "homepageUrl": "https://harzva.github.io/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Harzva.github.io",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/",
-          "status": "built",
-          "source": {
-            "branch": "master",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "app-use",
         "nameWithOwner": "Harzva/app-use",
         "url": "https://github.com/Harzva/app-use",
@@ -886,7 +716,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-11-28T03:44:34Z",
+        "pushedAt": "2026-12-03T13:23:55Z",
         "updatedAt": "2026-11-19T06:53:54Z",
         "createdAt": "2026-11-17T02:42:14Z",
         "defaultBranchRef": {
@@ -947,6 +777,247 @@
             }
           ]
         }
+      },
+      {
+        "name": "harzva-release-hub",
+        "nameWithOwner": "Harzva/harzva-release-hub",
+        "url": "https://github.com/Harzva/harzva-release-hub",
+        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-03T02:32:25Z",
+        "updatedAt": "2026-11-12T12:26:19Z",
+        "createdAt": "2026-05-14T09:29:34Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-release-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-pages-hub",
+        "nameWithOwner": "Harzva/harzva-pages-hub",
+        "url": "https://github.com/Harzva/harzva-pages-hub",
+        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-03T02:21:46Z",
+        "updatedAt": "2026-11-12T12:15:33Z",
+        "createdAt": "2026-05-14T09:29:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-project-atlas",
+        "nameWithOwner": "Harzva/harzva-project-atlas",
+        "url": "https://github.com/Harzva/harzva-project-atlas",
+        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-03T02:14:15Z",
+        "updatedAt": "2026-11-12T12:07:09Z",
+        "createdAt": "2026-05-14T09:27:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-project-atlas/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "game-ddl",
+        "nameWithOwner": "Harzva/game-ddl",
+        "url": "https://github.com/Harzva/game-ddl",
+        "description": "Game DDL topic family mirror with esports, game versions, and Steam upcoming releases",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-01T19:48:13Z",
+        "updatedAt": "2026-11-10T10:16:45Z",
+        "createdAt": "2026-06-19T08:47:36Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/game-ddl",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/game-ddl/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "bot-studio",
+        "nameWithOwner": "Harzva/bot-studio",
+        "url": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-01T13:43:27Z",
+        "updatedAt": "2026-12-03T20:09:02Z",
+        "createdAt": "2026-10-18T02:04:10Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/bot-studio/",
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/bot-studio/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "Bot Studio 1.0.36",
+          "tagName": "v1.0.36",
+          "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+          "publishedAt": "2026-12-01T13:43:28Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "AUDIT-REPORT.md",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
+              "size": 1337,
+              "downloadCount": 0,
+              "contentType": "application/octet-stream"
+            },
+            {
+              "name": "Bot.Studio-1.0.36-arm64.dmg",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
+              "size": 400391575,
+              "downloadCount": 0,
+              "contentType": "application/x-apple-diskimage"
+            },
+            {
+              "name": "release-check.json",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
+              "size": 5712,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+              "size": 94,
+              "downloadCount": 1,
+              "contentType": "application/octet-stream"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Harzva.github.io",
+        "nameWithOwner": "Harzva/Harzva.github.io",
+        "url": "https://github.com/Harzva/Harzva.github.io",
+        "description": "Personal portfolio, papers, Agent projects, and article collections.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-11-28T05:24:28Z",
+        "updatedAt": "2026-10-29T07:27:16Z",
+        "createdAt": "2022-10-29T13:10:46Z",
+        "defaultBranchRef": {
+          "name": "master"
+        },
+        "homepageUrl": "https://harzva.github.io/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Harzva.github.io",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/",
+          "status": "built",
+          "source": {
+            "branch": "master",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
       },
       {
         "name": "AgenticResearchLab",
@@ -1541,7 +1612,7 @@
               "name": "gitmarket-android-experimental.apk",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
               "size": 15680751,
-              "downloadCount": 10,
+              "downloadCount": 11,
               "contentType": "application/vnd.android.package-archive"
             },
             {
@@ -1660,7 +1731,7 @@
               "name": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
               "url": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
               "size": 775571,
-              "downloadCount": 8,
+              "downloadCount": 9,
               "contentType": "application/gzip"
             },
             {
@@ -1858,7 +1929,7 @@
               "name": "Gemini-Antigravity.pbprofile",
               "url": "https://github.com/Harzva/macos-gemini-antigravity-split-proxy/releases/download/v1.0.0/Gemini-Antigravity.pbprofile",
               "size": 1425,
-              "downloadCount": 6,
+              "downloadCount": 7,
               "contentType": "application/octet-stream"
             }
           ]
@@ -2048,7 +2119,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-01T21:02:46Z",
+        "pushedAt": "2026-12-03T02:15:40Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2784,7 +2855,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 5838,
+              "downloadCount": 5852,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2832,7 +2903,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6028,
+              "downloadCount": 6044,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2922,7 +2993,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5163,
+              "downloadCount": 5177,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3043,7 +3114,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6082,
+              "downloadCount": 6097,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3090,7 +3161,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5550,
+              "downloadCount": 5564,
               "contentType": "application/x-gtar"
             }
           ]
@@ -5995,7 +6066,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6028,
+      "downloadCount": 6044,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6103,7 +6174,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 5838,
+      "downloadCount": 5852,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6182,6 +6253,24 @@
       "tagName": "v3.2.0",
       "releaseUrl": "https://github.com/Harzva/app-use/releases/tag/v3.2.0",
       "publishedAt": "2026-11-28T03:45:20Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio",
+      "repoName": "bot-studio",
+      "repoUrl": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "language": "JavaScript",
+      "assetName": "Bot.Studio-1.0.36-arm64.dmg",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
+      "size": 400391575,
+      "downloadCount": 0,
+      "kind": "macOS",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "Bot Studio 1.0.36",
+      "tagName": "v1.0.36",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+      "publishedAt": "2026-12-01T13:43:28Z",
       "isFork": false
     },
     {
@@ -6481,7 +6570,7 @@
       "assetName": "Gemini-Antigravity.pbprofile",
       "assetUrl": "https://github.com/Harzva/macos-gemini-antigravity-split-proxy/releases/download/v1.0.0/Gemini-Antigravity.pbprofile",
       "size": 1425,
-      "downloadCount": 6,
+      "downloadCount": 7,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "v1.0.0 · macOS 应用分流配置",
@@ -6499,7 +6588,7 @@
       "assetName": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
       "assetUrl": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
       "size": 775571,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
       "releaseName": "v0.6.6",
@@ -6524,6 +6613,60 @@
       "tagName": "v0.6.6",
       "releaseUrl": "https://github.com/Harzva/RepoAtlas/releases/tag/v0.6.6",
       "publishedAt": "2026-05-21T03:12:10Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio",
+      "repoName": "bot-studio",
+      "repoUrl": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "language": "JavaScript",
+      "assetName": "AUDIT-REPORT.md",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
+      "size": 1337,
+      "downloadCount": 0,
+      "kind": "Release Asset",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 1.0.36",
+      "tagName": "v1.0.36",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+      "publishedAt": "2026-12-01T13:43:28Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio",
+      "repoName": "bot-studio",
+      "repoUrl": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "language": "JavaScript",
+      "assetName": "release-check.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
+      "size": 5712,
+      "downloadCount": 0,
+      "kind": "Release Asset",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 1.0.36",
+      "tagName": "v1.0.36",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+      "publishedAt": "2026-12-01T13:43:28Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio",
+      "repoName": "bot-studio",
+      "repoUrl": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "language": "JavaScript",
+      "assetName": "SHA256SUMS",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+      "size": 94,
+      "downloadCount": 1,
+      "kind": "Release Asset",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 1.0.36",
+      "tagName": "v1.0.36",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+      "publishedAt": "2026-12-01T13:43:28Z",
       "isFork": false
     },
     {
@@ -6769,7 +6912,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5163,
+      "downloadCount": 5177,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -6841,7 +6984,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6082,
+      "downloadCount": 6097,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -6913,7 +7056,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5550,
+      "downloadCount": 5564,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -6931,7 +7074,7 @@
       "assetName": "gitmarket-android-experimental.apk",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
       "size": 15680751,
-      "downloadCount": 10,
+      "downloadCount": 11,
       "kind": "Android APK",
       "functionCategory": "Mobile Apps",
       "releaseName": "v0.3.8",
@@ -7024,7 +7167,7 @@
         "assetName": "gitmarket-android-experimental.apk",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
         "size": 15680751,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "kind": "Android APK",
         "functionCategory": "Mobile Apps",
         "releaseName": "v0.3.8",
@@ -7108,6 +7251,24 @@
     ],
     "Desktop Apps": [
       {
+        "repo": "Harzva/bot-studio",
+        "repoName": "bot-studio",
+        "repoUrl": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "language": "JavaScript",
+        "assetName": "Bot.Studio-1.0.36-arm64.dmg",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
+        "size": 400391575,
+        "downloadCount": 0,
+        "kind": "macOS",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "isFork": false
+      },
+      {
         "repo": "Harzva/app-use",
         "repoName": "app-use",
         "repoUrl": "https://github.com/Harzva/app-use",
@@ -7170,7 +7331,7 @@
         "assetName": "Gemini-Antigravity.pbprofile",
         "assetUrl": "https://github.com/Harzva/macos-gemini-antigravity-split-proxy/releases/download/v1.0.0/Gemini-Antigravity.pbprofile",
         "size": 1425,
-        "downloadCount": 6,
+        "downloadCount": 7,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "v1.0.0 · macOS 应用分流配置",
@@ -7476,7 +7637,7 @@
         "assetName": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
         "assetUrl": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
         "size": 775571,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
         "releaseName": "v0.6.6",
@@ -7532,7 +7693,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 5838,
+        "downloadCount": 5852,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -7750,7 +7911,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6028,
+        "downloadCount": 6044,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -7860,7 +8021,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5550,
+        "downloadCount": 5564,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7871,6 +8032,60 @@
       }
     ],
     "General Utilities": [
+      {
+        "repo": "Harzva/bot-studio",
+        "repoName": "bot-studio",
+        "repoUrl": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "language": "JavaScript",
+        "assetName": "AUDIT-REPORT.md",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
+        "size": 1337,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio",
+        "repoName": "bot-studio",
+        "repoUrl": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "language": "JavaScript",
+        "assetName": "release-check.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
+        "size": 5712,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio",
+        "repoName": "bot-studio",
+        "repoUrl": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "language": "JavaScript",
+        "assetName": "SHA256SUMS",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+        "size": 94,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "isFork": false
+      },
       {
         "repo": "Harzva/bot-studio-plugins",
         "repoName": "bot-studio-plugins",
@@ -8204,7 +8419,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5163,
+        "downloadCount": 5177,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -8240,7 +8455,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6082,
+        "downloadCount": 6097,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8263,14 +8478,14 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-02T11:47:31Z",
-      "updatedAt": "2026-11-12T09:19:57Z",
+      "pushedAt": "2026-12-03T15:52:16Z",
+      "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
         "name": "main"
       },
       "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-      "stargazerCount": 7,
+      "stargazerCount": 8,
       "forkCount": 0,
       "repositoryTopics": [],
       "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
@@ -8454,7 +8669,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-28T03:44:34Z",
+      "pushedAt": "2026-12-03T13:23:55Z",
       "updatedAt": "2026-11-19T06:53:54Z",
       "createdAt": "2026-11-17T02:42:14Z",
       "defaultBranchRef": {
@@ -8673,6 +8888,77 @@
         "httpsEnforced": true
       },
       "latestRelease": null
+    },
+    {
+      "name": "bot-studio",
+      "nameWithOwner": "Harzva/bot-studio",
+      "url": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "JavaScript"
+      },
+      "pushedAt": "2026-12-01T13:43:27Z",
+      "updatedAt": "2026-12-03T20:09:02Z",
+      "createdAt": "2026-10-18T02:04:10Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/bot-studio/",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "repositoryTopics": [],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/bot-studio/",
+        "status": null,
+        "source": {
+          "branch": "main",
+          "path": "/"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": {
+        "name": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "prerelease": false,
+        "draft": false,
+        "assets": [
+          {
+            "name": "AUDIT-REPORT.md",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
+            "size": 1337,
+            "downloadCount": 0,
+            "contentType": "application/octet-stream"
+          },
+          {
+            "name": "Bot.Studio-1.0.36-arm64.dmg",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
+            "size": 400391575,
+            "downloadCount": 0,
+            "contentType": "application/x-apple-diskimage"
+          },
+          {
+            "name": "release-check.json",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
+            "size": 5712,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+            "size": 94,
+            "downloadCount": 1,
+            "contentType": "application/octet-stream"
+          }
+        ]
+      }
     },
     {
       "name": "CampusAgent-QA",
@@ -9081,7 +9367,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -9211,7 +9497,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-01T21:08:08Z",
+      "pushedAt": "2026-12-03T02:21:46Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -9245,7 +9531,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-01T21:01:22Z",
+      "pushedAt": "2026-12-03T02:14:15Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -9279,7 +9565,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-01T21:22:46Z",
+      "pushedAt": "2026-12-03T02:32:25Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -9313,7 +9599,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-01T21:02:46Z",
+      "pushedAt": "2026-12-03T02:15:40Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -9464,14 +9750,14 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-02T21:48:11Z",
-      "updatedAt": "2026-11-15T16:07:43Z",
+      "pushedAt": "2026-12-04T01:17:15Z",
+      "updatedAt": "2026-12-03T07:02:03Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
         "name": "main"
       },
       "homepageUrl": "",
-      "stargazerCount": 57,
+      "stargazerCount": 58,
       "forkCount": 8,
       "repositoryTopics": [
         "agent-loop",
@@ -9795,7 +10081,7 @@
             "name": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
             "url": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
             "size": 775571,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/gzip"
           },
           {
@@ -9889,7 +10175,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-11-28T03:44:34Z",
+      "pushedAt": "2026-12-03T13:23:55Z",
       "updatedAt": "2026-11-19T06:53:54Z",
       "createdAt": "2026-11-17T02:42:14Z",
       "defaultBranchRef": {
@@ -10065,6 +10351,77 @@
             "url": "https://github.com/Harzva/awesome-bot/releases/download/v0.5.0/SHA256SUMS",
             "size": 888,
             "downloadCount": 3,
+            "contentType": "application/octet-stream"
+          }
+        ]
+      }
+    },
+    {
+      "name": "bot-studio",
+      "nameWithOwner": "Harzva/bot-studio",
+      "url": "https://github.com/Harzva/bot-studio",
+      "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "JavaScript"
+      },
+      "pushedAt": "2026-12-01T13:43:27Z",
+      "updatedAt": "2026-12-03T20:09:02Z",
+      "createdAt": "2026-10-18T02:04:10Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/bot-studio/",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "repositoryTopics": [],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/bot-studio/",
+        "status": null,
+        "source": {
+          "branch": "main",
+          "path": "/"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": {
+        "name": "Bot Studio 1.0.36",
+        "tagName": "v1.0.36",
+        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
+        "publishedAt": "2026-12-01T13:43:28Z",
+        "prerelease": false,
+        "draft": false,
+        "assets": [
+          {
+            "name": "AUDIT-REPORT.md",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
+            "size": 1337,
+            "downloadCount": 0,
+            "contentType": "application/octet-stream"
+          },
+          {
+            "name": "Bot.Studio-1.0.36-arm64.dmg",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
+            "size": 400391575,
+            "downloadCount": 0,
+            "contentType": "application/x-apple-diskimage"
+          },
+          {
+            "name": "release-check.json",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
+            "size": 5712,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+            "size": 94,
+            "downloadCount": 1,
             "contentType": "application/octet-stream"
           }
         ]
@@ -10336,7 +10693,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6028,
+            "downloadCount": 6044,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10381,7 +10738,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5838,
+            "downloadCount": 5852,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10426,7 +10783,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5163,
+            "downloadCount": 5177,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10685,7 +11042,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5550,
+            "downloadCount": 5564,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10775,7 +11132,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6082,
+            "downloadCount": 6097,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10964,7 +11321,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -11065,14 +11422,14 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-02T21:48:11Z",
-      "updatedAt": "2026-11-15T16:07:43Z",
+      "pushedAt": "2026-12-04T01:17:15Z",
+      "updatedAt": "2026-12-03T07:02:03Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
         "name": "main"
       },
       "homepageUrl": "",
-      "stargazerCount": 57,
+      "stargazerCount": 58,
       "forkCount": 8,
       "repositoryTopics": [
         "agent-loop",
@@ -11144,7 +11501,7 @@
             "name": "Gemini-Antigravity.pbprofile",
             "url": "https://github.com/Harzva/macos-gemini-antigravity-split-proxy/releases/download/v1.0.0/Gemini-Antigravity.pbprofile",
             "size": 1425,
-            "downloadCount": 6,
+            "downloadCount": 7,
             "contentType": "application/octet-stream"
           }
         ]
@@ -11366,7 +11723,7 @@
             "name": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
             "url": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
             "size": 775571,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/gzip"
           },
           {
@@ -11929,7 +12286,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6028,
+            "downloadCount": 6044,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11974,7 +12331,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5838,
+            "downloadCount": 5852,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12019,7 +12376,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5163,
+            "downloadCount": 5177,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12263,7 +12620,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5550,
+            "downloadCount": 5564,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12611,7 +12968,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6082,
+            "downloadCount": 6097,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12958,7 +13315,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-01T21:02:46Z",
+      "pushedAt": "2026-12-03T02:15:40Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
