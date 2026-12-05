@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-03T15:52:16Z",
+    "pushedAt": "2026-12-05T09:04:01Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -466,14 +466,14 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/SHA256SUMS.txt",
           "size": 198,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "text/plain; charset=utf-8"
         },
         {
           "name": "WeChat-Bot-3.2.0-macOS-arm64.dmg",
           "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.dmg",
           "size": 10579324,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-apple-diskimage"
         },
         {
@@ -734,7 +734,7 @@
     "primaryLanguage": {
       "name": "JavaScript"
     },
-    "pushedAt": "2026-12-01T13:43:27Z",
+    "pushedAt": "2026-12-05T01:07:36Z",
     "updatedAt": "2026-12-03T20:09:02Z",
     "createdAt": "2026-10-18T02:04:10Z",
     "defaultBranchRef": {
@@ -774,7 +774,7 @@
           "name": "Bot.Studio-1.0.36-arm64.dmg",
           "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
           "size": 400391575,
-          "downloadCount": 0,
+          "downloadCount": 2,
           "contentType": "application/x-apple-diskimage"
         },
         {
@@ -1571,7 +1571,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6044,
+          "downloadCount": 6081,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1616,7 +1616,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5852,
+          "downloadCount": 5888,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1661,7 +1661,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5177,
+          "downloadCount": 5213,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2037,7 +2037,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5564,
+          "downloadCount": 5600,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2385,7 +2385,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6097,
+          "downloadCount": 6133,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2989,7 +2989,7 @@
           "name": "gitmarket-android-experimental.apk",
           "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
           "size": 15680751,
-          "downloadCount": 11,
+          "downloadCount": 12,
           "contentType": "application/vnd.android.package-archive"
         },
         {
@@ -3209,7 +3209,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-03T02:21:46Z",
+    "pushedAt": "2026-12-04T04:20:07Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3243,7 +3243,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-03T02:14:15Z",
+    "pushedAt": "2026-12-04T04:15:56Z",
     "updatedAt": "2026-11-12T12:07:09Z",
     "createdAt": "2026-05-14T09:27:13Z",
     "defaultBranchRef": {
@@ -3277,7 +3277,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-03T02:32:25Z",
+    "pushedAt": "2026-12-04T04:28:48Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3311,7 +3311,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-03T02:15:40Z",
+    "pushedAt": "2026-12-04T04:16:54Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3555,14 +3555,14 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-04T01:17:15Z",
-    "updatedAt": "2026-12-03T07:02:03Z",
+    "pushedAt": "2026-12-05T08:10:11Z",
+    "updatedAt": "2026-12-05T11:06:31Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
       "name": "main"
     },
     "homepageUrl": "",
-    "stargazerCount": 58,
+    "stargazerCount": 59,
     "forkCount": 8,
     "repositoryTopics": [
       "agent-loop",
@@ -4258,6 +4258,40 @@
     "latestRelease": null
   },
   {
+    "name": "qwen4-35b-a3b-eval",
+    "nameWithOwner": "Harzva/qwen4-35b-a3b-eval",
+    "url": "https://github.com/Harzva/qwen4-35b-a3b-eval",
+    "description": "Full A100 evaluation archive, interactive sample explorer, MuJoCo rollouts, and raw logs for Qwen4-35B-A3B",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-04T09:40:58Z",
+    "updatedAt": "2026-12-04T09:41:02Z",
+    "createdAt": "2026-12-04T09:40:20Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/qwen4-35b-a3b-eval/",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/qwen4-35b-a3b-eval",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/qwen4-35b-a3b-eval/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "httpsEnforced": true
+    },
+    "latestRelease": null
+  },
+  {
     "name": "ReadmeShowcaseScreenshot-Skill",
     "nameWithOwner": "Harzva/ReadmeShowcaseScreenshot-Skill",
     "url": "https://github.com/Harzva/ReadmeShowcaseScreenshot-Skill",
@@ -4369,7 +4403,7 @@
           "name": "RepoAtlas-v0.6.6-windows-x64.exe",
           "url": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-windows-x64.exe",
           "size": 1945088,
-          "downloadCount": 9,
+          "downloadCount": 10,
           "contentType": "application/x-msdos-program"
         }
       ]
