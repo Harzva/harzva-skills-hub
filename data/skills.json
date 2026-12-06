@@ -111,42 +111,42 @@
           "name": "desktop-plugin-catalog-algorithm-lab.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
           "size": 18316,
-          "downloadCount": 13,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-botbar.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
           "size": 3658,
-          "downloadCount": 13,
+          "downloadCount": 28,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-mac-computer.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
           "size": 5310,
-          "downloadCount": 13,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-nas.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
           "size": 4844,
-          "downloadCount": 12,
+          "downloadCount": 27,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-openscreen.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
           "size": 2888,
-          "downloadCount": 12,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
           "size": 85612,
-          "downloadCount": 11,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
@@ -547,7 +547,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6081,
+          "downloadCount": 6105,
           "contentType": "application/x-gtar"
         }
       ]
@@ -592,7 +592,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5888,
+          "downloadCount": 5914,
           "contentType": "application/x-gtar"
         }
       ]
@@ -637,7 +637,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5213,
+          "downloadCount": 5237,
           "contentType": "application/x-gtar"
         }
       ]
@@ -881,7 +881,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5600,
+          "downloadCount": 5624,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1229,7 +1229,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6133,
+          "downloadCount": 6158,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1576,7 +1576,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-04T04:16:54Z",
+    "pushedAt": "2026-12-05T11:57:47Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {

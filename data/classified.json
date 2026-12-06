@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generatedAt": "2026-12-05T11:57:46.341754+00:00",
+    "generatedAt": "2026-12-06T11:54:06.287000+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 172,
+    "publicRepositories": 173,
     "forks": 49,
     "pages": 38,
     "releases": 26,
@@ -619,40 +619,6 @@
     ],
     "Pages and Live Demos": [
       {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-05T09:04:01Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -663,7 +629,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-05T08:10:11Z",
+        "pushedAt": "2026-12-06T07:55:32Z",
         "updatedAt": "2026-12-05T11:06:31Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -704,6 +670,142 @@
           "draft": false,
           "assets": []
         }
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-05T21:17:08Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-release-hub",
+        "nameWithOwner": "Harzva/harzva-release-hub",
+        "url": "https://github.com/Harzva/harzva-release-hub",
+        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-05T12:08:26Z",
+        "updatedAt": "2026-11-12T12:26:19Z",
+        "createdAt": "2026-05-14T09:29:34Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-release-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-pages-hub",
+        "nameWithOwner": "Harzva/harzva-pages-hub",
+        "url": "https://github.com/Harzva/harzva-pages-hub",
+        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-05T12:00:57Z",
+        "updatedAt": "2026-11-12T12:15:33Z",
+        "createdAt": "2026-05-14T09:29:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-project-atlas",
+        "nameWithOwner": "Harzva/harzva-project-atlas",
+        "url": "https://github.com/Harzva/harzva-project-atlas",
+        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-05T11:56:52Z",
+        "updatedAt": "2026-11-12T12:07:09Z",
+        "createdAt": "2026-05-14T09:27:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-project-atlas/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
       },
       {
         "name": "bot-studio",
@@ -802,108 +904,6 @@
           "enabled": true,
           "url": "https://harzva.github.io/qwen4-35b-a3b-eval/",
           "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-release-hub",
-        "nameWithOwner": "Harzva/harzva-release-hub",
-        "url": "https://github.com/Harzva/harzva-release-hub",
-        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-04T04:28:48Z",
-        "updatedAt": "2026-11-12T12:26:19Z",
-        "createdAt": "2026-05-14T09:29:34Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-release-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-pages-hub",
-        "nameWithOwner": "Harzva/harzva-pages-hub",
-        "url": "https://github.com/Harzva/harzva-pages-hub",
-        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-04T04:20:07Z",
-        "updatedAt": "2026-11-12T12:15:33Z",
-        "createdAt": "2026-05-14T09:29:39Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-pages-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-project-atlas",
-        "nameWithOwner": "Harzva/harzva-project-atlas",
-        "url": "https://github.com/Harzva/harzva-project-atlas",
-        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-04T04:15:56Z",
-        "updatedAt": "2026-11-12T12:07:09Z",
-        "createdAt": "2026-05-14T09:27:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-project-atlas/",
-          "status": null,
           "source": {
             "branch": "main",
             "path": "/"
@@ -1646,7 +1646,7 @@
               "name": "gitmarket-android-experimental.apk",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
               "size": 15680751,
-              "downloadCount": 12,
+              "downloadCount": 14,
               "contentType": "application/vnd.android.package-archive"
             },
             {
@@ -2153,7 +2153,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-04T04:16:54Z",
+        "pushedAt": "2026-12-05T11:57:47Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2211,42 +2211,42 @@
               "name": "desktop-plugin-catalog-algorithm-lab.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
               "size": 18316,
-              "downloadCount": 13,
+              "downloadCount": 27,
               "contentType": "application/json"
             },
             {
               "name": "desktop-plugin-catalog-botbar.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
               "size": 3658,
-              "downloadCount": 13,
+              "downloadCount": 28,
               "contentType": "application/json"
             },
             {
               "name": "desktop-plugin-catalog-mac-computer.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
               "size": 5310,
-              "downloadCount": 13,
+              "downloadCount": 27,
               "contentType": "application/json"
             },
             {
               "name": "desktop-plugin-catalog-nas.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
               "size": 4844,
-              "downloadCount": 12,
+              "downloadCount": 27,
               "contentType": "application/json"
             },
             {
               "name": "desktop-plugin-catalog-openscreen.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
               "size": 2888,
-              "downloadCount": 12,
+              "downloadCount": 26,
               "contentType": "application/json"
             },
             {
               "name": "desktop-plugin-catalog.json",
               "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
               "size": 85612,
-              "downloadCount": 11,
+              "downloadCount": 26,
               "contentType": "application/json"
             },
             {
@@ -2889,7 +2889,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 5888,
+              "downloadCount": 5914,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2937,7 +2937,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6081,
+              "downloadCount": 6105,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3027,7 +3027,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5213,
+              "downloadCount": 5237,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3148,7 +3148,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6133,
+              "downloadCount": 6158,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3195,7 +3195,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5600,
+              "downloadCount": 5624,
               "contentType": "application/x-gtar"
             }
           ]
@@ -4150,6 +4150,33 @@
       }
     ],
     "Apps and Interfaces": [
+      {
+        "name": "moti",
+        "nameWithOwner": "Harzva/moti",
+        "url": "https://github.com/Harzva/moti",
+        "description": "Moti — Mobile HTML Motion & Video Harness",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Dart"
+        },
+        "pushedAt": "2026-12-06T07:08:38Z",
+        "updatedAt": "2026-12-06T07:05:38Z",
+        "createdAt": "2026-12-06T00:55:52Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/moti",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": null
+      },
       {
         "name": "dsh-interview-workbench",
         "nameWithOwner": "Harzva/dsh-interview-workbench",
@@ -6100,7 +6127,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6081,
+      "downloadCount": 6105,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6208,7 +6235,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 5888,
+      "downloadCount": 5914,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6316,7 +6343,7 @@
       "assetName": "desktop-plugin-catalog-algorithm-lab.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
       "size": 18316,
-      "downloadCount": 13,
+      "downloadCount": 27,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6334,7 +6361,7 @@
       "assetName": "desktop-plugin-catalog-botbar.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
       "size": 3658,
-      "downloadCount": 13,
+      "downloadCount": 28,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6352,7 +6379,7 @@
       "assetName": "desktop-plugin-catalog-mac-computer.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
       "size": 5310,
-      "downloadCount": 13,
+      "downloadCount": 27,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6370,7 +6397,7 @@
       "assetName": "desktop-plugin-catalog-nas.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
       "size": 4844,
-      "downloadCount": 12,
+      "downloadCount": 27,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6388,7 +6415,7 @@
       "assetName": "desktop-plugin-catalog-openscreen.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
       "size": 2888,
-      "downloadCount": 12,
+      "downloadCount": 26,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6406,7 +6433,7 @@
       "assetName": "desktop-plugin-catalog.json",
       "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
       "size": 85612,
-      "downloadCount": 11,
+      "downloadCount": 26,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -6946,7 +6973,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5213,
+      "downloadCount": 5237,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7018,7 +7045,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6133,
+      "downloadCount": 6158,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7090,7 +7117,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5600,
+      "downloadCount": 5624,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7108,7 +7135,7 @@
       "assetName": "gitmarket-android-experimental.apk",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
       "size": 15680751,
-      "downloadCount": 12,
+      "downloadCount": 14,
       "kind": "Android APK",
       "functionCategory": "Mobile Apps",
       "releaseName": "v0.3.8",
@@ -7201,7 +7228,7 @@
         "assetName": "gitmarket-android-experimental.apk",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
         "size": 15680751,
-        "downloadCount": 12,
+        "downloadCount": 14,
         "kind": "Android APK",
         "functionCategory": "Mobile Apps",
         "releaseName": "v0.3.8",
@@ -7383,7 +7410,7 @@
         "assetName": "desktop-plugin-catalog-algorithm-lab.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
         "size": 18316,
-        "downloadCount": 13,
+        "downloadCount": 27,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7401,7 +7428,7 @@
         "assetName": "desktop-plugin-catalog-botbar.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
         "size": 3658,
-        "downloadCount": 13,
+        "downloadCount": 28,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7419,7 +7446,7 @@
         "assetName": "desktop-plugin-catalog-mac-computer.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
         "size": 5310,
-        "downloadCount": 13,
+        "downloadCount": 27,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7437,7 +7464,7 @@
         "assetName": "desktop-plugin-catalog-nas.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
         "size": 4844,
-        "downloadCount": 12,
+        "downloadCount": 27,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7455,7 +7482,7 @@
         "assetName": "desktop-plugin-catalog-openscreen.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
         "size": 2888,
-        "downloadCount": 12,
+        "downloadCount": 26,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7473,7 +7500,7 @@
         "assetName": "desktop-plugin-catalog.json",
         "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
         "size": 85612,
-        "downloadCount": 11,
+        "downloadCount": 26,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
@@ -7727,7 +7754,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 5888,
+        "downloadCount": 5914,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -7945,7 +7972,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6081,
+        "downloadCount": 6105,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8055,7 +8082,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5600,
+        "downloadCount": 5624,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8453,7 +8480,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5213,
+        "downloadCount": 5237,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -8489,7 +8516,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6133,
+        "downloadCount": 6158,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8512,7 +8539,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-05T09:04:01Z",
+      "pushedAt": "2026-12-05T21:17:08Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -9401,7 +9428,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 12,
+            "downloadCount": 14,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -9531,7 +9558,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-04T04:20:07Z",
+      "pushedAt": "2026-12-05T12:00:57Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -9565,7 +9592,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-04T04:15:56Z",
+      "pushedAt": "2026-12-05T11:56:52Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -9599,7 +9626,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-04T04:28:48Z",
+      "pushedAt": "2026-12-05T12:08:26Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -9633,7 +9660,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-04T04:16:54Z",
+      "pushedAt": "2026-12-05T11:57:47Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -9784,7 +9811,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-05T08:10:11Z",
+      "pushedAt": "2026-12-06T07:55:32Z",
       "updatedAt": "2026-12-05T11:06:31Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -10530,42 +10557,42 @@
             "name": "desktop-plugin-catalog-algorithm-lab.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
             "size": 18316,
-            "downloadCount": 13,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-botbar.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
             "size": 3658,
-            "downloadCount": 13,
+            "downloadCount": 28,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-mac-computer.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
             "size": 5310,
-            "downloadCount": 13,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-nas.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
             "size": 4844,
-            "downloadCount": 12,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-openscreen.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
             "size": 2888,
-            "downloadCount": 12,
+            "downloadCount": 26,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
             "size": 85612,
-            "downloadCount": 11,
+            "downloadCount": 26,
             "contentType": "application/json"
           },
           {
@@ -10761,7 +10788,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6081,
+            "downloadCount": 6105,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10806,7 +10833,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5888,
+            "downloadCount": 5914,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10851,7 +10878,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5213,
+            "downloadCount": 5237,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11110,7 +11137,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5600,
+            "downloadCount": 5624,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11200,7 +11227,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6133,
+            "downloadCount": 6158,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11389,7 +11416,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 12,
+            "downloadCount": 14,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -11490,7 +11517,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-05T08:10:11Z",
+      "pushedAt": "2026-12-06T07:55:32Z",
       "updatedAt": "2026-12-05T11:06:31Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11918,42 +11945,42 @@
             "name": "desktop-plugin-catalog-algorithm-lab.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
             "size": 18316,
-            "downloadCount": 13,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-botbar.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
             "size": 3658,
-            "downloadCount": 13,
+            "downloadCount": 28,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-mac-computer.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
             "size": 5310,
-            "downloadCount": 13,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-nas.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
             "size": 4844,
-            "downloadCount": 12,
+            "downloadCount": 27,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-openscreen.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
             "size": 2888,
-            "downloadCount": 12,
+            "downloadCount": 26,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog.json",
             "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
             "size": 85612,
-            "downloadCount": 11,
+            "downloadCount": 26,
             "contentType": "application/json"
           },
           {
@@ -12354,7 +12381,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6081,
+            "downloadCount": 6105,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12399,7 +12426,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5888,
+            "downloadCount": 5914,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12444,7 +12471,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5213,
+            "downloadCount": 5237,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12688,7 +12715,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5600,
+            "downloadCount": 5624,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13036,7 +13063,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6133,
+            "downloadCount": 6158,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13383,7 +13410,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-04T04:16:54Z",
+      "pushedAt": "2026-12-05T11:57:47Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
