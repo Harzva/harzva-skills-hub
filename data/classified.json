@@ -1,14 +1,14 @@
 {
   "summary": {
-    "generatedAt": "2026-12-06T11:54:06.287000+00:00",
+    "generatedAt": "2026-12-07T13:24:37.414709+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 173,
+    "publicRepositories": 174,
     "forks": 49,
-    "pages": 38,
-    "releases": 26,
-    "skills": 56,
-    "artifacts": 72,
+    "pages": 39,
+    "releases": 27,
+    "skills": 57,
+    "artifacts": 74,
     "privateOmitted": 13
   },
   "categories": {
@@ -619,6 +619,74 @@
     ],
     "Pages and Live Demos": [
       {
+        "name": "harzva-project-atlas",
+        "nameWithOwner": "Harzva/harzva-project-atlas",
+        "url": "https://github.com/Harzva/harzva-project-atlas",
+        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-07T13:22:34Z",
+        "updatedAt": "2026-11-12T12:07:09Z",
+        "createdAt": "2026-05-14T09:27:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-project-atlas/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-07T09:50:13Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -629,14 +697,14 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-06T07:55:32Z",
-        "updatedAt": "2026-12-05T11:06:31Z",
+        "pushedAt": "2026-12-07T08:42:14Z",
+        "updatedAt": "2026-12-07T08:10:42Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
           "name": "main"
         },
         "homepageUrl": "",
-        "stargazerCount": 59,
+        "stargazerCount": 60,
         "forkCount": 8,
         "repositoryTopics": [
           "agent-loop",
@@ -672,40 +740,6 @@
         }
       },
       {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-05T21:17:08Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "harzva-release-hub",
         "nameWithOwner": "Harzva/harzva-release-hub",
         "url": "https://github.com/Harzva/harzva-release-hub",
@@ -716,7 +750,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-05T12:08:26Z",
+        "pushedAt": "2026-12-06T12:05:42Z",
         "updatedAt": "2026-11-12T12:26:19Z",
         "createdAt": "2026-05-14T09:29:34Z",
         "defaultBranchRef": {
@@ -750,7 +784,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-05T12:00:57Z",
+        "pushedAt": "2026-12-06T11:58:02Z",
         "updatedAt": "2026-11-12T12:15:33Z",
         "createdAt": "2026-05-14T09:29:39Z",
         "defaultBranchRef": {
@@ -764,40 +798,6 @@
         "pages": {
           "enabled": true,
           "url": "https://harzva.github.io/harzva-pages-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-project-atlas",
-        "nameWithOwner": "Harzva/harzva-project-atlas",
-        "url": "https://github.com/Harzva/harzva-project-atlas",
-        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-05T11:56:52Z",
-        "updatedAt": "2026-11-12T12:07:09Z",
-        "createdAt": "2026-05-14T09:27:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-project-atlas/",
           "status": null,
           "source": {
             "branch": "main",
@@ -1646,7 +1646,7 @@
               "name": "gitmarket-android-experimental.apk",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
               "size": 15680751,
-              "downloadCount": 14,
+              "downloadCount": 16,
               "contentType": "application/vnd.android.package-archive"
             },
             {
@@ -2143,6 +2143,72 @@
     ],
     "Skills and Agent Workflows": [
       {
+        "name": "EdgeDeck",
+        "nameWithOwner": "Harzva/EdgeDeck",
+        "url": "https://github.com/Harzva/EdgeDeck",
+        "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Swift"
+        },
+        "pushedAt": "2026-12-07T10:28:58Z",
+        "updatedAt": "2026-12-06T17:59:07Z",
+        "createdAt": "2026-12-06T17:57:51Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/EdgeDeck/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [
+          "ai-agents",
+          "macos",
+          "macos-app",
+          "microshell",
+          "sidebar",
+          "swift",
+          "widgets",
+          "zero-compile"
+        ],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/EdgeDeck",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/EdgeDeck/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "EdgeDeck v0.4.0",
+          "tagName": "v0.4.0",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+          "publishedAt": "2026-12-06T17:59:39Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+              "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+              "size": 3716405,
+              "downloadCount": 1,
+              "contentType": "application/zip"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+              "size": 98,
+              "downloadCount": 1,
+              "contentType": "text/plain; charset=utf-8"
+            }
+          ]
+        }
+      },
+      {
         "name": "harzva-skills-hub",
         "nameWithOwner": "Harzva/harzva-skills-hub",
         "url": "https://github.com/Harzva/harzva-skills-hub",
@@ -2153,7 +2219,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-05T11:57:47Z",
+        "pushedAt": "2026-12-06T11:54:07Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2889,7 +2955,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 5914,
+              "downloadCount": 5948,
               "contentType": "application/x-gtar"
             }
           ]
@@ -2937,7 +3003,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6105,
+              "downloadCount": 6137,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3027,7 +3093,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5237,
+              "downloadCount": 5270,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3148,7 +3214,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6158,
+              "downloadCount": 6191,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3195,7 +3261,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5624,
+              "downloadCount": 5657,
               "contentType": "application/x-gtar"
             }
           ]
@@ -6127,7 +6193,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6105,
+      "downloadCount": 6137,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6235,7 +6301,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 5914,
+      "downloadCount": 5948,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6566,6 +6632,42 @@
       "tagName": "v0.3.1",
       "releaseUrl": "https://github.com/Harzva/dsh-desktop-capture/releases/tag/v0.3.1",
       "publishedAt": "2026-10-24T10:16:17Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/EdgeDeck",
+      "repoName": "EdgeDeck",
+      "repoUrl": "https://github.com/Harzva/EdgeDeck",
+      "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+      "language": "Swift",
+      "assetName": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+      "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+      "size": 3716405,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "EdgeDeck v0.4.0",
+      "tagName": "v0.4.0",
+      "releaseUrl": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-06T17:59:39Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/EdgeDeck",
+      "repoName": "EdgeDeck",
+      "repoUrl": "https://github.com/Harzva/EdgeDeck",
+      "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+      "language": "Swift",
+      "assetName": "SHA256SUMS.txt",
+      "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+      "size": 98,
+      "downloadCount": 1,
+      "kind": "Release Asset",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "EdgeDeck v0.4.0",
+      "tagName": "v0.4.0",
+      "releaseUrl": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+      "publishedAt": "2026-12-06T17:59:39Z",
       "isFork": false
     },
     {
@@ -6973,7 +7075,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5237,
+      "downloadCount": 5270,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7045,7 +7147,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6158,
+      "downloadCount": 6191,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7117,7 +7219,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5624,
+      "downloadCount": 5657,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7135,7 +7237,7 @@
       "assetName": "gitmarket-android-experimental.apk",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
       "size": 15680751,
-      "downloadCount": 14,
+      "downloadCount": 16,
       "kind": "Android APK",
       "functionCategory": "Mobile Apps",
       "releaseName": "v0.3.8",
@@ -7228,7 +7330,7 @@
         "assetName": "gitmarket-android-experimental.apk",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
         "size": 15680751,
-        "downloadCount": 14,
+        "downloadCount": 16,
         "kind": "Android APK",
         "functionCategory": "Mobile Apps",
         "releaseName": "v0.3.8",
@@ -7311,6 +7413,42 @@
       }
     ],
     "Desktop Apps": [
+      {
+        "repo": "Harzva/EdgeDeck",
+        "repoName": "EdgeDeck",
+        "repoUrl": "https://github.com/Harzva/EdgeDeck",
+        "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+        "language": "Swift",
+        "assetName": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+        "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+        "size": 3716405,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "EdgeDeck v0.4.0",
+        "tagName": "v0.4.0",
+        "releaseUrl": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-06T17:59:39Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/EdgeDeck",
+        "repoName": "EdgeDeck",
+        "repoUrl": "https://github.com/Harzva/EdgeDeck",
+        "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+        "language": "Swift",
+        "assetName": "SHA256SUMS.txt",
+        "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+        "size": 98,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "EdgeDeck v0.4.0",
+        "tagName": "v0.4.0",
+        "releaseUrl": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-06T17:59:39Z",
+        "isFork": false
+      },
       {
         "repo": "Harzva/bot-studio",
         "repoName": "bot-studio",
@@ -7754,7 +7892,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 5914,
+        "downloadCount": 5948,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -7972,7 +8110,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6105,
+        "downloadCount": 6137,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8082,7 +8220,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5624,
+        "downloadCount": 5657,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8480,7 +8618,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5237,
+        "downloadCount": 5270,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -8516,7 +8654,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6158,
+        "downloadCount": 6191,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8539,7 +8677,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-05T21:17:08Z",
+      "pushedAt": "2026-12-07T09:50:13Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -9317,6 +9455,72 @@
       "latestRelease": null
     },
     {
+      "name": "EdgeDeck",
+      "nameWithOwner": "Harzva/EdgeDeck",
+      "url": "https://github.com/Harzva/EdgeDeck",
+      "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Swift"
+      },
+      "pushedAt": "2026-12-07T10:28:58Z",
+      "updatedAt": "2026-12-06T17:59:07Z",
+      "createdAt": "2026-12-06T17:57:51Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/EdgeDeck/",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [
+        "ai-agents",
+        "macos",
+        "macos-app",
+        "microshell",
+        "sidebar",
+        "swift",
+        "widgets",
+        "zero-compile"
+      ],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/EdgeDeck",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/EdgeDeck/",
+        "status": "built",
+        "source": {
+          "branch": "main",
+          "path": "/docs"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": {
+        "name": "EdgeDeck v0.4.0",
+        "tagName": "v0.4.0",
+        "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-06T17:59:39Z",
+        "prerelease": false,
+        "draft": false,
+        "assets": [
+          {
+            "name": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "size": 3716405,
+            "downloadCount": 1,
+            "contentType": "application/zip"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+            "size": 98,
+            "downloadCount": 1,
+            "contentType": "text/plain; charset=utf-8"
+          }
+        ]
+      }
+    },
+    {
       "name": "everything-in-github",
       "nameWithOwner": "Harzva/everything-in-github",
       "url": "https://github.com/Harzva/everything-in-github",
@@ -9428,7 +9632,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 14,
+            "downloadCount": 16,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -9558,7 +9762,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-05T12:00:57Z",
+      "pushedAt": "2026-12-06T11:58:02Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -9592,7 +9796,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-05T11:56:52Z",
+      "pushedAt": "2026-12-07T13:22:34Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -9626,7 +9830,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-05T12:08:26Z",
+      "pushedAt": "2026-12-06T12:05:42Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -9660,7 +9864,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-05T11:57:47Z",
+      "pushedAt": "2026-12-06T11:54:07Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -9811,14 +10015,14 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-06T07:55:32Z",
-      "updatedAt": "2026-12-05T11:06:31Z",
+      "pushedAt": "2026-12-07T08:42:14Z",
+      "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
         "name": "main"
       },
       "homepageUrl": "",
-      "stargazerCount": 59,
+      "stargazerCount": 60,
       "forkCount": 8,
       "repositoryTopics": [
         "agent-loop",
@@ -10788,7 +10992,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6105,
+            "downloadCount": 6137,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10833,7 +11037,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5914,
+            "downloadCount": 5948,
             "contentType": "application/x-gtar"
           }
         ]
@@ -10878,7 +11082,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5237,
+            "downloadCount": 5270,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11137,7 +11341,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5624,
+            "downloadCount": 5657,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11227,7 +11431,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6158,
+            "downloadCount": 6191,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11329,6 +11533,72 @@
       }
     },
     {
+      "name": "EdgeDeck",
+      "nameWithOwner": "Harzva/EdgeDeck",
+      "url": "https://github.com/Harzva/EdgeDeck",
+      "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Swift"
+      },
+      "pushedAt": "2026-12-07T10:28:58Z",
+      "updatedAt": "2026-12-06T17:59:07Z",
+      "createdAt": "2026-12-06T17:57:51Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/EdgeDeck/",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [
+        "ai-agents",
+        "macos",
+        "macos-app",
+        "microshell",
+        "sidebar",
+        "swift",
+        "widgets",
+        "zero-compile"
+      ],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/EdgeDeck",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/EdgeDeck/",
+        "status": "built",
+        "source": {
+          "branch": "main",
+          "path": "/docs"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": {
+        "name": "EdgeDeck v0.4.0",
+        "tagName": "v0.4.0",
+        "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-06T17:59:39Z",
+        "prerelease": false,
+        "draft": false,
+        "assets": [
+          {
+            "name": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "size": 3716405,
+            "downloadCount": 1,
+            "contentType": "application/zip"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+            "size": 98,
+            "downloadCount": 1,
+            "contentType": "text/plain; charset=utf-8"
+          }
+        ]
+      }
+    },
+    {
       "name": "github-management-suite",
       "nameWithOwner": "Harzva/github-management-suite",
       "url": "https://github.com/Harzva/github-management-suite",
@@ -11416,7 +11686,7 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 14,
+            "downloadCount": 16,
             "contentType": "application/vnd.android.package-archive"
           },
           {
@@ -11517,14 +11787,14 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-06T07:55:32Z",
-      "updatedAt": "2026-12-05T11:06:31Z",
+      "pushedAt": "2026-12-07T08:42:14Z",
+      "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
         "name": "main"
       },
       "homepageUrl": "",
-      "stargazerCount": 59,
+      "stargazerCount": 60,
       "forkCount": 8,
       "repositoryTopics": [
         "agent-loop",
@@ -12381,7 +12651,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6105,
+            "downloadCount": 6137,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12426,7 +12696,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 5914,
+            "downloadCount": 5948,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12471,7 +12741,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5237,
+            "downloadCount": 5270,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12715,7 +12985,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5624,
+            "downloadCount": 5657,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13063,7 +13333,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6158,
+            "downloadCount": 6191,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13146,6 +13416,72 @@
         "enabled": false
       },
       "latestRelease": null
+    },
+    {
+      "name": "EdgeDeck",
+      "nameWithOwner": "Harzva/EdgeDeck",
+      "url": "https://github.com/Harzva/EdgeDeck",
+      "description": "Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem.",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Swift"
+      },
+      "pushedAt": "2026-12-07T10:28:58Z",
+      "updatedAt": "2026-12-06T17:59:07Z",
+      "createdAt": "2026-12-06T17:57:51Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/EdgeDeck/",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [
+        "ai-agents",
+        "macos",
+        "macos-app",
+        "microshell",
+        "sidebar",
+        "swift",
+        "widgets",
+        "zero-compile"
+      ],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/EdgeDeck",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/EdgeDeck/",
+        "status": "built",
+        "source": {
+          "branch": "main",
+          "path": "/docs"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": {
+        "name": "EdgeDeck v0.4.0",
+        "tagName": "v0.4.0",
+        "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.4.0",
+        "publishedAt": "2026-12-06T17:59:39Z",
+        "prerelease": false,
+        "draft": false,
+        "assets": [
+          {
+            "name": "EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/EdgeDeck-v0.4.0-macOS-arm64.zip",
+            "size": 3716405,
+            "downloadCount": 1,
+            "contentType": "application/zip"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.4.0/SHA256SUMS.txt",
+            "size": 98,
+            "downloadCount": 1,
+            "contentType": "text/plain; charset=utf-8"
+          }
+        ]
+      }
     },
     {
       "name": "everything-agent-cli-to-claude-code",
@@ -13410,7 +13746,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-05T11:57:47Z",
+      "pushedAt": "2026-12-06T11:54:07Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
