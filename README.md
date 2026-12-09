@@ -6,7 +6,7 @@ A registry of Harzva Codex skills, workflow skills, and agent operating recipes.
 
 [Live Skill Board](https://harzva.github.io/harzva-skills-hub/) | [Project Atlas](https://github.com/Harzva/harzva-project-atlas)
 
-![Skills](https://img.shields.io/badge/skills-57-6B8E23?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-111111?style=for-the-badge)
+![Skills](https://img.shields.io/badge/skills-58-6B8E23?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-111111?style=for-the-badge)
 
 </div>
 
@@ -14,8 +14,9 @@ A registry of Harzva Codex skills, workflow skills, and agent operating recipes.
 
 | Skill Repository | Language | Updated | Description |
 |---|---:|---:|---|
-| [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Swift | 2026-12-07 | Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem. |
-| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 2026-12-07 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
+| [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Swift | 2026-12-09 | Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem. |
+| [web-ai-subagent](https://github.com/Harzva/web-ai-subagent) | JavaScript | 2026-12-09 | Zero-dependency local AI subagent CLI, MCP server & streaming workbench turning your logged-in Gemini, ChatGPT & DeepSeek web subscriptions into safe local subagents. |
+| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 2026-12-08 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
 | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Mixed | 2026-11-23 | Optional game previews and avatar materials for Bot Studio |
 | [dsh-wemedia-workbench](https://github.com/Harzva/dsh-wemedia-workbench) | TypeScript | 2026-11-17 | Local-first media workbench for DeepSeek Harness: AI-assisted workflows, revision-bound reviews, native approvals and persistent jobs. |
 | [omini-subagent-staff](https://github.com/Harzva/omini-subagent-staff) | Python | 2026-11-17 | Project-scoped local Codex subagent dispatch and receipts for Magpie |
@@ -88,5 +89,5 @@ This MetaRepo refreshes itself with GitHub Actions.
 - Data source: GitHub REST API.
 - Privacy default: public repositories only.
 - Private mode: set `META_INCLUDE_PRIVATE=true` and provide `META_GITHUB_TOKEN` only when the meta repository is private.
-- Generated at: `2026-12-08T14:25:39.274961+00:00`.
+- Generated at: `2026-12-09T16:42:49.178546+00:00`.
 - Private repositories omitted from this public output: `13`.

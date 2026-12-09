@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-08T02:58:42Z",
+    "pushedAt": "2026-12-09T12:46:05Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -1571,7 +1571,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6152,
+          "downloadCount": 6199,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1616,7 +1616,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 5963,
+          "downloadCount": 6010,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1661,7 +1661,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5285,
+          "downloadCount": 5332,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2037,7 +2037,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5668,
+          "downloadCount": 5715,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2385,7 +2385,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6206,
+          "downloadCount": 6253,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2568,7 +2568,7 @@
     "primaryLanguage": {
       "name": "Swift"
     },
-    "pushedAt": "2026-12-07T16:44:31Z",
+    "pushedAt": "2026-12-09T15:52:45Z",
     "updatedAt": "2026-12-06T17:59:07Z",
     "createdAt": "2026-12-06T17:57:51Z",
     "defaultBranchRef": {
@@ -3275,7 +3275,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-07T13:31:01Z",
+    "pushedAt": "2026-12-08T14:30:22Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3343,7 +3343,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-07T13:42:32Z",
+    "pushedAt": "2026-12-08T14:36:15Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3377,7 +3377,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-07T13:24:38Z",
+    "pushedAt": "2026-12-08T14:25:40Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3621,7 +3621,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-08T11:04:40Z",
+    "pushedAt": "2026-12-09T11:47:20Z",
     "updatedAt": "2026-12-07T08:10:42Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -4524,6 +4524,44 @@
     "forkCount": 0,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/switch-uu",
+    "pages": {
+      "enabled": false
+    },
+    "latestRelease": null
+  },
+  {
+    "name": "web-ai-subagent",
+    "nameWithOwner": "Harzva/web-ai-subagent",
+    "url": "https://github.com/Harzva/web-ai-subagent",
+    "description": "Zero-dependency local AI subagent CLI, MCP server & streaming workbench turning your logged-in Gemini, ChatGPT & DeepSeek web subscriptions into safe local subagents.",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-09T07:42:27Z",
+    "updatedAt": "2026-12-08T20:57:44Z",
+    "createdAt": "2026-12-08T20:57:29Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [
+      "agent-skill",
+      "ai",
+      "browser-automation",
+      "cdp",
+      "chatgpt",
+      "deepseek",
+      "gemini",
+      "mcp",
+      "subagent",
+      "zero-dependency"
+    ],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/web-ai-subagent",
     "pages": {
       "enabled": false
     },
