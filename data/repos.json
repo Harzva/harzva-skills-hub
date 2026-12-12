@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-11T06:35:10Z",
+    "pushedAt": "2026-12-12T06:32:28Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -829,147 +829,147 @@
           "name": "desktop-plugin-catalog-algorithm-lab.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
           "size": 18316,
-          "downloadCount": 27,
+          "downloadCount": 31,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-botbar.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
           "size": 3658,
-          "downloadCount": 28,
+          "downloadCount": 32,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-mac-computer.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
           "size": 5310,
-          "downloadCount": 27,
+          "downloadCount": 31,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-nas.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
           "size": 4844,
-          "downloadCount": 27,
+          "downloadCount": 31,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-openscreen.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
           "size": 2888,
-          "downloadCount": 26,
+          "downloadCount": 30,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
           "size": 85612,
-          "downloadCount": 26,
+          "downloadCount": 30,
           "contentType": "application/json"
         },
         {
           "name": "openbot-algorithm-lab-0.1.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
           "size": 5712,
-          "downloadCount": 11,
+          "downloadCount": 12,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-botbar-0.1.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
           "size": 2670,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-dsh-desktop-capture-0.3.3.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
           "size": 245757,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-dsh-nas-0.1.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
           "size": 1589,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-dsh-openscreen-0.2.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
           "size": 2110,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-dsh-superterminal-0.2.3.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
           "size": 154264,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-mac-computer-0.3.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
           "size": 611869,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-pack-browser-automation-1.62.1.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
           "size": 2770825,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
           "size": 51590968,
-          "downloadCount": 3,
+          "downloadCount": 5,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-pack-feishu-channel-1.76.0.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
           "size": 1741835,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
           "size": 10147338,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/x-gtar"
         },
         {
           "name": "openbot-virtual-office-0.1.1.tgz",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
           "size": 291352,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/x-gtar"
         },
         {
           "name": "optional-runtime-packs-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
           "size": 15124,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json"
         },
         {
           "name": "optional-runtime-packs-release.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
           "size": 5434,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/json"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
           "size": 2035,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "text/plain; charset=utf-8"
         }
       ]
@@ -1165,7 +1165,7 @@
     },
     "homepageUrl": "https://harzva.github.io/chatgpt2localbridge/",
     "stargazerCount": 105,
-    "forkCount": 2,
+    "forkCount": 3,
     "repositoryTopics": [
       "chatgpt",
       "chatgpt-connector",
@@ -1571,7 +1571,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6253,
+          "downloadCount": 6278,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1616,7 +1616,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6063,
+          "downloadCount": 6087,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1661,7 +1661,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5385,
+          "downloadCount": 5409,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2037,7 +2037,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5772,
+          "downloadCount": 5796,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2385,7 +2385,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6308,
+          "downloadCount": 6332,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2568,7 +2568,7 @@
     "primaryLanguage": {
       "name": "Swift"
     },
-    "pushedAt": "2026-12-10T17:03:57Z",
+    "pushedAt": "2026-12-12T10:44:38Z",
     "updatedAt": "2026-12-06T17:59:07Z",
     "createdAt": "2026-12-06T17:57:51Z",
     "defaultBranchRef": {
@@ -2599,33 +2599,40 @@
       "httpsEnforced": true
     },
     "latestRelease": {
-      "name": "EdgeDeck v0.9.2",
-      "tagName": "v0.9.2",
-      "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.2",
-      "publishedAt": "2026-12-10T02:25:39Z",
+      "name": "EdgeDeck v0.9.6",
+      "tagName": "v0.9.6",
+      "url": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6",
+      "publishedAt": "2026-12-12T09:39:01Z",
       "prerelease": false,
       "draft": false,
       "assets": [
         {
-          "name": "EdgeDeck-0.9.2.dmg",
-          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/EdgeDeck-0.9.2.dmg",
-          "size": 25402103,
-          "downloadCount": 1,
-          "contentType": "application/x-apple-diskimage"
+          "name": "appcast.xml",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
+          "size": 1071,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream"
         },
         {
-          "name": "EdgeDeck-0.9.2.zip",
-          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/EdgeDeck-0.9.2.zip",
-          "size": 21512151,
-          "downloadCount": 2,
-          "contentType": "application/zip"
+          "name": "EdgeDeck-0.9.6.dmg",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
+          "size": 36243665,
+          "downloadCount": 3,
+          "contentType": "application/octet-stream"
+        },
+        {
+          "name": "EdgeDeck-0.9.6.zip",
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.zip",
+          "size": 32025687,
+          "downloadCount": 4,
+          "contentType": "application/octet-stream"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.2/SHA256SUMS.txt",
-          "size": 170,
+          "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/SHA256SUMS.txt",
+          "size": 248,
           "downloadCount": 2,
-          "contentType": "text/plain; charset=utf-8"
+          "contentType": "application/octet-stream"
         }
       ]
     }
@@ -3282,7 +3289,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-10T18:15:09Z",
+    "pushedAt": "2026-12-11T19:37:47Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3316,7 +3323,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-10T18:08:37Z",
+    "pushedAt": "2026-12-12T18:09:49Z",
     "updatedAt": "2026-11-12T12:07:09Z",
     "createdAt": "2026-05-14T09:27:13Z",
     "defaultBranchRef": {
@@ -3350,7 +3357,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-10T18:26:54Z",
+    "pushedAt": "2026-12-11T19:45:21Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3384,7 +3391,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-10T18:09:53Z",
+    "pushedAt": "2026-12-11T19:32:30Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3628,7 +3635,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-11T15:29:54Z",
+    "pushedAt": "2026-12-12T14:57:25Z",
     "updatedAt": "2026-12-07T08:10:42Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -4003,7 +4010,7 @@
           "name": "mobilecode-v0.1.0.apk",
           "url": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
           "size": 53051517,
-          "downloadCount": 123,
+          "downloadCount": 126,
           "contentType": "application/vnd.android.package-archive"
         }
       ]
