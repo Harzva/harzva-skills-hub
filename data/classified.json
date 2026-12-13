@@ -1,18 +1,45 @@
 {
   "summary": {
-    "generatedAt": "2026-12-12T18:11:24.665422+00:00",
+    "generatedAt": "2026-12-13T17:41:40.691899+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 176,
+    "publicRepositories": 178,
     "forks": 49,
     "pages": 39,
     "releases": 27,
     "skills": 58,
-    "artifacts": 76,
+    "artifacts": 87,
     "privateOmitted": 13
   },
   "categories": {
     "AI Agents and LLM Systems": [
+      {
+        "name": "wemedia-promo-kit",
+        "nameWithOwner": "Harzva/wemedia-promo-kit",
+        "url": "https://github.com/Harzva/wemedia-promo-kit",
+        "description": "We Media promo video creative kit: brief, director prompts, 5 offline interactive demos, Codex-gray design tokens & curated UI assets",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "HTML"
+        },
+        "pushedAt": "2026-12-13T11:20:24Z",
+        "updatedAt": "2026-12-13T10:00:40Z",
+        "createdAt": "2026-12-13T10:00:20Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/wemedia-promo-kit",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": null
+      },
       {
         "name": "roundtable-bot",
         "nameWithOwner": "Harzva/roundtable-bot",
@@ -663,7 +690,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-12T18:09:49Z",
+        "pushedAt": "2026-12-13T17:39:43Z",
         "updatedAt": "2026-11-12T12:07:09Z",
         "createdAt": "2026-05-14T09:27:13Z",
         "defaultBranchRef": {
@@ -687,6 +714,77 @@
         "latestRelease": null
       },
       {
+        "name": "bot-studio",
+        "nameWithOwner": "Harzva/bot-studio",
+        "url": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-13T14:51:55Z",
+        "updatedAt": "2026-12-03T20:09:02Z",
+        "createdAt": "2026-10-18T02:04:10Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/bot-studio/",
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/bot-studio/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "Bot Studio 1.0.39",
+          "tagName": "v1.0.39",
+          "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+          "publishedAt": "2026-12-13T14:57:21Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "AUDIT-REPORT.md",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
+              "size": 4004,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream"
+            },
+            {
+              "name": "Bot.Studio-1.0.39-arm64.dmg",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
+              "size": 414600416,
+              "downloadCount": 2,
+              "contentType": "application/x-apple-diskimage"
+            },
+            {
+              "name": "release-check.json",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
+              "size": 15634,
+              "downloadCount": 1,
+              "contentType": "application/json"
+            },
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
+              "size": 94,
+              "downloadCount": 2,
+              "contentType": "application/octet-stream"
+            }
+          ]
+        }
+      },
+      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -697,7 +795,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-12T14:57:25Z",
+        "pushedAt": "2026-12-13T13:41:06Z",
         "updatedAt": "2026-12-07T08:10:42Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -750,7 +848,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-12T06:32:28Z",
+        "pushedAt": "2026-12-13T05:13:11Z",
         "updatedAt": "2026-12-03T07:06:14Z",
         "createdAt": "2026-05-12T09:49:47Z",
         "defaultBranchRef": {
@@ -784,7 +882,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-11T19:45:21Z",
+        "pushedAt": "2026-12-12T18:26:25Z",
         "updatedAt": "2026-11-12T12:26:19Z",
         "createdAt": "2026-05-14T09:29:34Z",
         "defaultBranchRef": {
@@ -818,7 +916,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-11T19:37:47Z",
+        "pushedAt": "2026-12-12T18:18:09Z",
         "updatedAt": "2026-11-12T12:15:33Z",
         "createdAt": "2026-05-14T09:29:39Z",
         "defaultBranchRef": {
@@ -840,77 +938,6 @@
           "httpsEnforced": true
         },
         "latestRelease": null
-      },
-      {
-        "name": "bot-studio",
-        "nameWithOwner": "Harzva/bot-studio",
-        "url": "https://github.com/Harzva/bot-studio",
-        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-12-10T20:12:04Z",
-        "updatedAt": "2026-12-03T20:09:02Z",
-        "createdAt": "2026-10-18T02:04:10Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/bot-studio/",
-        "stargazerCount": 1,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/bot-studio/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "Bot Studio 1.0.36",
-          "tagName": "v1.0.36",
-          "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-          "publishedAt": "2026-12-01T13:43:28Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": [
-            {
-              "name": "AUDIT-REPORT.md",
-              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
-              "size": 1337,
-              "downloadCount": 0,
-              "contentType": "application/octet-stream"
-            },
-            {
-              "name": "Bot.Studio-1.0.36-arm64.dmg",
-              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
-              "size": 400391575,
-              "downloadCount": 2,
-              "contentType": "application/x-apple-diskimage"
-            },
-            {
-              "name": "release-check.json",
-              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
-              "size": 5712,
-              "downloadCount": 0,
-              "contentType": "application/json"
-            },
-            {
-              "name": "SHA256SUMS",
-              "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
-              "size": 94,
-              "downloadCount": 1,
-              "contentType": "application/octet-stream"
-            }
-          ]
-        }
       },
       {
         "name": "game-ddl",
@@ -2177,6 +2204,298 @@
     ],
     "Skills and Agent Workflows": [
       {
+        "name": "bot-studio-plugins",
+        "nameWithOwner": "Harzva/bot-studio-plugins",
+        "url": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": null,
+        "pushedAt": "2026-12-13T13:41:13Z",
+        "updatedAt": "2026-11-19T23:19:52Z",
+        "createdAt": "2026-11-19T23:19:50Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio-plugins",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": {
+          "name": "Bot Studio 插件与运行时扩展包 1.0.39",
+          "tagName": "bot-studio-plugins-1.0.39",
+          "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+          "publishedAt": "2026-12-13T13:41:14Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "desktop-plugin-catalog-algorithm-lab.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
+              "size": 18316,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-botbar.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
+              "size": 3658,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-mac-computer.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
+              "size": 5310,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-n8n.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
+              "size": 1651,
+              "downloadCount": 1,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-nas.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
+              "size": 4844,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-openscreen.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
+              "size": 2888,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog-optional.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
+              "size": 62176,
+              "downloadCount": 1,
+              "contentType": "application/json"
+            },
+            {
+              "name": "desktop-plugin-catalog.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
+              "size": 93314,
+              "downloadCount": 1,
+              "contentType": "application/json"
+            },
+            {
+              "name": "openbot-algorithm-lab-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz",
+              "size": 5712,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-asset-evolution-0.1.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz",
+              "size": 4166,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-botbar-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz",
+              "size": 2670,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-contextstudio-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-contextstudio-0.1.0.tgz",
+              "size": 18381,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-dsh-desktop-capture-0.3.3.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz",
+              "size": 245757,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-dsh-desktop-capture-0.3.5.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz",
+              "size": 245913,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-dsh-nas-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-nas-0.1.0.tgz",
+              "size": 1589,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-dsh-openscreen-0.2.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-openscreen-0.2.0.tgz",
+              "size": 2110,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-dsh-superterminal-0.2.3.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz",
+              "size": 154264,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-form-draft-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-form-draft-0.1.0.tgz",
+              "size": 3706,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-mac-computer-0.3.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-mac-computer-0.3.0.tgz",
+              "size": 611869,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-n8n-workflows-0.1.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-n8n-workflows-0.1.0.tgz",
+              "size": 809,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-obsidian-0.1.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-obsidian-0.1.1.tgz",
+              "size": 4526,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-pack-browser-automation-1.62.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-browser-automation-1.62.1.tgz",
+              "size": 2770825,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+              "size": 51590968,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-pack-feishu-channel-1.76.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-feishu-channel-1.76.0.tgz",
+              "size": 1741835,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+              "size": 10147338,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-proactive-review-0.1.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-proactive-review-0.1.1.tgz",
+              "size": 4061,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-project-media-0.1.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-project-media-0.1.1.tgz",
+              "size": 8281,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-team-planner-0.2.0.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-team-planner-0.2.0.tgz",
+              "size": 7807,
+              "downloadCount": 1,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "openbot-virtual-office-0.1.1.tgz",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-virtual-office-0.1.1.tgz",
+              "size": 291352,
+              "downloadCount": 0,
+              "contentType": "application/x-gtar"
+            },
+            {
+              "name": "optional-runtime-packs-catalog.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-catalog.json",
+              "size": 15124,
+              "downloadCount": 1,
+              "contentType": "application/json"
+            },
+            {
+              "name": "optional-runtime-packs-release.json",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-release.json",
+              "size": 5434,
+              "downloadCount": 0,
+              "contentType": "application/json"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
+              "size": 3120,
+              "downloadCount": 1,
+              "contentType": "text/plain; charset=utf-8"
+            }
+          ]
+        }
+      },
+      {
+        "name": "harzva-skills-hub",
+        "nameWithOwner": "Harzva/harzva-skills-hub",
+        "url": "https://github.com/Harzva/harzva-skills-hub",
+        "description": "Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-12T18:11:25Z",
+        "updatedAt": "2026-11-12T12:09:21Z",
+        "createdAt": "2026-05-14T09:29:45Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-skills-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-skills-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "EdgeDeck",
         "nameWithOwner": "Harzva/EdgeDeck",
         "url": "https://github.com/Harzva/EdgeDeck",
@@ -2229,7 +2548,7 @@
               "name": "appcast.xml",
               "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
               "size": 1071,
-              "downloadCount": 4,
+              "downloadCount": 6,
               "contentType": "application/octet-stream"
             },
             {
@@ -2255,40 +2574,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "harzva-skills-hub",
-        "nameWithOwner": "Harzva/harzva-skills-hub",
-        "url": "https://github.com/Harzva/harzva-skills-hub",
-        "description": "Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-11T19:32:30Z",
-        "updatedAt": "2026-11-12T12:09:21Z",
-        "createdAt": "2026-05-14T09:29:45Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-skills-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-skills-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
       },
       {
         "name": "web-ai-subagent",
@@ -2327,187 +2612,6 @@
           "enabled": false
         },
         "latestRelease": null
-      },
-      {
-        "name": "bot-studio-plugins",
-        "nameWithOwner": "Harzva/bot-studio-plugins",
-        "url": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": null,
-        "pushedAt": "2026-11-23T03:16:23Z",
-        "updatedAt": "2026-11-19T23:19:52Z",
-        "createdAt": "2026-11-19T23:19:50Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/bot-studio-plugins",
-        "pages": {
-          "enabled": false
-        },
-        "latestRelease": {
-          "name": "Bot Studio 插件与运行时扩展包 2026.11.23",
-          "tagName": "bot-studio-plugins-20261123.1",
-          "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-          "publishedAt": "2026-11-23T03:16:23Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": [
-            {
-              "name": "desktop-plugin-catalog-algorithm-lab.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
-              "size": 18316,
-              "downloadCount": 31,
-              "contentType": "application/json"
-            },
-            {
-              "name": "desktop-plugin-catalog-botbar.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
-              "size": 3658,
-              "downloadCount": 32,
-              "contentType": "application/json"
-            },
-            {
-              "name": "desktop-plugin-catalog-mac-computer.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
-              "size": 5310,
-              "downloadCount": 31,
-              "contentType": "application/json"
-            },
-            {
-              "name": "desktop-plugin-catalog-nas.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
-              "size": 4844,
-              "downloadCount": 31,
-              "contentType": "application/json"
-            },
-            {
-              "name": "desktop-plugin-catalog-openscreen.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
-              "size": 2888,
-              "downloadCount": 30,
-              "contentType": "application/json"
-            },
-            {
-              "name": "desktop-plugin-catalog.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
-              "size": 85612,
-              "downloadCount": 30,
-              "contentType": "application/json"
-            },
-            {
-              "name": "openbot-algorithm-lab-0.1.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
-              "size": 5712,
-              "downloadCount": 12,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-botbar-0.1.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
-              "size": 2670,
-              "downloadCount": 4,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-dsh-desktop-capture-0.3.3.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
-              "size": 245757,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-dsh-nas-0.1.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
-              "size": 1589,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-dsh-openscreen-0.2.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
-              "size": 2110,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-dsh-superterminal-0.2.3.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
-              "size": 154264,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-mac-computer-0.3.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
-              "size": 611869,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-pack-browser-automation-1.62.1.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
-              "size": 2770825,
-              "downloadCount": 4,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-              "size": 51590968,
-              "downloadCount": 5,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-pack-feishu-channel-1.76.0.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
-              "size": 1741835,
-              "downloadCount": 4,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-              "size": 10147338,
-              "downloadCount": 11,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "openbot-virtual-office-0.1.1.tgz",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
-              "size": 291352,
-              "downloadCount": 3,
-              "contentType": "application/x-gtar"
-            },
-            {
-              "name": "optional-runtime-packs-catalog.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
-              "size": 15124,
-              "downloadCount": 3,
-              "contentType": "application/json"
-            },
-            {
-              "name": "optional-runtime-packs-release.json",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
-              "size": 5434,
-              "downloadCount": 3,
-              "contentType": "application/json"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
-              "size": 2035,
-              "downloadCount": 3,
-              "contentType": "text/plain; charset=utf-8"
-            }
-          ]
-        }
       },
       {
         "name": "dsh-wemedia-workbench",
@@ -3041,7 +3145,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6087,
+              "downloadCount": 6125,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3089,7 +3193,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6278,
+              "downloadCount": 6316,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3179,7 +3283,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5409,
+              "downloadCount": 5448,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3300,7 +3404,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6332,
+              "downloadCount": 6371,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3347,7 +3451,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5796,
+              "downloadCount": 5835,
               "contentType": "application/x-gtar"
             }
           ]
@@ -4302,6 +4406,33 @@
       }
     ],
     "Apps and Interfaces": [
+      {
+        "name": "watchpaw-promo-kit",
+        "nameWithOwner": "Harzva/watchpaw-promo-kit",
+        "url": "https://github.com/Harzva/watchpaw-promo-kit",
+        "description": "WatchPaw 2.0 Promo Video Creative Kit (Brief, Prompts, Interactive Nebula Demo & Official Assets)",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "HTML"
+        },
+        "pushedAt": "2026-12-13T09:59:37Z",
+        "updatedAt": "2026-12-13T10:00:54Z",
+        "createdAt": "2026-12-13T09:52:35Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/watchpaw-promo-kit",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": null
+      },
       {
         "name": "moti",
         "nameWithOwner": "Harzva/moti",
@@ -6279,7 +6410,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6278,
+      "downloadCount": 6316,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6367,15 +6498,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-dsh-superterminal-0.2.3.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz",
       "size": 154264,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6387,7 +6518,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6087,
+      "downloadCount": 6125,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6474,16 +6605,16 @@
       "repoUrl": "https://github.com/Harzva/bot-studio",
       "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
       "language": "JavaScript",
-      "assetName": "Bot.Studio-1.0.36-arm64.dmg",
-      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
-      "size": 400391575,
+      "assetName": "Bot.Studio-1.0.39-arm64.dmg",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
+      "size": 414600416,
       "downloadCount": 2,
       "kind": "macOS",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 1.0.36",
-      "tagName": "v1.0.36",
-      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-      "publishedAt": "2026-12-01T13:43:28Z",
+      "releaseName": "Bot Studio 1.0.39",
+      "tagName": "v1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+      "publishedAt": "2026-12-13T14:57:21Z",
       "isFork": false
     },
     {
@@ -6493,15 +6624,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog-algorithm-lab.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
       "size": 18316,
-      "downloadCount": 31,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6511,15 +6642,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog-botbar.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
       "size": 3658,
-      "downloadCount": 32,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6529,15 +6660,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog-mac-computer.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
       "size": 5310,
-      "downloadCount": 31,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "desktop-plugin-catalog-n8n.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
+      "size": 1651,
+      "downloadCount": 1,
+      "kind": "Release Asset",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6547,15 +6696,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog-nas.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
       "size": 4844,
-      "downloadCount": 31,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6565,15 +6714,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog-openscreen.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
       "size": 2888,
-      "downloadCount": 30,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "desktop-plugin-catalog-optional.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
+      "size": 62176,
+      "downloadCount": 1,
+      "kind": "Release Asset",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6583,15 +6750,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "desktop-plugin-catalog.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
-      "size": 85612,
-      "downloadCount": 30,
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
+      "size": 93314,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6601,15 +6768,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-dsh-desktop-capture-0.3.3.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz",
       "size": 245757,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-dsh-desktop-capture-0.3.5.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz",
+      "size": 245913,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "Desktop Apps",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6729,7 +6914,7 @@
       "assetName": "appcast.xml",
       "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
       "size": 1071,
-      "downloadCount": 4,
+      "downloadCount": 6,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "EdgeDeck v0.9.6",
@@ -6907,15 +7092,15 @@
       "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
       "language": "JavaScript",
       "assetName": "AUDIT-REPORT.md",
-      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
-      "size": 1337,
-      "downloadCount": 0,
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
+      "size": 4004,
+      "downloadCount": 2,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 1.0.36",
-      "tagName": "v1.0.36",
-      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-      "publishedAt": "2026-12-01T13:43:28Z",
+      "releaseName": "Bot Studio 1.0.39",
+      "tagName": "v1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+      "publishedAt": "2026-12-13T14:57:21Z",
       "isFork": false
     },
     {
@@ -6925,15 +7110,15 @@
       "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
       "language": "JavaScript",
       "assetName": "release-check.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
-      "size": 5712,
-      "downloadCount": 0,
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
+      "size": 15634,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 1.0.36",
-      "tagName": "v1.0.36",
-      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-      "publishedAt": "2026-12-01T13:43:28Z",
+      "releaseName": "Bot Studio 1.0.39",
+      "tagName": "v1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+      "publishedAt": "2026-12-13T14:57:21Z",
       "isFork": false
     },
     {
@@ -6943,15 +7128,15 @@
       "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
       "language": "JavaScript",
       "assetName": "SHA256SUMS",
-      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+      "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
       "size": 94,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 1.0.36",
-      "tagName": "v1.0.36",
-      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-      "publishedAt": "2026-12-01T13:43:28Z",
+      "releaseName": "Bot Studio 1.0.39",
+      "tagName": "v1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+      "publishedAt": "2026-12-13T14:57:21Z",
       "isFork": false
     },
     {
@@ -6961,15 +7146,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-algorithm-lab-0.1.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz",
       "size": 5712,
-      "downloadCount": 12,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-asset-evolution-0.1.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz",
+      "size": 4166,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6979,15 +7182,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-botbar-0.1.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz",
       "size": 2670,
-      "downloadCount": 4,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-contextstudio-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-contextstudio-0.1.0.tgz",
+      "size": 18381,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -6997,15 +7218,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-dsh-nas-0.1.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-nas-0.1.0.tgz",
       "size": 1589,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7015,15 +7236,33 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-dsh-openscreen-0.2.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-openscreen-0.2.0.tgz",
       "size": 2110,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-form-draft-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-form-draft-0.1.0.tgz",
+      "size": 3706,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7033,15 +7272,51 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-mac-computer-0.3.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-mac-computer-0.3.0.tgz",
       "size": 611869,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-n8n-workflows-0.1.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-n8n-workflows-0.1.0.tgz",
+      "size": 809,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-obsidian-0.1.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-obsidian-0.1.1.tgz",
+      "size": 4526,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7051,15 +7326,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-pack-browser-automation-1.62.1.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-browser-automation-1.62.1.tgz",
       "size": 2770825,
-      "downloadCount": 4,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7069,15 +7344,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
       "size": 51590968,
-      "downloadCount": 5,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7087,15 +7362,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-pack-feishu-channel-1.76.0.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-feishu-channel-1.76.0.tgz",
       "size": 1741835,
-      "downloadCount": 4,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7105,15 +7380,69 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
       "size": 10147338,
-      "downloadCount": 11,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-proactive-review-0.1.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-proactive-review-0.1.1.tgz",
+      "size": 4061,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-project-media-0.1.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-project-media-0.1.1.tgz",
+      "size": 8281,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
+      "isFork": false
+    },
+    {
+      "repo": "Harzva/bot-studio-plugins",
+      "repoName": "bot-studio-plugins",
+      "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+      "description": "Optional game previews and avatar materials for Bot Studio",
+      "language": "Mixed",
+      "assetName": "openbot-team-planner-0.2.0.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-team-planner-0.2.0.tgz",
+      "size": 7807,
+      "downloadCount": 1,
+      "kind": "Archive",
+      "functionCategory": "General Utilities",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7123,15 +7452,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "openbot-virtual-office-0.1.1.tgz",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-virtual-office-0.1.1.tgz",
       "size": 291352,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Archive",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7141,15 +7470,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "optional-runtime-packs-catalog.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-catalog.json",
       "size": 15124,
-      "downloadCount": 3,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7159,15 +7488,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "optional-runtime-packs-release.json",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-release.json",
       "size": 5434,
-      "downloadCount": 3,
+      "downloadCount": 0,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7177,15 +7506,15 @@
       "description": "Optional game previews and avatar materials for Bot Studio",
       "language": "Mixed",
       "assetName": "SHA256SUMS.txt",
-      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
-      "size": 2035,
-      "downloadCount": 3,
+      "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
+      "size": 3120,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
-      "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-      "tagName": "bot-studio-plugins-20261123.1",
-      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-      "publishedAt": "2026-11-23T03:16:23Z",
+      "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+      "tagName": "bot-studio-plugins-1.0.39",
+      "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+      "publishedAt": "2026-12-13T13:41:14Z",
       "isFork": false
     },
     {
@@ -7197,7 +7526,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5409,
+      "downloadCount": 5448,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7269,7 +7598,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6332,
+      "downloadCount": 6371,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7341,7 +7670,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5796,
+      "downloadCount": 5835,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7536,6 +7865,204 @@
     ],
     "Desktop Apps": [
       {
+        "repo": "Harzva/bot-studio",
+        "repoName": "bot-studio",
+        "repoUrl": "https://github.com/Harzva/bot-studio",
+        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
+        "language": "JavaScript",
+        "assetName": "Bot.Studio-1.0.39-arm64.dmg",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
+        "size": 414600416,
+        "downloadCount": 2,
+        "kind": "macOS",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-algorithm-lab.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
+        "size": 18316,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-botbar.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
+        "size": 3658,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-mac-computer.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
+        "size": 5310,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-n8n.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
+        "size": 1651,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-nas.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
+        "size": 4844,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-openscreen.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
+        "size": 2888,
+        "downloadCount": 0,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog-optional.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
+        "size": 62176,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "desktop-plugin-catalog.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
+        "size": 93314,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-dsh-desktop-capture-0.3.3.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz",
+        "size": 245757,
+        "downloadCount": 0,
+        "kind": "Archive",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-dsh-desktop-capture-0.3.5.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz",
+        "size": 245913,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "Desktop Apps",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
         "repo": "Harzva/EdgeDeck",
         "repoName": "EdgeDeck",
         "repoUrl": "https://github.com/Harzva/EdgeDeck",
@@ -7544,7 +8071,7 @@
         "assetName": "appcast.xml",
         "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
         "size": 1071,
-        "downloadCount": 4,
+        "downloadCount": 6,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "EdgeDeck v0.9.6",
@@ -7605,24 +8132,6 @@
         "tagName": "v0.9.6",
         "releaseUrl": "https://github.com/Harzva/EdgeDeck/releases/tag/v0.9.6",
         "publishedAt": "2026-12-12T09:39:01Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio",
-        "repoName": "bot-studio",
-        "repoUrl": "https://github.com/Harzva/bot-studio",
-        "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
-        "language": "JavaScript",
-        "assetName": "Bot.Studio-1.0.36-arm64.dmg",
-        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
-        "size": 400391575,
-        "downloadCount": 2,
-        "kind": "macOS",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
         "isFork": false
       },
       {
@@ -7695,132 +8204,6 @@
         "tagName": "v1.0.0",
         "releaseUrl": "https://github.com/Harzva/macos-gemini-antigravity-split-proxy/releases/tag/v1.0.0",
         "publishedAt": "2026-11-23T03:28:52Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog-algorithm-lab.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
-        "size": 18316,
-        "downloadCount": 31,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog-botbar.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
-        "size": 3658,
-        "downloadCount": 32,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog-mac-computer.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
-        "size": 5310,
-        "downloadCount": 31,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog-nas.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
-        "size": 4844,
-        "downloadCount": 31,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog-openscreen.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
-        "size": 2888,
-        "downloadCount": 30,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "desktop-plugin-catalog.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
-        "size": 85612,
-        "downloadCount": 30,
-        "kind": "Release Asset",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
-        "isFork": false
-      },
-      {
-        "repo": "Harzva/bot-studio-plugins",
-        "repoName": "bot-studio-plugins",
-        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
-        "description": "Optional game previews and avatar materials for Bot Studio",
-        "language": "Mixed",
-        "assetName": "openbot-dsh-desktop-capture-0.3.3.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
-        "size": 245757,
-        "downloadCount": 3,
-        "kind": "Archive",
-        "functionCategory": "Desktop Apps",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
         "isFork": false
       },
       {
@@ -8030,15 +8413,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-dsh-superterminal-0.2.3.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz",
         "size": 154264,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8050,7 +8433,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6087,
+        "downloadCount": 6125,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -8268,7 +8651,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6278,
+        "downloadCount": 6316,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8378,7 +8761,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5796,
+        "downloadCount": 5835,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8396,15 +8779,15 @@
         "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
         "language": "JavaScript",
         "assetName": "AUDIT-REPORT.md",
-        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
-        "size": 1337,
-        "downloadCount": 0,
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
+        "size": 4004,
+        "downloadCount": 2,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
+        "releaseName": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
         "isFork": false
       },
       {
@@ -8414,15 +8797,15 @@
         "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
         "language": "JavaScript",
         "assetName": "release-check.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
-        "size": 5712,
-        "downloadCount": 0,
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
+        "size": 15634,
+        "downloadCount": 1,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
+        "releaseName": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
         "isFork": false
       },
       {
@@ -8432,15 +8815,15 @@
         "description": "OpenBot: persistent local bots, browser work screens and accountable task execution",
         "language": "JavaScript",
         "assetName": "SHA256SUMS",
-        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+        "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
         "size": 94,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
+        "releaseName": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
         "isFork": false
       },
       {
@@ -8450,15 +8833,33 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-algorithm-lab-0.1.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz",
         "size": 5712,
-        "downloadCount": 12,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-asset-evolution-0.1.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz",
+        "size": 4166,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8468,15 +8869,33 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-botbar-0.1.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz",
         "size": 2670,
-        "downloadCount": 4,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-contextstudio-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-contextstudio-0.1.0.tgz",
+        "size": 18381,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8486,15 +8905,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-dsh-nas-0.1.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-nas-0.1.0.tgz",
         "size": 1589,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8504,15 +8923,33 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-dsh-openscreen-0.2.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-openscreen-0.2.0.tgz",
         "size": 2110,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-form-draft-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-form-draft-0.1.0.tgz",
+        "size": 3706,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8522,15 +8959,51 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-mac-computer-0.3.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-mac-computer-0.3.0.tgz",
         "size": 611869,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-n8n-workflows-0.1.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-n8n-workflows-0.1.0.tgz",
+        "size": 809,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-obsidian-0.1.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-obsidian-0.1.1.tgz",
+        "size": 4526,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8540,15 +9013,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-pack-browser-automation-1.62.1.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-browser-automation-1.62.1.tgz",
         "size": 2770825,
-        "downloadCount": 4,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8558,15 +9031,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
         "size": 51590968,
-        "downloadCount": 5,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8576,15 +9049,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-pack-feishu-channel-1.76.0.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-feishu-channel-1.76.0.tgz",
         "size": 1741835,
-        "downloadCount": 4,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8594,15 +9067,69 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
         "size": 10147338,
-        "downloadCount": 11,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-proactive-review-0.1.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-proactive-review-0.1.1.tgz",
+        "size": 4061,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-project-media-0.1.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-project-media-0.1.1.tgz",
+        "size": 8281,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/bot-studio-plugins",
+        "repoName": "bot-studio-plugins",
+        "repoUrl": "https://github.com/Harzva/bot-studio-plugins",
+        "description": "Optional game previews and avatar materials for Bot Studio",
+        "language": "Mixed",
+        "assetName": "openbot-team-planner-0.2.0.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-team-planner-0.2.0.tgz",
+        "size": 7807,
+        "downloadCount": 1,
+        "kind": "Archive",
+        "functionCategory": "General Utilities",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8612,15 +9139,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "openbot-virtual-office-0.1.1.tgz",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-virtual-office-0.1.1.tgz",
         "size": 291352,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Archive",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8630,15 +9157,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "optional-runtime-packs-catalog.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-catalog.json",
         "size": 15124,
-        "downloadCount": 3,
+        "downloadCount": 1,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8648,15 +9175,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "optional-runtime-packs-release.json",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-release.json",
         "size": 5434,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8666,15 +9193,15 @@
         "description": "Optional game previews and avatar materials for Bot Studio",
         "language": "Mixed",
         "assetName": "SHA256SUMS.txt",
-        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
-        "size": 2035,
-        "downloadCount": 3,
+        "assetUrl": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
+        "size": 3120,
+        "downloadCount": 1,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
-        "releaseName": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "releaseName": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "releaseUrl": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "isFork": false
       },
       {
@@ -8776,7 +9303,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5409,
+        "downloadCount": 5448,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -8812,7 +9339,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6332,
+        "downloadCount": 6371,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8835,7 +9362,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-12T06:32:28Z",
+      "pushedAt": "2026-12-13T05:13:11Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -9257,7 +9784,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-10T20:12:04Z",
+      "pushedAt": "2026-12-13T14:51:55Z",
       "updatedAt": "2026-12-03T20:09:02Z",
       "createdAt": "2026-10-18T02:04:10Z",
       "defaultBranchRef": {
@@ -9279,39 +9806,39 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
+        "name": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "AUDIT-REPORT.md",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
-            "size": 1337,
-            "downloadCount": 0,
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
+            "size": 4004,
+            "downloadCount": 2,
             "contentType": "application/octet-stream"
           },
           {
-            "name": "Bot.Studio-1.0.36-arm64.dmg",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
-            "size": 400391575,
+            "name": "Bot.Studio-1.0.39-arm64.dmg",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
+            "size": 414600416,
             "downloadCount": 2,
             "contentType": "application/x-apple-diskimage"
           },
           {
             "name": "release-check.json",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
-            "size": 5712,
-            "downloadCount": 0,
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
+            "size": 15634,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
             "size": 94,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/octet-stream"
           }
         ]
@@ -9665,7 +10192,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 4,
+            "downloadCount": 6,
             "contentType": "application/octet-stream"
           },
           {
@@ -9934,7 +10461,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-11T19:37:47Z",
+      "pushedAt": "2026-12-12T18:18:09Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -9968,7 +10495,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-12T18:09:49Z",
+      "pushedAt": "2026-12-13T17:39:43Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -10002,7 +10529,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-11T19:45:21Z",
+      "pushedAt": "2026-12-12T18:26:25Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -10036,7 +10563,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-11T19:32:30Z",
+      "pushedAt": "2026-12-12T18:11:25Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -10187,7 +10714,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-12T14:57:25Z",
+      "pushedAt": "2026-12-13T13:41:06Z",
       "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -10838,7 +11365,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-10T20:12:04Z",
+      "pushedAt": "2026-12-13T14:51:55Z",
       "updatedAt": "2026-12-03T20:09:02Z",
       "createdAt": "2026-10-18T02:04:10Z",
       "defaultBranchRef": {
@@ -10860,39 +11387,39 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "Bot Studio 1.0.36",
-        "tagName": "v1.0.36",
-        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.36",
-        "publishedAt": "2026-12-01T13:43:28Z",
+        "name": "Bot Studio 1.0.39",
+        "tagName": "v1.0.39",
+        "url": "https://github.com/Harzva/bot-studio/releases/tag/v1.0.39",
+        "publishedAt": "2026-12-13T14:57:21Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "AUDIT-REPORT.md",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/AUDIT-REPORT.md",
-            "size": 1337,
-            "downloadCount": 0,
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
+            "size": 4004,
+            "downloadCount": 2,
             "contentType": "application/octet-stream"
           },
           {
-            "name": "Bot.Studio-1.0.36-arm64.dmg",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/Bot.Studio-1.0.36-arm64.dmg",
-            "size": 400391575,
+            "name": "Bot.Studio-1.0.39-arm64.dmg",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
+            "size": 414600416,
             "downloadCount": 2,
             "contentType": "application/x-apple-diskimage"
           },
           {
             "name": "release-check.json",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/release-check.json",
-            "size": 5712,
-            "downloadCount": 0,
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
+            "size": 15634,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS",
-            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.36/SHA256SUMS",
+            "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
             "size": 94,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/octet-stream"
           }
         ]
@@ -10907,7 +11434,7 @@
       "isArchived": false,
       "isFork": false,
       "primaryLanguage": null,
-      "pushedAt": "2026-11-23T03:16:23Z",
+      "pushedAt": "2026-12-13T13:41:13Z",
       "updatedAt": "2026-11-19T23:19:52Z",
       "createdAt": "2026-11-19T23:19:50Z",
       "defaultBranchRef": {
@@ -10922,158 +11449,235 @@
         "enabled": false
       },
       "latestRelease": {
-        "name": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "name": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "desktop-plugin-catalog-algorithm-lab.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
             "size": 18316,
-            "downloadCount": 31,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-botbar.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
             "size": 3658,
-            "downloadCount": 32,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-mac-computer.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
             "size": 5310,
-            "downloadCount": 31,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "desktop-plugin-catalog-n8n.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
+            "size": 1651,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-nas.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
             "size": 4844,
-            "downloadCount": 31,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-openscreen.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
             "size": 2888,
-            "downloadCount": 30,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "desktop-plugin-catalog-optional.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
+            "size": 62176,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
-            "size": 85612,
-            "downloadCount": 30,
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
+            "size": 93314,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "openbot-algorithm-lab-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz",
             "size": 5712,
-            "downloadCount": 12,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-asset-evolution-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz",
+            "size": 4166,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-botbar-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz",
             "size": 2670,
-            "downloadCount": 4,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-contextstudio-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-contextstudio-0.1.0.tgz",
+            "size": 18381,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-desktop-capture-0.3.3.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz",
             "size": 245757,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-dsh-desktop-capture-0.3.5.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz",
+            "size": 245913,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-nas-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-nas-0.1.0.tgz",
             "size": 1589,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-openscreen-0.2.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-openscreen-0.2.0.tgz",
             "size": 2110,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-superterminal-0.2.3.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz",
             "size": 154264,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-form-draft-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-form-draft-0.1.0.tgz",
+            "size": 3706,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-mac-computer-0.3.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-mac-computer-0.3.0.tgz",
             "size": 611869,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-n8n-workflows-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-n8n-workflows-0.1.0.tgz",
+            "size": 809,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-obsidian-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-obsidian-0.1.1.tgz",
+            "size": 4526,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-browser-automation-1.62.1.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-browser-automation-1.62.1.tgz",
             "size": 2770825,
-            "downloadCount": 4,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
             "size": 51590968,
-            "downloadCount": 5,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-feishu-channel-1.76.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-feishu-channel-1.76.0.tgz",
             "size": 1741835,
-            "downloadCount": 4,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
             "size": 10147338,
-            "downloadCount": 11,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-proactive-review-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-proactive-review-0.1.1.tgz",
+            "size": 4061,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-project-media-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-project-media-0.1.1.tgz",
+            "size": 8281,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-team-planner-0.2.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-team-planner-0.2.0.tgz",
+            "size": 7807,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-virtual-office-0.1.1.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-virtual-office-0.1.1.tgz",
             "size": 291352,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "optional-runtime-packs-catalog.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-catalog.json",
             "size": 15124,
-            "downloadCount": 3,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "optional-runtime-packs-release.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-release.json",
             "size": 5434,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
-            "size": 2035,
-            "downloadCount": 3,
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
+            "size": 3120,
+            "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
           }
         ]
@@ -11164,7 +11768,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6278,
+            "downloadCount": 6316,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11209,7 +11813,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6087,
+            "downloadCount": 6125,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11254,7 +11858,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5409,
+            "downloadCount": 5448,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11513,7 +12117,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5796,
+            "downloadCount": 5835,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11603,7 +12207,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6332,
+            "downloadCount": 6371,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11757,7 +12361,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 4,
+            "downloadCount": 6,
             "contentType": "application/octet-stream"
           },
           {
@@ -11973,7 +12577,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-12T14:57:25Z",
+      "pushedAt": "2026-12-13T13:41:06Z",
       "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -12375,7 +12979,7 @@
       "isArchived": false,
       "isFork": false,
       "primaryLanguage": null,
-      "pushedAt": "2026-11-23T03:16:23Z",
+      "pushedAt": "2026-12-13T13:41:13Z",
       "updatedAt": "2026-11-19T23:19:52Z",
       "createdAt": "2026-11-19T23:19:50Z",
       "defaultBranchRef": {
@@ -12390,158 +12994,235 @@
         "enabled": false
       },
       "latestRelease": {
-        "name": "Bot Studio 插件与运行时扩展包 2026.11.23",
-        "tagName": "bot-studio-plugins-20261123.1",
-        "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-20261123.1",
-        "publishedAt": "2026-11-23T03:16:23Z",
+        "name": "Bot Studio 插件与运行时扩展包 1.0.39",
+        "tagName": "bot-studio-plugins-1.0.39",
+        "url": "https://github.com/Harzva/bot-studio-plugins/releases/tag/bot-studio-plugins-1.0.39",
+        "publishedAt": "2026-12-13T13:41:14Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "desktop-plugin-catalog-algorithm-lab.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-algorithm-lab.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
             "size": 18316,
-            "downloadCount": 31,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-botbar.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-botbar.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
             "size": 3658,
-            "downloadCount": 32,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-mac-computer.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-mac-computer.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
             "size": 5310,
-            "downloadCount": 31,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "desktop-plugin-catalog-n8n.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-n8n.json",
+            "size": 1651,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-nas.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-nas.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
             "size": 4844,
-            "downloadCount": 31,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog-openscreen.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog-openscreen.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
             "size": 2888,
-            "downloadCount": 30,
+            "downloadCount": 0,
+            "contentType": "application/json"
+          },
+          {
+            "name": "desktop-plugin-catalog-optional.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-optional.json",
+            "size": 62176,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "desktop-plugin-catalog.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/desktop-plugin-catalog.json",
-            "size": 85612,
-            "downloadCount": 30,
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
+            "size": 93314,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "openbot-algorithm-lab-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-algorithm-lab-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-algorithm-lab-0.1.0.tgz",
             "size": 5712,
-            "downloadCount": 12,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-asset-evolution-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-asset-evolution-0.1.1.tgz",
+            "size": 4166,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-botbar-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-botbar-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-botbar-0.1.0.tgz",
             "size": 2670,
-            "downloadCount": 4,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-contextstudio-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-contextstudio-0.1.0.tgz",
+            "size": 18381,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-desktop-capture-0.3.3.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-desktop-capture-0.3.3.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.3.tgz",
             "size": 245757,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-dsh-desktop-capture-0.3.5.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-desktop-capture-0.3.5.tgz",
+            "size": 245913,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-nas-0.1.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-nas-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-nas-0.1.0.tgz",
             "size": 1589,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-openscreen-0.2.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-openscreen-0.2.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-openscreen-0.2.0.tgz",
             "size": 2110,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-dsh-superterminal-0.2.3.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-dsh-superterminal-0.2.3.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-dsh-superterminal-0.2.3.tgz",
             "size": 154264,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-form-draft-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-form-draft-0.1.0.tgz",
+            "size": 3706,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-mac-computer-0.3.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-mac-computer-0.3.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-mac-computer-0.3.0.tgz",
             "size": 611869,
-            "downloadCount": 3,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-n8n-workflows-0.1.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-n8n-workflows-0.1.0.tgz",
+            "size": 809,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-obsidian-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-obsidian-0.1.1.tgz",
+            "size": 4526,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-browser-automation-1.62.1.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-browser-automation-1.62.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-browser-automation-1.62.1.tgz",
             "size": 2770825,
-            "downloadCount": 4,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-cua-0.38.0-darwin-arm64.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-cua-0.38.0-darwin-arm64.tgz",
             "size": 51590968,
-            "downloadCount": 5,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-feishu-channel-1.76.0.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-feishu-channel-1.76.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-feishu-channel-1.76.0.tgz",
             "size": 1741835,
-            "downloadCount": 4,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-pack-local-voice-1.13.8-darwin-arm64.tgz",
             "size": 10147338,
-            "downloadCount": 11,
+            "downloadCount": 0,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-proactive-review-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-proactive-review-0.1.1.tgz",
+            "size": 4061,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-project-media-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-project-media-0.1.1.tgz",
+            "size": 8281,
+            "downloadCount": 1,
+            "contentType": "application/x-gtar"
+          },
+          {
+            "name": "openbot-team-planner-0.2.0.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-team-planner-0.2.0.tgz",
+            "size": 7807,
+            "downloadCount": 1,
             "contentType": "application/x-gtar"
           },
           {
             "name": "openbot-virtual-office-0.1.1.tgz",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/openbot-virtual-office-0.1.1.tgz",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/openbot-virtual-office-0.1.1.tgz",
             "size": 291352,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/x-gtar"
           },
           {
             "name": "optional-runtime-packs-catalog.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-catalog.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-catalog.json",
             "size": 15124,
-            "downloadCount": 3,
+            "downloadCount": 1,
             "contentType": "application/json"
           },
           {
             "name": "optional-runtime-packs-release.json",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/optional-runtime-packs-release.json",
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/optional-runtime-packs-release.json",
             "size": 5434,
-            "downloadCount": 3,
+            "downloadCount": 0,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-20261123.1/SHA256SUMS.txt",
-            "size": 2035,
-            "downloadCount": 3,
+            "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/SHA256SUMS.txt",
+            "size": 3120,
+            "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
           }
         ]
@@ -12837,7 +13518,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6278,
+            "downloadCount": 6316,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12882,7 +13563,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6087,
+            "downloadCount": 6125,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12927,7 +13608,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5409,
+            "downloadCount": 5448,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13171,7 +13852,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5796,
+            "downloadCount": 5835,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13519,7 +14200,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6332,
+            "downloadCount": 6371,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13656,7 +14337,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 4,
+            "downloadCount": 6,
             "contentType": "application/octet-stream"
           },
           {
@@ -13946,7 +14627,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-11T19:32:30Z",
+      "pushedAt": "2026-12-12T18:11:25Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
