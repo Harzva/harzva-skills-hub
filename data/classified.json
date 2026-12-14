@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generatedAt": "2026-12-13T17:41:40.691899+00:00",
+    "generatedAt": "2026-12-14T19:14:02.193695+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 178,
+    "publicRepositories": 179,
     "forks": 49,
-    "pages": 39,
+    "pages": 40,
     "releases": 27,
     "skills": 58,
     "artifacts": 87,
@@ -680,6 +680,195 @@
     ],
     "Pages and Live Demos": [
       {
+        "name": "learn-likecc",
+        "nameWithOwner": "Harzva/learn-likecc",
+        "url": "https://github.com/Harzva/learn-likecc",
+        "description": "Claude Code 源码逆向恢复项目 | Source Map 逆向 · 架构分析 · 可运行版本 | 1900+ 文件 · 51万行代码 · 12章节课程",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-14T14:38:06Z",
+        "updatedAt": "2026-12-07T08:10:42Z",
+        "createdAt": "2026-04-01T03:55:26Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 60,
+        "forkCount": 8,
+        "repositoryTopics": [
+          "agent-loop",
+          "ai-coding",
+          "anthropic",
+          "bun",
+          "claude-code",
+          "cli-tool",
+          "mcp-protocol",
+          "reverse-engineering",
+          "source-map",
+          "typescript"
+        ],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/learn-likecc/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "v1.0.2-likecode",
+          "tagName": "v1.0.2-likecode",
+          "url": "https://github.com/Harzva/learn-likecc/releases/tag/v1.0.2-likecode",
+          "publishedAt": "2026-04-07T12:27:48Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": []
+        }
+      },
+      {
+        "name": "botstudio-game-arena",
+        "nameWithOwner": "Harzva/botstudio-game-arena",
+        "url": "https://github.com/Harzva/botstudio-game-arena",
+        "description": "Bot Studio AI Game Arena (Ep.01) — Real 10-model Tank Battle Royale bots, 520+ Dou Di Zhu CoT audit logs, Token ledger & interactive GitHub Pages spectator",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-14T09:10:41Z",
+        "updatedAt": "2026-12-14T09:10:46Z",
+        "createdAt": "2026-12-14T09:10:12Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/botstudio-game-arena/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/botstudio-game-arena",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/botstudio-game-arena/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-14T04:23:50Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-release-hub",
+        "nameWithOwner": "Harzva/harzva-release-hub",
+        "url": "https://github.com/Harzva/harzva-release-hub",
+        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-13T17:56:38Z",
+        "updatedAt": "2026-11-12T12:26:19Z",
+        "createdAt": "2026-05-14T09:29:34Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-release-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-pages-hub",
+        "nameWithOwner": "Harzva/harzva-pages-hub",
+        "url": "https://github.com/Harzva/harzva-pages-hub",
+        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-13T17:47:21Z",
+        "updatedAt": "2026-11-12T12:15:33Z",
+        "createdAt": "2026-05-14T09:29:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "harzva-project-atlas",
         "nameWithOwner": "Harzva/harzva-project-atlas",
         "url": "https://github.com/Harzva/harzva-project-atlas",
@@ -783,161 +972,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "learn-likecc",
-        "nameWithOwner": "Harzva/learn-likecc",
-        "url": "https://github.com/Harzva/learn-likecc",
-        "description": "Claude Code 源码逆向恢复项目 | Source Map 逆向 · 架构分析 · 可运行版本 | 1900+ 文件 · 51万行代码 · 12章节课程",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-13T13:41:06Z",
-        "updatedAt": "2026-12-07T08:10:42Z",
-        "createdAt": "2026-04-01T03:55:26Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "",
-        "stargazerCount": 60,
-        "forkCount": 8,
-        "repositoryTopics": [
-          "agent-loop",
-          "ai-coding",
-          "anthropic",
-          "bun",
-          "claude-code",
-          "cli-tool",
-          "mcp-protocol",
-          "reverse-engineering",
-          "source-map",
-          "typescript"
-        ],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/learn-likecc/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "v1.0.2-likecode",
-          "tagName": "v1.0.2-likecode",
-          "url": "https://github.com/Harzva/learn-likecc/releases/tag/v1.0.2-likecode",
-          "publishedAt": "2026-04-07T12:27:48Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": []
-        }
-      },
-      {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-13T05:13:11Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-release-hub",
-        "nameWithOwner": "Harzva/harzva-release-hub",
-        "url": "https://github.com/Harzva/harzva-release-hub",
-        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-12T18:26:25Z",
-        "updatedAt": "2026-11-12T12:26:19Z",
-        "createdAt": "2026-05-14T09:29:34Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-release-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-pages-hub",
-        "nameWithOwner": "Harzva/harzva-pages-hub",
-        "url": "https://github.com/Harzva/harzva-pages-hub",
-        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-12T18:18:09Z",
-        "updatedAt": "2026-11-12T12:15:33Z",
-        "createdAt": "2026-05-14T09:29:39Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-pages-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
       },
       {
         "name": "game-ddl",
@@ -2204,6 +2238,40 @@
     ],
     "Skills and Agent Workflows": [
       {
+        "name": "harzva-skills-hub",
+        "nameWithOwner": "Harzva/harzva-skills-hub",
+        "url": "https://github.com/Harzva/harzva-skills-hub",
+        "description": "Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-13T17:41:41Z",
+        "updatedAt": "2026-11-12T12:09:21Z",
+        "createdAt": "2026-05-14T09:29:45Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-skills-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-skills-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "bot-studio-plugins",
         "nameWithOwner": "Harzva/bot-studio-plugins",
         "url": "https://github.com/Harzva/bot-studio-plugins",
@@ -2462,40 +2530,6 @@
         }
       },
       {
-        "name": "harzva-skills-hub",
-        "nameWithOwner": "Harzva/harzva-skills-hub",
-        "url": "https://github.com/Harzva/harzva-skills-hub",
-        "description": "Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-12T18:11:25Z",
-        "updatedAt": "2026-11-12T12:09:21Z",
-        "createdAt": "2026-05-14T09:29:45Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-skills-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-skills-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "EdgeDeck",
         "nameWithOwner": "Harzva/EdgeDeck",
         "url": "https://github.com/Harzva/EdgeDeck",
@@ -2548,7 +2582,7 @@
               "name": "appcast.xml",
               "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
               "size": 1071,
-              "downloadCount": 6,
+              "downloadCount": 7,
               "contentType": "application/octet-stream"
             },
             {
@@ -3145,7 +3179,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6125,
+              "downloadCount": 6152,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3193,7 +3227,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6316,
+              "downloadCount": 6343,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3283,7 +3317,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5448,
+              "downloadCount": 5475,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3404,7 +3438,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6371,
+              "downloadCount": 6398,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3451,7 +3485,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5835,
+              "downloadCount": 5862,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3768,28 +3802,28 @@
               "name": "elsevier-skills-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
               "size": 53240882,
-              "downloadCount": 16,
+              "downloadCount": 17,
               "contentType": "application/zip"
             },
             {
               "name": "ieee-skills-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
               "size": 92831483,
-              "downloadCount": 10,
+              "downloadCount": 11,
               "contentType": "application/zip"
             },
             {
               "name": "journal-skill-suites-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
               "size": 148992508,
-              "downloadCount": 8,
+              "downloadCount": 9,
               "contentType": "application/zip"
             },
             {
               "name": "main-figure-site-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
               "size": 4676658,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "contentType": "application/zip"
             }
           ]
@@ -6410,7 +6444,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6316,
+      "downloadCount": 6343,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6428,7 +6462,7 @@
       "assetName": "elsevier-skills-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
       "size": 53240882,
-      "downloadCount": 16,
+      "downloadCount": 17,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6446,7 +6480,7 @@
       "assetName": "ieee-skills-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
       "size": 92831483,
-      "downloadCount": 10,
+      "downloadCount": 11,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6464,7 +6498,7 @@
       "assetName": "journal-skill-suites-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
       "size": 148992508,
-      "downloadCount": 8,
+      "downloadCount": 9,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6482,7 +6516,7 @@
       "assetName": "main-figure-site-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
       "size": 4676658,
-      "downloadCount": 4,
+      "downloadCount": 5,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6518,7 +6552,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6125,
+      "downloadCount": 6152,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6914,7 +6948,7 @@
       "assetName": "appcast.xml",
       "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
       "size": 1071,
-      "downloadCount": 6,
+      "downloadCount": 7,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "EdgeDeck v0.9.6",
@@ -7526,7 +7560,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5448,
+      "downloadCount": 5475,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7598,7 +7632,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6371,
+      "downloadCount": 6398,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7670,7 +7704,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5835,
+      "downloadCount": 5862,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8071,7 +8105,7 @@
         "assetName": "appcast.xml",
         "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
         "size": 1071,
-        "downloadCount": 6,
+        "downloadCount": 7,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "EdgeDeck v0.9.6",
@@ -8433,7 +8467,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6125,
+        "downloadCount": 6152,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -8651,7 +8685,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6316,
+        "downloadCount": 6343,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8669,7 +8703,7 @@
         "assetName": "elsevier-skills-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
         "size": 53240882,
-        "downloadCount": 16,
+        "downloadCount": 17,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -8687,7 +8721,7 @@
         "assetName": "ieee-skills-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
         "size": 92831483,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -8705,7 +8739,7 @@
         "assetName": "journal-skill-suites-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
         "size": 148992508,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -8723,7 +8757,7 @@
         "assetName": "main-figure-site-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
         "size": 4676658,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -8761,7 +8795,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5835,
+        "downloadCount": 5862,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -9303,7 +9337,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5448,
+        "downloadCount": 5475,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -9339,7 +9373,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6371,
+        "downloadCount": 6398,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -9362,7 +9396,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-13T05:13:11Z",
+      "pushedAt": "2026-12-14T04:23:50Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -9845,6 +9879,40 @@
       }
     },
     {
+      "name": "botstudio-game-arena",
+      "nameWithOwner": "Harzva/botstudio-game-arena",
+      "url": "https://github.com/Harzva/botstudio-game-arena",
+      "description": "Bot Studio AI Game Arena (Ep.01) — Real 10-model Tank Battle Royale bots, 520+ Dou Di Zhu CoT audit logs, Token ledger & interactive GitHub Pages spectator",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "JavaScript"
+      },
+      "pushedAt": "2026-12-14T09:10:41Z",
+      "updatedAt": "2026-12-14T09:10:46Z",
+      "createdAt": "2026-12-14T09:10:12Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/botstudio-game-arena/",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/botstudio-game-arena",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/botstudio-game-arena/",
+        "status": "built",
+        "source": {
+          "branch": "main",
+          "path": "/docs"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": null
+    },
+    {
       "name": "CampusAgent-QA",
       "nameWithOwner": "Harzva/CampusAgent-QA",
       "url": "https://github.com/Harzva/CampusAgent-QA",
@@ -10192,7 +10260,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 6,
+            "downloadCount": 7,
             "contentType": "application/octet-stream"
           },
           {
@@ -10461,7 +10529,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-12T18:18:09Z",
+      "pushedAt": "2026-12-13T17:47:21Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -10529,7 +10597,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-12T18:26:25Z",
+      "pushedAt": "2026-12-13T17:56:38Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -10563,7 +10631,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-12T18:11:25Z",
+      "pushedAt": "2026-12-13T17:41:41Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -10714,7 +10782,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-13T13:41:06Z",
+      "pushedAt": "2026-12-14T14:38:06Z",
       "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -10974,28 +11042,28 @@
             "name": "elsevier-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
             "size": 53240882,
-            "downloadCount": 16,
+            "downloadCount": 17,
             "contentType": "application/zip"
           },
           {
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "contentType": "application/zip"
           },
           {
             "name": "journal-skill-suites-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
             "size": 148992508,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/zip"
           },
           {
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 4,
+            "downloadCount": 5,
             "contentType": "application/zip"
           }
         ]
@@ -11768,7 +11836,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6316,
+            "downloadCount": 6343,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11813,7 +11881,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6125,
+            "downloadCount": 6152,
             "contentType": "application/x-gtar"
           }
         ]
@@ -11858,7 +11926,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5448,
+            "downloadCount": 5475,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12117,7 +12185,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5835,
+            "downloadCount": 5862,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12207,7 +12275,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6371,
+            "downloadCount": 6398,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12361,7 +12429,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 6,
+            "downloadCount": 7,
             "contentType": "application/octet-stream"
           },
           {
@@ -12577,7 +12645,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-13T13:41:06Z",
+      "pushedAt": "2026-12-14T14:38:06Z",
       "updatedAt": "2026-12-07T08:10:42Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -12807,28 +12875,28 @@
             "name": "elsevier-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
             "size": 53240882,
-            "downloadCount": 16,
+            "downloadCount": 17,
             "contentType": "application/zip"
           },
           {
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "contentType": "application/zip"
           },
           {
             "name": "journal-skill-suites-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
             "size": 148992508,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/zip"
           },
           {
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 4,
+            "downloadCount": 5,
             "contentType": "application/zip"
           }
         ]
@@ -13518,7 +13586,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6316,
+            "downloadCount": 6343,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13563,7 +13631,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6125,
+            "downloadCount": 6152,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13608,7 +13676,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5448,
+            "downloadCount": 5475,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13852,7 +13920,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5835,
+            "downloadCount": 5862,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14200,7 +14268,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6371,
+            "downloadCount": 6398,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14337,7 +14405,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 6,
+            "downloadCount": 7,
             "contentType": "application/octet-stream"
           },
           {
@@ -14627,7 +14695,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-12T18:11:25Z",
+      "pushedAt": "2026-12-13T17:41:41Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -14817,28 +14885,28 @@
             "name": "elsevier-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
             "size": 53240882,
-            "downloadCount": 16,
+            "downloadCount": 17,
             "contentType": "application/zip"
           },
           {
             "name": "ieee-skills-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
             "size": 92831483,
-            "downloadCount": 10,
+            "downloadCount": 11,
             "contentType": "application/zip"
           },
           {
             "name": "journal-skill-suites-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
             "size": 148992508,
-            "downloadCount": 8,
+            "downloadCount": 9,
             "contentType": "application/zip"
           },
           {
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 4,
+            "downloadCount": 5,
             "contentType": "application/zip"
           }
         ]
