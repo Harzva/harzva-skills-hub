@@ -111,21 +111,21 @@
           "name": "desktop-plugin-catalog-algorithm-lab.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-algorithm-lab.json",
           "size": 18316,
-          "downloadCount": 13,
+          "downloadCount": 14,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-botbar.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-botbar.json",
           "size": 3658,
-          "downloadCount": 17,
+          "downloadCount": 18,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-mac-computer.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-mac-computer.json",
           "size": 5310,
-          "downloadCount": 16,
+          "downloadCount": 17,
           "contentType": "application/json"
         },
         {
@@ -139,14 +139,14 @@
           "name": "desktop-plugin-catalog-nas.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-nas.json",
           "size": 4844,
-          "downloadCount": 20,
+          "downloadCount": 21,
           "contentType": "application/json"
         },
         {
           "name": "desktop-plugin-catalog-openscreen.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog-openscreen.json",
           "size": 2888,
-          "downloadCount": 15,
+          "downloadCount": 16,
           "contentType": "application/json"
         },
         {
@@ -160,7 +160,7 @@
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
           "size": 93314,
-          "downloadCount": 22,
+          "downloadCount": 23,
           "contentType": "application/json"
         },
         {
@@ -624,7 +624,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6362,
+          "downloadCount": 6379,
           "contentType": "application/x-gtar"
         }
       ]
@@ -669,7 +669,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6171,
+          "downloadCount": 6187,
           "contentType": "application/x-gtar"
         }
       ]
@@ -714,7 +714,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5494,
+          "downloadCount": 5511,
           "contentType": "application/x-gtar"
         }
       ]
@@ -958,7 +958,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 5881,
+          "downloadCount": 5899,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1306,7 +1306,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6417,
+          "downloadCount": 6434,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1443,7 +1443,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/octet-stream"
         },
         {
@@ -1733,7 +1733,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-14T19:14:03Z",
+    "pushedAt": "2026-12-15T23:05:30Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
