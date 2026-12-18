@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-17T09:49:41.973673+00:00",
+    "generatedAt": "2026-12-18T09:36:33.839492+00:00",
     "owner": "Harzva",
     "mode": "skills",
     "publicRepositories": 180,
@@ -680,97 +680,6 @@
     ],
     "Pages and Live Demos": [
       {
-        "name": "harzva-project-atlas",
-        "nameWithOwner": "Harzva/harzva-project-atlas",
-        "url": "https://github.com/Harzva/harzva-project-atlas",
-        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-17T09:48:18Z",
-        "updatedAt": "2026-11-12T12:07:09Z",
-        "createdAt": "2026-05-14T09:27:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-project-atlas/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "context-wrapped",
-        "nameWithOwner": "Harzva/context-wrapped",
-        "url": "https://github.com/Harzva/context-wrapped",
-        "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-12-17T09:39:43Z",
-        "updatedAt": "2026-12-16T04:53:55Z",
-        "createdAt": "2026-12-16T03:41:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.online/context-wrapped/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/context-wrapped",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/context-wrapped/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-          "tagName": "v2.1.0",
-          "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-          "publishedAt": "2026-12-16T05:36:45Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": [
-            {
-              "name": "context-wrapped.html",
-              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-              "size": 274117,
-              "downloadCount": 4,
-              "contentType": "text/html; charset=utf-8"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
-              "size": 87,
-              "downloadCount": 3,
-              "contentType": "text/plain; charset=utf-8"
-            }
-          ]
-        }
-      },
-      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -781,7 +690,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-17T06:17:36Z",
+        "pushedAt": "2026-12-18T05:42:00Z",
         "updatedAt": "2026-12-15T07:05:27Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -834,7 +743,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-16T21:44:04Z",
+        "pushedAt": "2026-12-17T18:26:02Z",
         "updatedAt": "2026-12-03T07:06:14Z",
         "createdAt": "2026-05-12T09:49:47Z",
         "defaultBranchRef": {
@@ -858,6 +767,63 @@
         "latestRelease": null
       },
       {
+        "name": "context-wrapped",
+        "nameWithOwner": "Harzva/context-wrapped",
+        "url": "https://github.com/Harzva/context-wrapped",
+        "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-17T14:48:31Z",
+        "updatedAt": "2026-12-16T04:53:55Z",
+        "createdAt": "2026-12-16T03:41:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.online/context-wrapped/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/context-wrapped",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/context-wrapped/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
+          "tagName": "v2.1.0",
+          "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
+          "publishedAt": "2026-12-16T05:36:45Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "context-wrapped.html",
+              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
+              "size": 274117,
+              "downloadCount": 4,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
+              "size": 87,
+              "downloadCount": 3,
+              "contentType": "text/plain; charset=utf-8"
+            }
+          ]
+        }
+      },
+      {
         "name": "harzva-release-hub",
         "nameWithOwner": "Harzva/harzva-release-hub",
         "url": "https://github.com/Harzva/harzva-release-hub",
@@ -868,7 +834,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-16T14:32:03Z",
+        "pushedAt": "2026-12-17T09:59:52Z",
         "updatedAt": "2026-11-12T12:26:19Z",
         "createdAt": "2026-05-14T09:29:34Z",
         "defaultBranchRef": {
@@ -902,7 +868,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-16T14:26:35Z",
+        "pushedAt": "2026-12-17T09:54:33Z",
         "updatedAt": "2026-11-12T12:15:33Z",
         "createdAt": "2026-05-14T09:29:39Z",
         "defaultBranchRef": {
@@ -916,6 +882,40 @@
         "pages": {
           "enabled": true,
           "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-project-atlas",
+        "nameWithOwner": "Harzva/harzva-project-atlas",
+        "url": "https://github.com/Harzva/harzva-project-atlas",
+        "description": "Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-17T09:48:18Z",
+        "updatedAt": "2026-11-12T12:07:09Z",
+        "createdAt": "2026-05-14T09:27:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-project-atlas/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-project-atlas/",
           "status": null,
           "source": {
             "branch": "main",
@@ -1798,42 +1798,42 @@
               "name": "gitmarket-android-experimental.apk",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
               "size": 15680751,
-              "downloadCount": 16,
+              "downloadCount": 17,
               "contentType": "application/vnd.android.package-archive"
             },
             {
               "name": "gitmarket-ios-simulator.zip",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-ios-simulator.zip",
               "size": 668441,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "contentType": "application/zip"
             },
             {
               "name": "gitmarket-linux-x86_64.tar.gz",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz",
               "size": 16906008,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "contentType": "application/gzip"
             },
             {
               "name": "gitmarket-macos-aarch64.tar.gz",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-aarch64.tar.gz",
               "size": 15523662,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/gzip"
             },
             {
               "name": "gitmarket-macos-x86_64.tar.gz",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-x86_64.tar.gz",
               "size": 15505070,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "contentType": "application/gzip"
             },
             {
               "name": "gitmarket-windows-x86_64.zip",
               "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-windows-x86_64.zip",
               "size": 15329580,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/zip"
             }
           ]
@@ -2305,7 +2305,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-16T14:23:22Z",
+        "pushedAt": "2026-12-17T09:49:43Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -3236,7 +3236,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6218,
+              "downloadCount": 6243,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3284,7 +3284,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6410,
+              "downloadCount": 6436,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3374,7 +3374,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5543,
+              "downloadCount": 5568,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3495,7 +3495,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6466,
+              "downloadCount": 6491,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3542,7 +3542,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5930,
+              "downloadCount": 5955,
               "contentType": "application/x-gtar"
             }
           ]
@@ -6537,7 +6537,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6410,
+      "downloadCount": 6436,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6645,7 +6645,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6218,
+      "downloadCount": 6243,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6663,7 +6663,7 @@
       "assetName": "gitmarket-linux-x86_64.tar.gz",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz",
       "size": 16906008,
-      "downloadCount": 0,
+      "downloadCount": 1,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "v0.3.8",
@@ -7113,7 +7113,7 @@
       "assetName": "gitmarket-macos-aarch64.tar.gz",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-aarch64.tar.gz",
       "size": 15523662,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
       "releaseName": "v0.3.8",
@@ -7131,7 +7131,7 @@
       "assetName": "gitmarket-macos-x86_64.tar.gz",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-x86_64.tar.gz",
       "size": 15505070,
-      "downloadCount": 0,
+      "downloadCount": 1,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
       "releaseName": "v0.3.8",
@@ -7149,7 +7149,7 @@
       "assetName": "gitmarket-windows-x86_64.zip",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-windows-x86_64.zip",
       "size": 15329580,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
       "releaseName": "v0.3.8",
@@ -7653,7 +7653,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5543,
+      "downloadCount": 5568,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7725,7 +7725,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6466,
+      "downloadCount": 6491,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7797,7 +7797,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5930,
+      "downloadCount": 5955,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7815,7 +7815,7 @@
       "assetName": "gitmarket-android-experimental.apk",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
       "size": 15680751,
-      "downloadCount": 16,
+      "downloadCount": 17,
       "kind": "Android APK",
       "functionCategory": "Mobile Apps",
       "releaseName": "v0.3.8",
@@ -7833,7 +7833,7 @@
       "assetName": "gitmarket-ios-simulator.zip",
       "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-ios-simulator.zip",
       "size": 668441,
-      "downloadCount": 0,
+      "downloadCount": 1,
       "kind": "Archive",
       "functionCategory": "Mobile Apps",
       "releaseName": "v0.3.8",
@@ -7908,7 +7908,7 @@
         "assetName": "gitmarket-android-experimental.apk",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
         "size": 15680751,
-        "downloadCount": 16,
+        "downloadCount": 17,
         "kind": "Android APK",
         "functionCategory": "Mobile Apps",
         "releaseName": "v0.3.8",
@@ -7926,7 +7926,7 @@
         "assetName": "gitmarket-ios-simulator.zip",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-ios-simulator.zip",
         "size": 668441,
-        "downloadCount": 0,
+        "downloadCount": 1,
         "kind": "Archive",
         "functionCategory": "Mobile Apps",
         "releaseName": "v0.3.8",
@@ -8450,7 +8450,7 @@
         "assetName": "gitmarket-macos-aarch64.tar.gz",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-aarch64.tar.gz",
         "size": 15523662,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
         "releaseName": "v0.3.8",
@@ -8468,7 +8468,7 @@
         "assetName": "gitmarket-macos-x86_64.tar.gz",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-x86_64.tar.gz",
         "size": 15505070,
-        "downloadCount": 0,
+        "downloadCount": 1,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
         "releaseName": "v0.3.8",
@@ -8486,7 +8486,7 @@
         "assetName": "gitmarket-windows-x86_64.zip",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-windows-x86_64.zip",
         "size": 15329580,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
         "releaseName": "v0.3.8",
@@ -8560,7 +8560,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6218,
+        "downloadCount": 6243,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -8578,7 +8578,7 @@
         "assetName": "gitmarket-linux-x86_64.tar.gz",
         "assetUrl": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz",
         "size": 16906008,
-        "downloadCount": 0,
+        "downloadCount": 1,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "v0.3.8",
@@ -8814,7 +8814,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6410,
+        "downloadCount": 6436,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8924,7 +8924,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5930,
+        "downloadCount": 5955,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -9466,7 +9466,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5543,
+        "downloadCount": 5568,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -9502,7 +9502,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6466,
+        "downloadCount": 6491,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -9525,7 +9525,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-16T21:44:04Z",
+      "pushedAt": "2026-12-17T18:26:02Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -10230,7 +10230,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-17T09:39:43Z",
+      "pushedAt": "2026-12-17T14:48:31Z",
       "updatedAt": "2026-12-16T04:53:55Z",
       "createdAt": "2026-12-16T03:41:13Z",
       "defaultBranchRef": {
@@ -10585,42 +10585,42 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 16,
+            "downloadCount": 17,
             "contentType": "application/vnd.android.package-archive"
           },
           {
             "name": "gitmarket-ios-simulator.zip",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-ios-simulator.zip",
             "size": 668441,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/zip"
           },
           {
             "name": "gitmarket-linux-x86_64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz",
             "size": 16906008,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-macos-aarch64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-aarch64.tar.gz",
             "size": 15523662,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-macos-x86_64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-x86_64.tar.gz",
             "size": 15505070,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-windows-x86_64.zip",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-windows-x86_64.zip",
             "size": 15329580,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/zip"
           }
         ]
@@ -10715,7 +10715,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-16T14:26:35Z",
+      "pushedAt": "2026-12-17T09:54:33Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -10783,7 +10783,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-16T14:32:03Z",
+      "pushedAt": "2026-12-17T09:59:52Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -10817,7 +10817,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-16T14:23:22Z",
+      "pushedAt": "2026-12-17T09:49:43Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -10968,7 +10968,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-17T06:17:36Z",
+      "pushedAt": "2026-12-18T05:42:00Z",
       "updatedAt": "2026-12-15T07:05:27Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11991,7 +11991,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-17T09:39:43Z",
+      "pushedAt": "2026-12-17T14:48:31Z",
       "updatedAt": "2026-12-16T04:53:55Z",
       "createdAt": "2026-12-16T03:41:13Z",
       "defaultBranchRef": {
@@ -12079,7 +12079,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6410,
+            "downloadCount": 6436,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12124,7 +12124,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6218,
+            "downloadCount": 6243,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12169,7 +12169,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5543,
+            "downloadCount": 5568,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12428,7 +12428,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5930,
+            "downloadCount": 5955,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12518,7 +12518,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6466,
+            "downloadCount": 6491,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12787,42 +12787,42 @@
             "name": "gitmarket-android-experimental.apk",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-android-experimental.apk",
             "size": 15680751,
-            "downloadCount": 16,
+            "downloadCount": 17,
             "contentType": "application/vnd.android.package-archive"
           },
           {
             "name": "gitmarket-ios-simulator.zip",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-ios-simulator.zip",
             "size": 668441,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/zip"
           },
           {
             "name": "gitmarket-linux-x86_64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-linux-x86_64.tar.gz",
             "size": 16906008,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-macos-aarch64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-aarch64.tar.gz",
             "size": 15523662,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-macos-x86_64.tar.gz",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-macos-x86_64.tar.gz",
             "size": 15505070,
-            "downloadCount": 0,
+            "downloadCount": 1,
             "contentType": "application/gzip"
           },
           {
             "name": "gitmarket-windows-x86_64.zip",
             "url": "https://github.com/Harzva/GitReleaseMarket/releases/download/v0.3.8/gitmarket-windows-x86_64.zip",
             "size": 15329580,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/zip"
           }
         ]
@@ -12888,7 +12888,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-17T06:17:36Z",
+      "pushedAt": "2026-12-18T05:42:00Z",
       "updatedAt": "2026-12-15T07:05:27Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -13829,7 +13829,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6410,
+            "downloadCount": 6436,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13874,7 +13874,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6218,
+            "downloadCount": 6243,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13919,7 +13919,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5543,
+            "downloadCount": 5568,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14163,7 +14163,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5930,
+            "downloadCount": 5955,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14511,7 +14511,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6466,
+            "downloadCount": 6491,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14938,7 +14938,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-16T14:23:22Z",
+      "pushedAt": "2026-12-17T09:49:43Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
