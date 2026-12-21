@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-20T09:22:35.518335+00:00",
+    "generatedAt": "2026-12-21T10:34:13.541698+00:00",
     "owner": "Harzva",
     "mode": "skills",
     "publicRepositories": 180,
@@ -680,40 +680,6 @@
     ],
     "Pages and Live Demos": [
       {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-20T06:19:21Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -724,7 +690,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-20T05:26:18Z",
+        "pushedAt": "2026-12-21T05:59:04Z",
         "updatedAt": "2026-12-19T01:01:32Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -767,6 +733,40 @@
         }
       },
       {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-20T17:45:54Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
         "name": "harzva-release-hub",
         "nameWithOwner": "Harzva/harzva-release-hub",
         "url": "https://github.com/Harzva/harzva-release-hub",
@@ -777,7 +777,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-19T09:22:17Z",
+        "pushedAt": "2026-12-20T09:30:26Z",
         "updatedAt": "2026-11-12T12:26:19Z",
         "createdAt": "2026-05-14T09:29:34Z",
         "defaultBranchRef": {
@@ -811,7 +811,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-19T09:16:10Z",
+        "pushedAt": "2026-12-20T09:26:07Z",
         "updatedAt": "2026-11-12T12:15:33Z",
         "createdAt": "2026-05-14T09:29:39Z",
         "defaultBranchRef": {
@@ -845,7 +845,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-19T09:12:03Z",
+        "pushedAt": "2026-12-20T09:21:47Z",
         "updatedAt": "2026-11-12T12:07:09Z",
         "createdAt": "2026-05-14T09:27:13Z",
         "defaultBranchRef": {
@@ -1037,28 +1037,28 @@
               "name": "AUDIT-REPORT.md",
               "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
               "size": 4004,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/octet-stream"
             },
             {
               "name": "Bot.Studio-1.0.39-arm64.dmg",
               "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
               "size": 414600416,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "release-check.json",
               "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
               "size": 15634,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "contentType": "application/json"
             },
             {
               "name": "SHA256SUMS",
               "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
               "size": 94,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/octet-stream"
             }
           ]
@@ -1383,7 +1383,7 @@
               "name": "mobilecode-v0.1.0.apk",
               "url": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
               "size": 53051517,
-              "downloadCount": 126,
+              "downloadCount": 127,
               "contentType": "application/vnd.android.package-archive"
             }
           ]
@@ -2305,7 +2305,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-19T09:13:29Z",
+        "pushedAt": "2026-12-20T09:22:36Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -3175,7 +3175,7 @@
         },
         "homepageUrl": "",
         "stargazerCount": 0,
-        "forkCount": 0,
+        "forkCount": 1,
         "repositoryTopics": [
           "deepseek-harness",
           "dsh-plugin",
@@ -3236,7 +3236,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6282,
+              "downloadCount": 6313,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3284,7 +3284,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6475,
+              "downloadCount": 6507,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3374,7 +3374,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5607,
+              "downloadCount": 5638,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3495,7 +3495,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6530,
+              "downloadCount": 6563,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3542,7 +3542,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 5994,
+              "downloadCount": 6025,
               "contentType": "application/x-gtar"
             }
           ]
@@ -6537,7 +6537,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6475,
+      "downloadCount": 6507,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6645,7 +6645,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6282,
+      "downloadCount": 6313,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -6735,7 +6735,7 @@
       "assetName": "Bot.Studio-1.0.39-arm64.dmg",
       "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
       "size": 414600416,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "kind": "macOS",
       "functionCategory": "Desktop Apps",
       "releaseName": "Bot Studio 1.0.39",
@@ -7221,7 +7221,7 @@
       "assetName": "AUDIT-REPORT.md",
       "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
       "size": 4004,
-      "downloadCount": 2,
+      "downloadCount": 3,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
       "releaseName": "Bot Studio 1.0.39",
@@ -7239,7 +7239,7 @@
       "assetName": "release-check.json",
       "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
       "size": 15634,
-      "downloadCount": 1,
+      "downloadCount": 2,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
       "releaseName": "Bot Studio 1.0.39",
@@ -7257,7 +7257,7 @@
       "assetName": "SHA256SUMS",
       "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
       "size": 94,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "kind": "Release Asset",
       "functionCategory": "General Utilities",
       "releaseName": "Bot Studio 1.0.39",
@@ -7653,7 +7653,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5607,
+      "downloadCount": 5638,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7725,7 +7725,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6530,
+      "downloadCount": 6563,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7797,7 +7797,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 5994,
+      "downloadCount": 6025,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -7887,7 +7887,7 @@
       "assetName": "mobilecode-v0.1.0.apk",
       "assetUrl": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
       "size": 53051517,
-      "downloadCount": 126,
+      "downloadCount": 127,
       "kind": "Android APK",
       "functionCategory": "Mobile Apps",
       "releaseName": "MobileCode v0.1.0 Android APK",
@@ -7980,7 +7980,7 @@
         "assetName": "mobilecode-v0.1.0.apk",
         "assetUrl": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
         "size": 53051517,
-        "downloadCount": 126,
+        "downloadCount": 127,
         "kind": "Android APK",
         "functionCategory": "Mobile Apps",
         "releaseName": "MobileCode v0.1.0 Android APK",
@@ -8000,7 +8000,7 @@
         "assetName": "Bot.Studio-1.0.39-arm64.dmg",
         "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
         "size": 414600416,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "kind": "macOS",
         "functionCategory": "Desktop Apps",
         "releaseName": "Bot Studio 1.0.39",
@@ -8560,7 +8560,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6282,
+        "downloadCount": 6313,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -8814,7 +8814,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6475,
+        "downloadCount": 6507,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -8924,7 +8924,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 5994,
+        "downloadCount": 6025,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8944,7 +8944,7 @@
         "assetName": "AUDIT-REPORT.md",
         "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
         "size": 4004,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
         "releaseName": "Bot Studio 1.0.39",
@@ -8962,7 +8962,7 @@
         "assetName": "release-check.json",
         "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
         "size": 15634,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
         "releaseName": "Bot Studio 1.0.39",
@@ -8980,7 +8980,7 @@
         "assetName": "SHA256SUMS",
         "assetUrl": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
         "size": 94,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "kind": "Release Asset",
         "functionCategory": "General Utilities",
         "releaseName": "Bot Studio 1.0.39",
@@ -9466,7 +9466,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5607,
+        "downloadCount": 5638,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -9502,7 +9502,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6530,
+        "downloadCount": 6563,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -9525,7 +9525,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-20T06:19:21Z",
+      "pushedAt": "2026-12-20T17:45:54Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -9980,28 +9980,28 @@
             "name": "AUDIT-REPORT.md",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
             "size": 4004,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/octet-stream"
           },
           {
             "name": "Bot.Studio-1.0.39-arm64.dmg",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
             "size": 414600416,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/x-apple-diskimage"
           },
           {
             "name": "release-check.json",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
             "size": 15634,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
             "size": 94,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream"
           }
         ]
@@ -10715,7 +10715,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-19T09:16:10Z",
+      "pushedAt": "2026-12-20T09:26:07Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -10749,7 +10749,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-19T09:12:03Z",
+      "pushedAt": "2026-12-20T09:21:47Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -10783,7 +10783,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-19T09:22:17Z",
+      "pushedAt": "2026-12-20T09:30:26Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -10817,7 +10817,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-19T09:13:29Z",
+      "pushedAt": "2026-12-20T09:22:36Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -10968,7 +10968,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-20T05:26:18Z",
+      "pushedAt": "2026-12-21T05:59:04Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11136,7 +11136,7 @@
             "name": "mobilecode-v0.1.0.apk",
             "url": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
             "size": 53051517,
-            "downloadCount": 126,
+            "downloadCount": 127,
             "contentType": "application/vnd.android.package-archive"
           }
         ]
@@ -11652,28 +11652,28 @@
             "name": "AUDIT-REPORT.md",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/AUDIT-REPORT.md",
             "size": 4004,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/octet-stream"
           },
           {
             "name": "Bot.Studio-1.0.39-arm64.dmg",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
             "size": 414600416,
-            "downloadCount": 2,
+            "downloadCount": 3,
             "contentType": "application/x-apple-diskimage"
           },
           {
             "name": "release-check.json",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/release-check.json",
             "size": 15634,
-            "downloadCount": 1,
+            "downloadCount": 2,
             "contentType": "application/json"
           },
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
             "size": 94,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream"
           }
         ]
@@ -12079,7 +12079,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6475,
+            "downloadCount": 6507,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12124,7 +12124,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6282,
+            "downloadCount": 6313,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12169,7 +12169,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5607,
+            "downloadCount": 5638,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12365,7 +12365,7 @@
       },
       "homepageUrl": "",
       "stargazerCount": 0,
-      "forkCount": 0,
+      "forkCount": 1,
       "repositoryTopics": [
         "deepseek-harness",
         "dsh-plugin",
@@ -12428,7 +12428,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5994,
+            "downloadCount": 6025,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12518,7 +12518,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6530,
+            "downloadCount": 6563,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12888,7 +12888,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-20T05:26:18Z",
+      "pushedAt": "2026-12-21T05:59:04Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -13031,7 +13031,7 @@
             "name": "mobilecode-v0.1.0.apk",
             "url": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
             "size": 53051517,
-            "downloadCount": 126,
+            "downloadCount": 127,
             "contentType": "application/vnd.android.package-archive"
           }
         ]
@@ -13829,7 +13829,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6475,
+            "downloadCount": 6507,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13874,7 +13874,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6282,
+            "downloadCount": 6313,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13919,7 +13919,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5607,
+            "downloadCount": 5638,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14073,7 +14073,7 @@
       },
       "homepageUrl": "",
       "stargazerCount": 0,
-      "forkCount": 0,
+      "forkCount": 1,
       "repositoryTopics": [
         "deepseek-harness",
         "dsh-plugin",
@@ -14163,7 +14163,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 5994,
+            "downloadCount": 6025,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14511,7 +14511,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6530,
+            "downloadCount": 6563,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14938,7 +14938,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-19T09:13:29Z",
+      "pushedAt": "2026-12-20T09:22:36Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
