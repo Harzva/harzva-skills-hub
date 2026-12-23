@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-22T07:32:40Z",
+    "pushedAt": "2026-12-23T07:15:28Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -308,7 +308,7 @@
     },
     "homepageUrl": "",
     "stargazerCount": 0,
-    "forkCount": 1,
+    "forkCount": 0,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/ai-aggregator-hub",
     "pages": {
@@ -1071,7 +1071,7 @@
     },
     "homepageUrl": "https://harzva.github.io/botstudio-game-arena/",
     "stargazerCount": 0,
-    "forkCount": 0,
+    "forkCount": 1,
     "repositoryTopics": [],
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/botstudio-game-arena",
     "pages": {
@@ -1698,6 +1698,40 @@
     "latestRelease": null
   },
   {
+    "name": "dot-autoloop",
+    "nameWithOwner": "Harzva/dot-autoloop",
+    "url": "https://github.com/Harzva/dot-autoloop",
+    "description": "用 Dot 访问本机项目、持续推进、恢复中断和定时复查。12 个可复用场景、Spider 文件夹地图、离线指令生成器与 6 个真实项目的执行记录。",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-23T00:34:32Z",
+    "updatedAt": "2026-12-23T00:35:11Z",
+    "createdAt": "2026-12-22T23:56:29Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/dot-autoloop/story.html",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/dot-autoloop/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "httpsEnforced": true
+    },
+    "latestRelease": null
+  },
+  {
     "name": "dsh-agent-project-sync",
     "nameWithOwner": "Harzva/dsh-agent-project-sync",
     "url": "https://github.com/Harzva/dsh-agent-project-sync",
@@ -1739,7 +1773,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6525,
+          "downloadCount": 6565,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1784,7 +1818,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6329,
+          "downloadCount": 6361,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1829,7 +1863,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5654,
+          "downloadCount": 5684,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2205,7 +2239,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 6041,
+          "downloadCount": 6073,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2553,7 +2587,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6579,
+          "downloadCount": 6610,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2778,7 +2812,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 11,
+          "downloadCount": 12,
           "contentType": "application/octet-stream"
         },
         {
@@ -3457,7 +3491,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-21T10:39:04Z",
+    "pushedAt": "2026-12-22T10:17:00Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3491,7 +3525,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-21T10:32:57Z",
+    "pushedAt": "2026-12-22T10:11:57Z",
     "updatedAt": "2026-11-12T12:07:09Z",
     "createdAt": "2026-05-14T09:27:13Z",
     "defaultBranchRef": {
@@ -3525,7 +3559,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-21T10:47:01Z",
+    "pushedAt": "2026-12-22T10:25:10Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3559,7 +3593,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-21T10:34:14Z",
+    "pushedAt": "2026-12-22T10:13:20Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3803,7 +3837,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-22T06:53:31Z",
+    "pushedAt": "2026-12-23T06:21:24Z",
     "updatedAt": "2026-12-19T01:01:32Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -4178,7 +4212,7 @@
           "name": "mobilecode-v0.1.0.apk",
           "url": "https://github.com/Harzva/mobilecode/releases/download/v0.1.0/mobilecode-v0.1.0.apk",
           "size": 53051517,
-          "downloadCount": 127,
+          "downloadCount": 128,
           "contentType": "application/vnd.android.package-archive"
         }
       ]
@@ -4715,6 +4749,48 @@
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/roundtable-bot",
     "pages": {
       "enabled": false
+    },
+    "latestRelease": null
+  },
+  {
+    "name": "swarm-power",
+    "nameWithOwner": "Harzva/swarm-power",
+    "url": "https://github.com/Harzva/swarm-power",
+    "description": "为你的 Antigravity Swarm 开启狂暴模式 | Deep internals teardown, /swarmpro 6-16x high-concurrency skill, roster composer & local board replay studio",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "pushedAt": "2026-12-23T01:36:22Z",
+    "updatedAt": "2026-12-23T00:24:12Z",
+    "createdAt": "2026-12-23T00:18:12Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/swarm-power/",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [
+      "agent-orchestration",
+      "ai-agents",
+      "antigravity",
+      "developer-tools",
+      "gemini",
+      "multi-agent",
+      "swarm"
+    ],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/swarm-power",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/swarm-power/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "httpsEnforced": true
     },
     "latestRelease": null
   },
