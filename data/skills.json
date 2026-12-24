@@ -160,7 +160,7 @@
           "name": "desktop-plugin-catalog.json",
           "url": "https://github.com/Harzva/bot-studio-plugins/releases/download/bot-studio-plugins-1.0.39/desktop-plugin-catalog.json",
           "size": 93314,
-          "downloadCount": 23,
+          "downloadCount": 26,
           "contentType": "application/json"
         },
         {
@@ -624,7 +624,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6565,
+          "downloadCount": 6597,
           "contentType": "application/x-gtar"
         }
       ]
@@ -669,7 +669,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6361,
+          "downloadCount": 6392,
           "contentType": "application/x-gtar"
         }
       ]
@@ -714,7 +714,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5684,
+          "downloadCount": 5713,
           "contentType": "application/x-gtar"
         }
       ]
@@ -958,7 +958,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 6073,
+          "downloadCount": 6102,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1306,7 +1306,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6610,
+          "downloadCount": 6640,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1443,7 +1443,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 12,
+          "downloadCount": 13,
           "contentType": "application/octet-stream"
         },
         {
@@ -1733,7 +1733,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-22T10:13:20Z",
+    "pushedAt": "2026-12-23T09:58:58Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -2046,48 +2046,6 @@
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/rebuttal-skill-suite",
     "pages": {
       "enabled": false
-    },
-    "latestRelease": null
-  },
-  {
-    "name": "swarm-power",
-    "nameWithOwner": "Harzva/swarm-power",
-    "url": "https://github.com/Harzva/swarm-power",
-    "description": "为你的 Antigravity Swarm 开启狂暴模式 | Deep internals teardown, /swarmpro 6-16x high-concurrency skill, roster composer & local board replay studio",
-    "isPrivate": false,
-    "isArchived": false,
-    "isFork": false,
-    "primaryLanguage": {
-      "name": "HTML"
-    },
-    "pushedAt": "2026-12-23T01:36:22Z",
-    "updatedAt": "2026-12-23T00:24:12Z",
-    "createdAt": "2026-12-23T00:18:12Z",
-    "defaultBranchRef": {
-      "name": "main"
-    },
-    "homepageUrl": "https://harzva.github.io/swarm-power/",
-    "stargazerCount": 0,
-    "forkCount": 0,
-    "repositoryTopics": [
-      "agent-orchestration",
-      "ai-agents",
-      "antigravity",
-      "developer-tools",
-      "gemini",
-      "multi-agent",
-      "swarm"
-    ],
-    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/swarm-power",
-    "pages": {
-      "enabled": true,
-      "url": "https://harzva.github.io/swarm-power/",
-      "status": "built",
-      "source": {
-        "branch": "main",
-        "path": "/"
-      },
-      "httpsEnforced": true
     },
     "latestRelease": null
   },
