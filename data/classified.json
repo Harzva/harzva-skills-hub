@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generatedAt": "2026-12-24T10:22:24.261099+00:00",
+    "generatedAt": "2026-12-25T10:31:39.688178+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 183,
+    "publicRepositories": 184,
     "forks": 49,
     "pages": 44,
     "releases": 29,
@@ -13,6 +13,33 @@
   },
   "categories": {
     "AI Agents and LLM Systems": [
+      {
+        "name": "gemini_crew",
+        "nameWithOwner": "Harzva/gemini_crew",
+        "url": "https://github.com/Harzva/gemini_crew",
+        "description": "Native macOS MCP & CLI scheduler for Gemini.app with DevSpace chat lane, native Task, Your Gemini persistent agent stream, and 4-skin live progress cards",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Swift"
+        },
+        "pushedAt": "2026-12-24T19:56:24Z",
+        "updatedAt": "2026-12-24T19:54:56Z",
+        "createdAt": "2026-12-24T19:54:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/gemini_crew",
+        "pages": {
+          "enabled": false
+        },
+        "latestRelease": null
+      },
       {
         "name": "wemedia-promo-kit",
         "nameWithOwner": "Harzva/wemedia-promo-kit",
@@ -690,7 +717,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-24T10:20:31Z",
+        "pushedAt": "2026-12-25T10:29:57Z",
         "updatedAt": "2026-11-12T12:07:09Z",
         "createdAt": "2026-05-14T09:27:13Z",
         "defaultBranchRef": {
@@ -714,63 +741,6 @@
         "latestRelease": null
       },
       {
-        "name": "dot-autoloop",
-        "nameWithOwner": "Harzva/dot-autoloop",
-        "url": "https://github.com/Harzva/dot-autoloop",
-        "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Swift"
-        },
-        "pushedAt": "2026-12-24T07:48:27Z",
-        "updatedAt": "2026-12-24T04:10:35Z",
-        "createdAt": "2026-12-22T23:56:29Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/dot-autoloop/story.html",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/dot-autoloop/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "DotCrew.app dotcrew-v0.2.1",
-          "tagName": "dotcrew-v0.2.1",
-          "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-          "publishedAt": "2026-12-24T07:50:38Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": [
-            {
-              "name": "DotCrew-dotcrew-v0.2.1-macos.zip",
-              "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
-              "size": 2365550,
-              "downloadCount": 1,
-              "contentType": "application/zip"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
-              "size": 99,
-              "downloadCount": 1,
-              "contentType": "text/plain; charset=utf-8"
-            }
-          ]
-        }
-      },
-      {
         "name": "learn-likecc",
         "nameWithOwner": "Harzva/learn-likecc",
         "url": "https://github.com/Harzva/learn-likecc",
@@ -781,7 +751,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-24T06:30:17Z",
+        "pushedAt": "2026-12-25T06:38:39Z",
         "updatedAt": "2026-12-19T01:01:32Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -824,6 +794,154 @@
         }
       },
       {
+        "name": "context-wrapped",
+        "nameWithOwner": "Harzva/context-wrapped",
+        "url": "https://github.com/Harzva/context-wrapped",
+        "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "JavaScript"
+        },
+        "pushedAt": "2026-12-24T20:28:54Z",
+        "updatedAt": "2026-12-16T04:53:55Z",
+        "createdAt": "2026-12-16T03:41:13Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.online/context-wrapped/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/context-wrapped",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/context-wrapped/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+          "tagName": "v2.3.1",
+          "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+          "publishedAt": "2026-12-24T20:29:00Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "context-wrapped.html",
+              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
+              "size": 1265898,
+              "downloadCount": 1,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
+              "size": 87,
+              "downloadCount": 1,
+              "contentType": "text/plain; charset=utf-8"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-24T19:30:53Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/docs"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "dot-autoloop",
+        "nameWithOwner": "Harzva/dot-autoloop",
+        "url": "https://github.com/Harzva/dot-autoloop",
+        "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Swift"
+        },
+        "pushedAt": "2026-12-24T19:30:17Z",
+        "updatedAt": "2026-12-24T04:10:35Z",
+        "createdAt": "2026-12-22T23:56:29Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/dot-autoloop/story.html",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/dot-autoloop/",
+          "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": {
+          "name": "DotCrew.app dotcrew-v0.2.3",
+          "tagName": "dotcrew-v0.2.3",
+          "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+          "publishedAt": "2026-12-24T11:38:30Z",
+          "prerelease": false,
+          "draft": false,
+          "assets": [
+            {
+              "name": "DotCrew-dotcrew-v0.2.3-macos.zip",
+              "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
+              "size": 2576213,
+              "downloadCount": 1,
+              "contentType": "application/zip"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt",
+              "size": 99,
+              "downloadCount": 1,
+              "contentType": "text/plain; charset=utf-8"
+            }
+          ]
+        }
+      },
+      {
         "name": "spidermap",
         "nameWithOwner": "Harzva/spidermap",
         "url": "https://github.com/Harzva/spidermap",
@@ -834,7 +952,7 @@
         "primaryLanguage": {
           "name": "JavaScript"
         },
-        "pushedAt": "2026-12-24T04:36:41Z",
+        "pushedAt": "2026-12-24T14:59:15Z",
         "updatedAt": "2026-12-24T05:30:04Z",
         "createdAt": "2026-12-24T03:08:56Z",
         "defaultBranchRef": {
@@ -849,6 +967,74 @@
           "enabled": true,
           "url": "https://harzva.github.io/spidermap/",
           "status": "built",
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-release-hub",
+        "nameWithOwner": "Harzva/harzva-release-hub",
+        "url": "https://github.com/Harzva/harzva-release-hub",
+        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-24T10:34:09Z",
+        "updatedAt": "2026-11-12T12:26:19Z",
+        "createdAt": "2026-05-14T09:29:34Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-release-hub/",
+          "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "harzva-pages-hub",
+        "nameWithOwner": "Harzva/harzva-pages-hub",
+        "url": "https://github.com/Harzva/harzva-pages-hub",
+        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-24T10:27:00Z",
+        "updatedAt": "2026-11-12T12:15:33Z",
+        "createdAt": "2026-05-14T09:29:39Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/harzva-pages-hub/",
+          "status": null,
           "source": {
             "branch": "main",
             "path": "/"
@@ -942,108 +1128,6 @@
         "latestRelease": null
       },
       {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "TypeScript"
-        },
-        "pushedAt": "2026-12-23T19:35:41Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-release-hub",
-        "nameWithOwner": "Harzva/harzva-release-hub",
-        "url": "https://github.com/Harzva/harzva-release-hub",
-        "description": "Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-23T10:18:44Z",
-        "updatedAt": "2026-11-12T12:26:19Z",
-        "createdAt": "2026-05-14T09:29:34Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-release-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-release-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "harzva-pages-hub",
-        "nameWithOwner": "Harzva/harzva-pages-hub",
-        "url": "https://github.com/Harzva/harzva-pages-hub",
-        "description": "Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "Python"
-        },
-        "pushedAt": "2026-12-23T10:05:23Z",
-        "updatedAt": "2026-11-12T12:15:33Z",
-        "createdAt": "2026-05-14T09:29:39Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.github.io/harzva-pages-hub/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/harzva-pages-hub/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
         "name": "game-ddl",
         "nameWithOwner": "Harzva/game-ddl",
         "url": "https://github.com/Harzva/game-ddl",
@@ -1076,63 +1160,6 @@
           "httpsEnforced": true
         },
         "latestRelease": null
-      },
-      {
-        "name": "context-wrapped",
-        "nameWithOwner": "Harzva/context-wrapped",
-        "url": "https://github.com/Harzva/context-wrapped",
-        "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-12-17T14:48:31Z",
-        "updatedAt": "2026-12-16T04:53:55Z",
-        "createdAt": "2026-12-16T03:41:13Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "https://harzva.online/context-wrapped/",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/context-wrapped",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/context-wrapped/",
-          "status": "built",
-          "source": {
-            "branch": "main",
-            "path": "/docs"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": {
-          "name": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-          "tagName": "v2.1.0",
-          "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-          "publishedAt": "2026-12-16T05:36:45Z",
-          "prerelease": false,
-          "draft": false,
-          "assets": [
-            {
-              "name": "context-wrapped.html",
-              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-              "size": 274117,
-              "downloadCount": 4,
-              "contentType": "text/html; charset=utf-8"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
-              "size": 87,
-              "downloadCount": 3,
-              "contentType": "text/plain; charset=utf-8"
-            }
-          ]
-        }
       },
       {
         "name": "botstudio-game-arena",
@@ -2438,7 +2465,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-23T09:58:58Z",
+        "pushedAt": "2026-12-24T10:22:25Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2779,7 +2806,7 @@
               "name": "EdgeDeck-0.9.6.dmg",
               "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
               "size": 36243665,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "contentType": "application/octet-stream"
             },
             {
@@ -3369,7 +3396,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6392,
+              "downloadCount": 6415,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3417,7 +3444,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6597,
+              "downloadCount": 6621,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3507,7 +3534,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5713,
+              "downloadCount": 5736,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3583,7 +3610,7 @@
               "name": "dsh-j-space-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz",
               "size": 88972,
-              "downloadCount": 9,
+              "downloadCount": 10,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3628,7 +3655,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6640,
+              "downloadCount": 6663,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3675,7 +3702,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 6102,
+              "downloadCount": 6125,
               "contentType": "application/x-gtar"
             }
           ]
@@ -6632,15 +6659,15 @@
       "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
       "language": "JavaScript",
       "assetName": "context-wrapped.html",
-      "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-      "size": 274117,
-      "downloadCount": 4,
+      "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
+      "size": 1265898,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "AI Agent Systems",
-      "releaseName": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-      "tagName": "v2.1.0",
-      "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-      "publishedAt": "2026-12-16T05:36:45Z",
+      "releaseName": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+      "tagName": "v2.3.1",
+      "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+      "publishedAt": "2026-12-24T20:29:00Z",
       "isFork": false
     },
     {
@@ -6650,15 +6677,15 @@
       "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
       "language": "JavaScript",
       "assetName": "SHA256SUMS.txt",
-      "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
+      "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
       "size": 87,
-      "downloadCount": 3,
+      "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "AI Agent Systems",
-      "releaseName": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-      "tagName": "v2.1.0",
-      "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-      "publishedAt": "2026-12-16T05:36:45Z",
+      "releaseName": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+      "tagName": "v2.3.1",
+      "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+      "publishedAt": "2026-12-24T20:29:00Z",
       "isFork": false
     },
     {
@@ -6668,15 +6695,15 @@
       "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
       "language": "Swift",
       "assetName": "SHA256SUMS.txt",
-      "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
+      "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt",
       "size": 99,
       "downloadCount": 1,
       "kind": "Release Asset",
       "functionCategory": "AI Agent Systems",
-      "releaseName": "DotCrew.app dotcrew-v0.2.1",
-      "tagName": "dotcrew-v0.2.1",
-      "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-      "publishedAt": "2026-12-24T07:50:38Z",
+      "releaseName": "DotCrew.app dotcrew-v0.2.3",
+      "tagName": "dotcrew-v0.2.3",
+      "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+      "publishedAt": "2026-12-24T11:38:30Z",
       "isFork": false
     },
     {
@@ -6688,7 +6715,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6597,
+      "downloadCount": 6621,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6796,7 +6823,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6392,
+      "downloadCount": 6415,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -7081,16 +7108,16 @@
       "repoUrl": "https://github.com/Harzva/dot-autoloop",
       "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
       "language": "Swift",
-      "assetName": "DotCrew-dotcrew-v0.2.1-macos.zip",
-      "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
-      "size": 2365550,
+      "assetName": "DotCrew-dotcrew-v0.2.3-macos.zip",
+      "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
+      "size": 2576213,
       "downloadCount": 1,
       "kind": "Archive",
       "functionCategory": "Desktop Apps",
-      "releaseName": "DotCrew.app dotcrew-v0.2.1",
-      "tagName": "dotcrew-v0.2.1",
-      "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-      "publishedAt": "2026-12-24T07:50:38Z",
+      "releaseName": "DotCrew.app dotcrew-v0.2.3",
+      "tagName": "dotcrew-v0.2.3",
+      "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+      "publishedAt": "2026-12-24T11:38:30Z",
       "isFork": false
     },
     {
@@ -7228,7 +7255,7 @@
       "assetName": "EdgeDeck-0.9.6.dmg",
       "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
       "size": 36243665,
-      "downloadCount": 3,
+      "downloadCount": 4,
       "kind": "macOS",
       "functionCategory": "Desktop Apps",
       "releaseName": "EdgeDeck v0.9.6",
@@ -7822,7 +7849,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5713,
+      "downloadCount": 5736,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7840,7 +7867,7 @@
       "assetName": "dsh-j-space-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz",
       "size": 88972,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-j-space v0.1.0",
@@ -7894,7 +7921,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6640,
+      "downloadCount": 6663,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -7966,7 +7993,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 6102,
+      "downloadCount": 6125,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8166,16 +8193,16 @@
         "repoUrl": "https://github.com/Harzva/dot-autoloop",
         "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
         "language": "Swift",
-        "assetName": "DotCrew-dotcrew-v0.2.1-macos.zip",
-        "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
-        "size": 2365550,
+        "assetName": "DotCrew-dotcrew-v0.2.3-macos.zip",
+        "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
+        "size": 2576213,
         "downloadCount": 1,
         "kind": "Archive",
         "functionCategory": "Desktop Apps",
-        "releaseName": "DotCrew.app dotcrew-v0.2.1",
-        "tagName": "dotcrew-v0.2.1",
-        "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-        "publishedAt": "2026-12-24T07:50:38Z",
+        "releaseName": "DotCrew.app dotcrew-v0.2.3",
+        "tagName": "dotcrew-v0.2.3",
+        "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+        "publishedAt": "2026-12-24T11:38:30Z",
         "isFork": false
       },
       {
@@ -8403,7 +8430,7 @@
         "assetName": "EdgeDeck-0.9.6.dmg",
         "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
         "size": 36243665,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "kind": "macOS",
         "functionCategory": "Desktop Apps",
         "releaseName": "EdgeDeck v0.9.6",
@@ -8747,7 +8774,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6392,
+        "downloadCount": 6415,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -8777,39 +8804,21 @@
     ],
     "AI Agent Systems": [
       {
-        "repo": "Harzva/dot-autoloop",
-        "repoName": "dot-autoloop",
-        "repoUrl": "https://github.com/Harzva/dot-autoloop",
-        "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
-        "language": "Swift",
-        "assetName": "SHA256SUMS.txt",
-        "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
-        "size": 99,
-        "downloadCount": 1,
-        "kind": "Release Asset",
-        "functionCategory": "AI Agent Systems",
-        "releaseName": "DotCrew.app dotcrew-v0.2.1",
-        "tagName": "dotcrew-v0.2.1",
-        "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-        "publishedAt": "2026-12-24T07:50:38Z",
-        "isFork": false
-      },
-      {
         "repo": "Harzva/context-wrapped",
         "repoName": "context-wrapped",
         "repoUrl": "https://github.com/Harzva/context-wrapped",
         "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
         "language": "JavaScript",
         "assetName": "context-wrapped.html",
-        "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-        "size": 274117,
-        "downloadCount": 4,
+        "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
+        "size": 1265898,
+        "downloadCount": 1,
         "kind": "Release Asset",
         "functionCategory": "AI Agent Systems",
-        "releaseName": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-        "tagName": "v2.1.0",
-        "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-        "publishedAt": "2026-12-16T05:36:45Z",
+        "releaseName": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+        "tagName": "v2.3.1",
+        "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+        "publishedAt": "2026-12-24T20:29:00Z",
         "isFork": false
       },
       {
@@ -8819,15 +8828,33 @@
         "description": "用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT.",
         "language": "JavaScript",
         "assetName": "SHA256SUMS.txt",
-        "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
+        "assetUrl": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
         "size": 87,
-        "downloadCount": 3,
+        "downloadCount": 1,
         "kind": "Release Asset",
         "functionCategory": "AI Agent Systems",
-        "releaseName": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-        "tagName": "v2.1.0",
-        "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-        "publishedAt": "2026-12-16T05:36:45Z",
+        "releaseName": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+        "tagName": "v2.3.1",
+        "releaseUrl": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+        "publishedAt": "2026-12-24T20:29:00Z",
+        "isFork": false
+      },
+      {
+        "repo": "Harzva/dot-autoloop",
+        "repoName": "dot-autoloop",
+        "repoUrl": "https://github.com/Harzva/dot-autoloop",
+        "description": "DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。",
+        "language": "Swift",
+        "assetName": "SHA256SUMS.txt",
+        "assetUrl": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt",
+        "size": 99,
+        "downloadCount": 1,
+        "kind": "Release Asset",
+        "functionCategory": "AI Agent Systems",
+        "releaseName": "DotCrew.app dotcrew-v0.2.3",
+        "tagName": "dotcrew-v0.2.3",
+        "releaseUrl": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+        "publishedAt": "2026-12-24T11:38:30Z",
         "isFork": false
       },
       {
@@ -9019,7 +9046,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6597,
+        "downloadCount": 6621,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -9129,7 +9156,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 6102,
+        "downloadCount": 6125,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -9671,7 +9698,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5713,
+        "downloadCount": 5736,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -9689,7 +9716,7 @@
         "assetName": "dsh-j-space-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz",
         "size": 88972,
-        "downloadCount": 9,
+        "downloadCount": 10,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-j-space v0.1.0",
@@ -9707,7 +9734,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6640,
+        "downloadCount": 6663,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -9730,7 +9757,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-23T19:35:41Z",
+      "pushedAt": "2026-12-24T19:30:53Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -10435,7 +10462,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-17T14:48:31Z",
+      "pushedAt": "2026-12-24T20:28:54Z",
       "updatedAt": "2026-12-16T04:53:55Z",
       "createdAt": "2026-12-16T03:41:13Z",
       "defaultBranchRef": {
@@ -10457,25 +10484,25 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-        "tagName": "v2.1.0",
-        "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-        "publishedAt": "2026-12-16T05:36:45Z",
+        "name": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+        "tagName": "v2.3.1",
+        "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+        "publishedAt": "2026-12-24T20:29:00Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "context-wrapped.html",
-            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-            "size": 274117,
-            "downloadCount": 4,
+            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
+            "size": 1265898,
+            "downloadCount": 1,
             "contentType": "text/html; charset=utf-8"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
             "size": 87,
-            "downloadCount": 3,
+            "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
           }
         ]
@@ -10533,7 +10560,7 @@
       "primaryLanguage": {
         "name": "Swift"
       },
-      "pushedAt": "2026-12-24T07:48:27Z",
+      "pushedAt": "2026-12-24T19:30:17Z",
       "updatedAt": "2026-12-24T04:10:35Z",
       "createdAt": "2026-12-22T23:56:29Z",
       "defaultBranchRef": {
@@ -10555,23 +10582,23 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "DotCrew.app dotcrew-v0.2.1",
-        "tagName": "dotcrew-v0.2.1",
-        "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-        "publishedAt": "2026-12-24T07:50:38Z",
+        "name": "DotCrew.app dotcrew-v0.2.3",
+        "tagName": "dotcrew-v0.2.3",
+        "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+        "publishedAt": "2026-12-24T11:38:30Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
-            "name": "DotCrew-dotcrew-v0.2.1-macos.zip",
-            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
-            "size": 2365550,
+            "name": "DotCrew-dotcrew-v0.2.3-macos.zip",
+            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
+            "size": 2576213,
             "downloadCount": 1,
             "contentType": "application/zip"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt",
             "size": 99,
             "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
@@ -10715,7 +10742,7 @@
             "name": "EdgeDeck-0.9.6.dmg",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
             "size": 36243665,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream"
           },
           {
@@ -10977,7 +11004,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-23T10:05:23Z",
+      "pushedAt": "2026-12-24T10:27:00Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -11011,7 +11038,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-24T10:20:31Z",
+      "pushedAt": "2026-12-25T10:29:57Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -11045,7 +11072,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-23T10:18:44Z",
+      "pushedAt": "2026-12-24T10:34:09Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -11079,7 +11106,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-23T09:58:58Z",
+      "pushedAt": "2026-12-24T10:22:25Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -11230,7 +11257,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-24T06:30:17Z",
+      "pushedAt": "2026-12-25T06:38:39Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11619,7 +11646,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-24T04:36:41Z",
+      "pushedAt": "2026-12-24T14:59:15Z",
       "updatedAt": "2026-12-24T05:30:04Z",
       "createdAt": "2026-12-24T03:08:56Z",
       "defaultBranchRef": {
@@ -12329,7 +12356,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-17T14:48:31Z",
+      "pushedAt": "2026-12-24T20:28:54Z",
       "updatedAt": "2026-12-16T04:53:55Z",
       "createdAt": "2026-12-16T03:41:13Z",
       "defaultBranchRef": {
@@ -12351,25 +12378,25 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "Context Wrapped 2.1 · 词云、五套皮肤与 13 幕年报",
-        "tagName": "v2.1.0",
-        "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.1.0",
-        "publishedAt": "2026-12-16T05:36:45Z",
+        "name": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
+        "tagName": "v2.3.1",
+        "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
+        "publishedAt": "2026-12-24T20:29:00Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
             "name": "context-wrapped.html",
-            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/context-wrapped.html",
-            "size": 274117,
-            "downloadCount": 4,
+            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
+            "size": 1265898,
+            "downloadCount": 1,
             "contentType": "text/html; charset=utf-8"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.1.0/SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
             "size": 87,
-            "downloadCount": 3,
+            "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
           }
         ]
@@ -12386,7 +12413,7 @@
       "primaryLanguage": {
         "name": "Swift"
       },
-      "pushedAt": "2026-12-24T07:48:27Z",
+      "pushedAt": "2026-12-24T19:30:17Z",
       "updatedAt": "2026-12-24T04:10:35Z",
       "createdAt": "2026-12-22T23:56:29Z",
       "defaultBranchRef": {
@@ -12408,23 +12435,23 @@
         "httpsEnforced": true
       },
       "latestRelease": {
-        "name": "DotCrew.app dotcrew-v0.2.1",
-        "tagName": "dotcrew-v0.2.1",
-        "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.1",
-        "publishedAt": "2026-12-24T07:50:38Z",
+        "name": "DotCrew.app dotcrew-v0.2.3",
+        "tagName": "dotcrew-v0.2.3",
+        "url": "https://github.com/Harzva/dot-autoloop/releases/tag/dotcrew-v0.2.3",
+        "publishedAt": "2026-12-24T11:38:30Z",
         "prerelease": false,
         "draft": false,
         "assets": [
           {
-            "name": "DotCrew-dotcrew-v0.2.1-macos.zip",
-            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/DotCrew-dotcrew-v0.2.1-macos.zip",
-            "size": 2365550,
+            "name": "DotCrew-dotcrew-v0.2.3-macos.zip",
+            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
+            "size": 2576213,
             "downloadCount": 1,
             "contentType": "application/zip"
           },
           {
             "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.1/SHA256SUMS.txt",
+            "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/SHA256SUMS.txt",
             "size": 99,
             "downloadCount": 1,
             "contentType": "text/plain; charset=utf-8"
@@ -12474,7 +12501,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6597,
+            "downloadCount": 6621,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12519,7 +12546,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6392,
+            "downloadCount": 6415,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12564,7 +12591,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5713,
+            "downloadCount": 5736,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12687,7 +12714,7 @@
             "name": "dsh-j-space-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz",
             "size": 88972,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12823,7 +12850,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 6102,
+            "downloadCount": 6125,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12913,7 +12940,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6640,
+            "downloadCount": 6663,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13074,7 +13101,7 @@
             "name": "EdgeDeck-0.9.6.dmg",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
             "size": 36243665,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream"
           },
           {
@@ -13283,7 +13310,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-24T06:30:17Z",
+      "pushedAt": "2026-12-25T06:38:39Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -14224,7 +14251,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6597,
+            "downloadCount": 6621,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14269,7 +14296,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6392,
+            "downloadCount": 6415,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14314,7 +14341,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5713,
+            "downloadCount": 5736,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14395,7 +14422,7 @@
             "name": "dsh-j-space-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-j-space/releases/download/v0.1.0/dsh-j-space-0.1.0.tgz",
             "size": 88972,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14558,7 +14585,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 6102,
+            "downloadCount": 6125,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14906,7 +14933,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6640,
+            "downloadCount": 6663,
             "contentType": "application/x-gtar"
           }
         ]
@@ -15050,7 +15077,7 @@
             "name": "EdgeDeck-0.9.6.dmg",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/EdgeDeck-0.9.6.dmg",
             "size": 36243665,
-            "downloadCount": 3,
+            "downloadCount": 4,
             "contentType": "application/octet-stream"
           },
           {
@@ -15333,7 +15360,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-23T09:58:58Z",
+      "pushedAt": "2026-12-24T10:22:25Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {

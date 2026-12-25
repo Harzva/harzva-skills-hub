@@ -14,7 +14,7 @@ A registry of Harzva Codex skills, workflow skills, and agent operating recipes.
 
 | Skill Repository | Language | Updated | Description |
 |---|---:|---:|---|
-| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 2026-12-23 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
+| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 2026-12-24 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
 | [bot-studio-plugins](https://github.com/Harzva/bot-studio-plugins) | Mixed | 2026-12-13 | Optional game previews and avatar materials for Bot Studio |
 | [EdgeDeck](https://github.com/Harzva/EdgeDeck) | Swift | 2026-12-12 | Ultra-light (~18 MB, 0% idle CPU) native macOS edge deck & AI agent dock with Venom liquid bezel interaction, 12+ declarative skins (Cards & Hairline), focus-mode widgets, and zero-compile plugin ecosystem. |
 | [web-ai-subagent](https://github.com/Harzva/web-ai-subagent) | JavaScript | 2026-12-09 | Zero-dependency local AI subagent CLI, MCP server & streaming workbench turning your logged-in Gemini, ChatGPT & DeepSeek web subscriptions into safe local subagents. |
@@ -89,5 +89,5 @@ This MetaRepo refreshes itself with GitHub Actions.
 - Data source: GitHub REST API.
 - Privacy default: public repositories only.
 - Private mode: set `META_INCLUDE_PRIVATE=true` and provide `META_GITHUB_TOKEN` only when the meta repository is private.
-- Generated at: `2026-12-24T10:22:24.261099+00:00`.
+- Generated at: `2026-12-25T10:31:39.688178+00:00`.
 - Private repositories omitted from this public output: `13`.
