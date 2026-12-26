@@ -116,7 +116,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-24T19:30:53Z",
+    "pushedAt": "2026-12-25T19:19:11Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -734,7 +734,7 @@
     "primaryLanguage": {
       "name": "JavaScript"
     },
-    "pushedAt": "2026-12-13T14:51:55Z",
+    "pushedAt": "2026-12-25T16:36:46Z",
     "updatedAt": "2026-12-16T09:05:15Z",
     "createdAt": "2026-10-18T02:04:10Z",
     "defaultBranchRef": {
@@ -774,7 +774,7 @@
           "name": "Bot.Studio-1.0.39-arm64.dmg",
           "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/Bot.Studio-1.0.39-arm64.dmg",
           "size": 414600416,
-          "downloadCount": 3,
+          "downloadCount": 6,
           "contentType": "application/x-apple-diskimage"
         },
         {
@@ -788,7 +788,7 @@
           "name": "SHA256SUMS",
           "url": "https://github.com/Harzva/bot-studio/releases/download/v1.0.39/SHA256SUMS",
           "size": 94,
-          "downloadCount": 4,
+          "downloadCount": 6,
           "contentType": "application/octet-stream"
         }
       ]
@@ -1523,7 +1523,7 @@
     "primaryLanguage": {
       "name": "JavaScript"
     },
-    "pushedAt": "2026-12-24T20:28:54Z",
+    "pushedAt": "2026-12-26T03:31:07Z",
     "updatedAt": "2026-12-16T04:53:55Z",
     "createdAt": "2026-12-16T03:41:13Z",
     "defaultBranchRef": {
@@ -1545,25 +1545,25 @@
       "httpsEnforced": true
     },
     "latestRelease": {
-      "name": "Context Wrapped 2.3.1 · 漫游手账 15 幕插画年报与 12 姿态太空猫 Harzva",
-      "tagName": "v2.3.1",
-      "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.3.1",
-      "publishedAt": "2026-12-24T20:29:00Z",
+      "name": "Context Wrapped v2.4.0 · 你最常用的编程语言",
+      "tagName": "v2.4.0",
+      "url": "https://github.com/Harzva/context-wrapped/releases/tag/v2.4.0",
+      "publishedAt": "2026-12-26T03:31:07Z",
       "prerelease": false,
       "draft": false,
       "assets": [
         {
           "name": "context-wrapped.html",
-          "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/context-wrapped.html",
-          "size": 1265898,
-          "downloadCount": 1,
+          "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.4.0/context-wrapped.html",
+          "size": 1282108,
+          "downloadCount": 2,
           "contentType": "text/html; charset=utf-8"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.3.1/SHA256SUMS.txt",
+          "url": "https://github.com/Harzva/context-wrapped/releases/download/v2.4.0/SHA256SUMS.txt",
           "size": 87,
-          "downloadCount": 1,
+          "downloadCount": 3,
           "contentType": "text/plain; charset=utf-8"
         }
       ]
@@ -1741,7 +1741,7 @@
           "name": "DotCrew-dotcrew-v0.2.3-macos.zip",
           "url": "https://github.com/Harzva/dot-autoloop/releases/download/dotcrew-v0.2.3/DotCrew-dotcrew-v0.2.3-macos.zip",
           "size": 2576213,
-          "downloadCount": 1,
+          "downloadCount": 2,
           "contentType": "application/zip"
         },
         {
@@ -1796,7 +1796,7 @@
           "name": "dsh-agent-project-sync-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
           "size": 14057,
-          "downloadCount": 6621,
+          "downloadCount": 6642,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1841,7 +1841,7 @@
           "name": "dsh-cli-store-0.3.0.tgz",
           "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
           "size": 24798,
-          "downloadCount": 6415,
+          "downloadCount": 6436,
           "contentType": "application/x-gtar"
         }
       ]
@@ -1886,7 +1886,7 @@
           "name": "dsh-control-plane-0.1.0.tgz",
           "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
           "size": 106806,
-          "downloadCount": 5736,
+          "downloadCount": 5757,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2262,7 +2262,7 @@
           "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
           "size": 21393,
-          "downloadCount": 6125,
+          "downloadCount": 6146,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2610,7 +2610,7 @@
           "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
           "size": 21023,
-          "downloadCount": 6663,
+          "downloadCount": 6684,
           "contentType": "application/x-gtar"
         }
       ]
@@ -2835,7 +2835,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 13,
+          "downloadCount": 14,
           "contentType": "application/octet-stream"
         },
         {
@@ -3043,9 +3043,9 @@
     "latestRelease": null
   },
   {
-    "name": "gemini_crew",
-    "nameWithOwner": "Harzva/gemini_crew",
-    "url": "https://github.com/Harzva/gemini_crew",
+    "name": "GeminiCrew",
+    "nameWithOwner": "Harzva/GeminiCrew",
+    "url": "https://github.com/Harzva/GeminiCrew",
     "description": "Native macOS MCP & CLI scheduler for Gemini.app with DevSpace chat lane, native Task, Your Gemini persistent agent stream, and 4-skin live progress cards",
     "isPrivate": false,
     "isArchived": false,
@@ -3053,8 +3053,8 @@
     "primaryLanguage": {
       "name": "Swift"
     },
-    "pushedAt": "2026-12-24T19:56:24Z",
-    "updatedAt": "2026-12-24T19:54:56Z",
+    "pushedAt": "2026-12-26T03:37:23Z",
+    "updatedAt": "2026-12-26T02:38:53Z",
     "createdAt": "2026-12-24T19:54:39Z",
     "defaultBranchRef": {
       "name": "main"
@@ -3063,7 +3063,7 @@
     "stargazerCount": 0,
     "forkCount": 0,
     "repositoryTopics": [],
-    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/gemini_crew",
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/GeminiCrew",
     "pages": {
       "enabled": false
     },
@@ -3541,7 +3541,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-24T10:27:00Z",
+    "pushedAt": "2026-12-25T10:37:02Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -3609,7 +3609,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-24T10:34:09Z",
+    "pushedAt": "2026-12-25T10:44:36Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -3643,7 +3643,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-24T10:22:25Z",
+    "pushedAt": "2026-12-25T10:31:40Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -3887,7 +3887,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-25T06:38:39Z",
+    "pushedAt": "2026-12-26T06:22:35Z",
     "updatedAt": "2026-12-19T01:01:32Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -4361,6 +4361,40 @@
     "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/moti",
     "pages": {
       "enabled": false
+    },
+    "latestRelease": null
+  },
+  {
+    "name": "MotionArena",
+    "nameWithOwner": "Harzva/MotionArena",
+    "url": "https://github.com/Harzva/MotionArena",
+    "description": "MotionArena v3.0 — Dynamic AI Game Benchmark, CodexRadar IQ Observatory, 9 BotStudio True Node Kernels, Dual-Track Human-vs-LLM PvE & Zero-Glue 60fps Video Factory",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-26T09:54:34Z",
+    "updatedAt": "2026-12-26T09:13:37Z",
+    "createdAt": "2026-12-26T09:13:06Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/MotionArena/",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/MotionArena",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/MotionArena/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "httpsEnforced": true
     },
     "latestRelease": null
   },
@@ -4845,10 +4879,10 @@
     "isArchived": false,
     "isFork": false,
     "primaryLanguage": {
-      "name": "HTML"
+      "name": "Python"
     },
-    "pushedAt": "2026-12-24T02:55:08Z",
-    "updatedAt": "2026-12-23T16:41:38Z",
+    "pushedAt": "2026-12-26T07:40:23Z",
+    "updatedAt": "2026-12-26T08:19:56Z",
     "createdAt": "2026-12-23T00:18:12Z",
     "defaultBranchRef": {
       "name": "main"
