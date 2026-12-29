@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generatedAt": "2026-12-28T11:29:26.354030+00:00",
+    "generatedAt": "2026-12-29T10:58:31.868814+00:00",
     "owner": "Harzva",
     "mode": "skills",
-    "publicRepositories": 186,
+    "publicRepositories": 187,
     "forks": 49,
-    "pages": 46,
+    "pages": 47,
     "releases": 29,
     "skills": 58,
     "artifacts": 91,
@@ -707,67 +707,78 @@
     ],
     "Pages and Live Demos": [
       {
-        "name": "Agent-Job-Interview",
-        "nameWithOwner": "Harzva/Agent-Job-Interview",
-        "url": "https://github.com/Harzva/Agent-Job-Interview",
-        "description": "Agent job interview roadmap and practice training suite.",
+        "name": "game-ddl",
+        "nameWithOwner": "Harzva/game-ddl",
+        "url": "https://github.com/Harzva/game-ddl",
+        "description": "Game DDL topic family mirror with esports, game versions, and Steam upcoming releases",
         "isPrivate": false,
         "isArchived": false,
         "isFork": false,
         "primaryLanguage": {
-          "name": "TypeScript"
+          "name": "JavaScript"
         },
-        "pushedAt": "2026-12-28T08:06:09Z",
-        "updatedAt": "2026-12-03T07:06:14Z",
-        "createdAt": "2026-05-12T09:49:47Z",
+        "pushedAt": "2026-12-29T09:55:15Z",
+        "updatedAt": "2026-11-10T10:16:45Z",
+        "createdAt": "2026-06-19T08:47:36Z",
         "defaultBranchRef": {
           "name": "main"
         },
-        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
-        "stargazerCount": 8,
+        "homepageUrl": "",
+        "stargazerCount": 0,
         "forkCount": 0,
         "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/game-ddl",
         "pages": {
           "enabled": true,
-          "url": "https://harzva.github.io/Agent-Job-Interview/",
-          "status": "built",
+          "url": "https://harzva.github.io/game-ddl/",
+          "status": null,
           "source": {
             "branch": "main",
-            "path": "/docs"
+            "path": "/"
           },
           "httpsEnforced": true
         },
         "latestRelease": null
       },
       {
-        "name": "ContextStudio",
-        "nameWithOwner": "Harzva/ContextStudio",
-        "url": "https://github.com/Harzva/ContextStudio",
-        "description": "把本机 Codex 和 Claude Code 的记录做成互动年报、分享图、文案和有声竖屏短片。搜索会话，整理工程，跨工具复用上下文。",
+        "name": "CodeModels",
+        "nameWithOwner": "Harzva/CodeModels",
+        "url": "https://github.com/Harzva/CodeModels",
+        "description": "Compile-Time AI, Runtime Pure Code — Open-source registry, air-gapped AST/sandbox verifier, and Apple M1 Max benchmark factory for zero-weight, zero-token AI code models.",
         "isPrivate": false,
         "isArchived": false,
         "isFork": false,
         "primaryLanguage": {
-          "name": "HTML"
+          "name": "Python"
         },
-        "pushedAt": "2026-12-28T07:07:51Z",
-        "updatedAt": "2026-12-28T05:35:52Z",
-        "createdAt": "2026-12-10T22:29:51Z",
+        "pushedAt": "2026-12-29T08:16:23Z",
+        "updatedAt": "2026-12-29T05:40:27Z",
+        "createdAt": "2026-12-29T05:37:44Z",
         "defaultBranchRef": {
           "name": "main"
         },
-        "homepageUrl": "https://harzva.github.io/ContextStudio/",
+        "homepageUrl": "https://harzva.github.io/CodeModels/",
         "stargazerCount": 0,
         "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/ContextStudio",
+        "repositoryTopics": [
+          "alphaevolve",
+          "apple-silicon",
+          "awesome-list",
+          "code-models",
+          "funsearch",
+          "interpretable-ml",
+          "program-synthesis",
+          "pure-python",
+          "symbolic-regression",
+          "zero-token"
+        ],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/CodeModels",
         "pages": {
           "enabled": true,
-          "url": "https://harzva.github.io/ContextStudio/",
-          "status": "built",
+          "url": "https://harzva.github.io/CodeModels/",
+          "status": null,
           "source": {
-            "branch": "gh-pages",
+            "branch": "main",
             "path": "/"
           },
           "httpsEnforced": true
@@ -785,7 +796,7 @@
         "primaryLanguage": {
           "name": "TypeScript"
         },
-        "pushedAt": "2026-12-28T07:07:47Z",
+        "pushedAt": "2026-12-29T07:30:06Z",
         "updatedAt": "2026-12-19T01:01:32Z",
         "createdAt": "2026-04-01T03:55:26Z",
         "defaultBranchRef": {
@@ -828,42 +839,68 @@
         }
       },
       {
-        "name": "superswarm",
-        "nameWithOwner": "Harzva/superswarm",
-        "url": "https://github.com/Harzva/superswarm",
-        "description": "SuperSwarm — 为你的 Antigravity Swarm 开启 +/++/+++ 狂暴模式 | 12 native capabilities maxed out, plus/pro/ultra/uncapped tiers, interactive 4-state cockpit & local board replay",
+        "name": "ContextStudio",
+        "nameWithOwner": "Harzva/ContextStudio",
+        "url": "https://github.com/Harzva/ContextStudio",
+        "description": "把本机 Codex 和 Claude Code 的记录做成互动年报、分享图、文案和有声竖屏短片。搜索会话，整理工程，跨工具复用上下文。",
         "isPrivate": false,
         "isArchived": false,
         "isFork": false,
         "primaryLanguage": {
-          "name": "Python"
+          "name": "HTML"
         },
-        "pushedAt": "2026-12-27T12:32:38Z",
-        "updatedAt": "2026-12-26T08:19:56Z",
-        "createdAt": "2026-12-23T00:18:12Z",
+        "pushedAt": "2026-12-29T01:52:08Z",
+        "updatedAt": "2026-12-28T05:35:52Z",
+        "createdAt": "2026-12-10T22:29:51Z",
         "defaultBranchRef": {
           "name": "main"
         },
-        "homepageUrl": "https://harzva.github.io/superswarm/",
+        "homepageUrl": "https://harzva.github.io/ContextStudio/",
         "stargazerCount": 0,
         "forkCount": 0,
-        "repositoryTopics": [
-          "agent-orchestration",
-          "ai-agents",
-          "antigravity",
-          "developer-tools",
-          "gemini",
-          "multi-agent",
-          "swarm"
-        ],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/superswarm",
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/ContextStudio",
         "pages": {
           "enabled": true,
-          "url": "https://harzva.github.io/superswarm/",
+          "url": "https://harzva.github.io/ContextStudio/",
+          "status": "built",
+          "source": {
+            "branch": "gh-pages",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "Agent-Job-Interview",
+        "nameWithOwner": "Harzva/Agent-Job-Interview",
+        "url": "https://github.com/Harzva/Agent-Job-Interview",
+        "description": "Agent job interview roadmap and practice training suite.",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "TypeScript"
+        },
+        "pushedAt": "2026-12-28T23:22:20Z",
+        "updatedAt": "2026-12-03T07:06:14Z",
+        "createdAt": "2026-05-12T09:49:47Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/Agent-Job-Interview/",
+        "stargazerCount": 8,
+        "forkCount": 0,
+        "repositoryTopics": [],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/Agent-Job-Interview/",
           "status": "built",
           "source": {
             "branch": "main",
-            "path": "/"
+            "path": "/docs"
           },
           "httpsEnforced": true
         },
@@ -880,7 +917,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-27T10:27:41Z",
+        "pushedAt": "2026-12-28T11:44:59Z",
         "updatedAt": "2026-11-12T12:26:19Z",
         "createdAt": "2026-05-14T09:29:34Z",
         "defaultBranchRef": {
@@ -914,7 +951,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-27T10:20:55Z",
+        "pushedAt": "2026-12-28T11:34:56Z",
         "updatedAt": "2026-11-12T12:15:33Z",
         "createdAt": "2026-05-14T09:29:39Z",
         "defaultBranchRef": {
@@ -948,7 +985,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-27T10:16:05Z",
+        "pushedAt": "2026-12-28T11:28:31Z",
         "updatedAt": "2026-11-12T12:07:09Z",
         "createdAt": "2026-05-14T09:27:13Z",
         "defaultBranchRef": {
@@ -963,6 +1000,48 @@
           "enabled": true,
           "url": "https://harzva.github.io/harzva-project-atlas/",
           "status": null,
+          "source": {
+            "branch": "main",
+            "path": "/"
+          },
+          "httpsEnforced": true
+        },
+        "latestRelease": null
+      },
+      {
+        "name": "superswarm",
+        "nameWithOwner": "Harzva/superswarm",
+        "url": "https://github.com/Harzva/superswarm",
+        "description": "SuperSwarm — 为你的 Antigravity Swarm 开启 +/++/+++ 狂暴模式 | 12 native capabilities maxed out, plus/pro/ultra/uncapped tiers, interactive 4-state cockpit & local board replay",
+        "isPrivate": false,
+        "isArchived": false,
+        "isFork": false,
+        "primaryLanguage": {
+          "name": "Python"
+        },
+        "pushedAt": "2026-12-27T12:32:38Z",
+        "updatedAt": "2026-12-26T08:19:56Z",
+        "createdAt": "2026-12-23T00:18:12Z",
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "homepageUrl": "https://harzva.github.io/superswarm/",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "repositoryTopics": [
+          "agent-orchestration",
+          "ai-agents",
+          "antigravity",
+          "developer-tools",
+          "gemini",
+          "multi-agent",
+          "swarm"
+        ],
+        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/superswarm",
+        "pages": {
+          "enabled": true,
+          "url": "https://harzva.github.io/superswarm/",
+          "status": "built",
           "source": {
             "branch": "main",
             "path": "/"
@@ -1257,40 +1336,6 @@
         "pages": {
           "enabled": true,
           "url": "https://harzva.github.io/mobilecore/",
-          "status": null,
-          "source": {
-            "branch": "main",
-            "path": "/"
-          },
-          "httpsEnforced": true
-        },
-        "latestRelease": null
-      },
-      {
-        "name": "game-ddl",
-        "nameWithOwner": "Harzva/game-ddl",
-        "url": "https://github.com/Harzva/game-ddl",
-        "description": "Game DDL topic family mirror with esports, game versions, and Steam upcoming releases",
-        "isPrivate": false,
-        "isArchived": false,
-        "isFork": false,
-        "primaryLanguage": {
-          "name": "JavaScript"
-        },
-        "pushedAt": "2026-12-22T09:26:18Z",
-        "updatedAt": "2026-11-10T10:16:45Z",
-        "createdAt": "2026-06-19T08:47:36Z",
-        "defaultBranchRef": {
-          "name": "main"
-        },
-        "homepageUrl": "",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "repositoryTopics": [],
-        "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/game-ddl",
-        "pages": {
-          "enabled": true,
-          "url": "https://harzva.github.io/game-ddl/",
           "status": null,
           "source": {
             "branch": "main",
@@ -2533,7 +2578,7 @@
         "primaryLanguage": {
           "name": "Python"
         },
-        "pushedAt": "2026-12-27T10:16:58Z",
+        "pushedAt": "2026-12-28T11:29:27Z",
         "updatedAt": "2026-11-12T12:09:21Z",
         "createdAt": "2026-05-14T09:29:45Z",
         "defaultBranchRef": {
@@ -2867,7 +2912,7 @@
               "name": "appcast.xml",
               "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
               "size": 1071,
-              "downloadCount": 16,
+              "downloadCount": 19,
               "contentType": "application/octet-stream"
             },
             {
@@ -3464,7 +3509,7 @@
               "name": "dsh-cli-store-0.3.0.tgz",
               "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
               "size": 24798,
-              "downloadCount": 6484,
+              "downloadCount": 6504,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3512,7 +3557,7 @@
               "name": "dsh-agent-project-sync-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
               "size": 14057,
-              "downloadCount": 6691,
+              "downloadCount": 6711,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3602,7 +3647,7 @@
               "name": "dsh-control-plane-0.1.0.tgz",
               "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
               "size": 106806,
-              "downloadCount": 5804,
+              "downloadCount": 5824,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3723,7 +3768,7 @@
               "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
               "size": 21023,
-              "downloadCount": 6732,
+              "downloadCount": 6753,
               "contentType": "application/x-gtar"
             }
           ]
@@ -3770,7 +3815,7 @@
               "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
               "size": 21393,
-              "downloadCount": 6193,
+              "downloadCount": 6213,
               "contentType": "application/x-gtar"
             }
           ]
@@ -4108,7 +4153,7 @@
               "name": "main-figure-site-v2.7.0.zip",
               "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
               "size": 4676658,
-              "downloadCount": 9,
+              "downloadCount": 10,
               "contentType": "application/zip"
             }
           ]
@@ -6783,7 +6828,7 @@
       "assetName": "dsh-agent-project-sync-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
       "size": 14057,
-      "downloadCount": 6691,
+      "downloadCount": 6711,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -6855,7 +6900,7 @@
       "assetName": "main-figure-site-v2.7.0.zip",
       "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
       "size": 4676658,
-      "downloadCount": 9,
+      "downloadCount": 10,
       "kind": "Archive",
       "functionCategory": "AI Agent Systems",
       "releaseName": "PAMI Skill Suites v2.7.0",
@@ -6891,7 +6936,7 @@
       "assetName": "dsh-cli-store-0.3.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
       "size": 24798,
-      "downloadCount": 6484,
+      "downloadCount": 6504,
       "kind": "Archive",
       "functionCategory": "CLI and Infrastructure",
       "releaseName": "dsh-cli-store v0.3.0",
@@ -7305,7 +7350,7 @@
       "assetName": "appcast.xml",
       "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
       "size": 1071,
-      "downloadCount": 16,
+      "downloadCount": 19,
       "kind": "Release Asset",
       "functionCategory": "Desktop Apps",
       "releaseName": "EdgeDeck v0.9.6",
@@ -7917,7 +7962,7 @@
       "assetName": "dsh-control-plane-0.1.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
       "size": 106806,
-      "downloadCount": 5804,
+      "downloadCount": 5824,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-control-plane v0.1.0",
@@ -7989,7 +8034,7 @@
       "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
       "size": 21023,
-      "downloadCount": 6732,
+      "downloadCount": 6753,
       "kind": "Archive",
       "functionCategory": "General Utilities",
       "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -8061,7 +8106,7 @@
       "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
       "size": 21393,
-      "downloadCount": 6193,
+      "downloadCount": 6213,
       "kind": "Archive",
       "functionCategory": "Learning and Knowledge",
       "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -8480,7 +8525,7 @@
         "assetName": "appcast.xml",
         "assetUrl": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
         "size": 1071,
-        "downloadCount": 16,
+        "downloadCount": 19,
         "kind": "Release Asset",
         "functionCategory": "Desktop Apps",
         "releaseName": "EdgeDeck v0.9.6",
@@ -8842,7 +8887,7 @@
         "assetName": "dsh-cli-store-0.3.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
         "size": 24798,
-        "downloadCount": 6484,
+        "downloadCount": 6504,
         "kind": "Archive",
         "functionCategory": "CLI and Infrastructure",
         "releaseName": "dsh-cli-store v0.3.0",
@@ -9114,7 +9159,7 @@
         "assetName": "dsh-agent-project-sync-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
         "size": 14057,
-        "downloadCount": 6691,
+        "downloadCount": 6711,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "dsh-agent-project-sync v0.1.0",
@@ -9186,7 +9231,7 @@
         "assetName": "main-figure-site-v2.7.0.zip",
         "assetUrl": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
         "size": 4676658,
-        "downloadCount": 9,
+        "downloadCount": 10,
         "kind": "Archive",
         "functionCategory": "AI Agent Systems",
         "releaseName": "PAMI Skill Suites v2.7.0",
@@ -9224,7 +9269,7 @@
         "assetName": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
         "size": 21393,
-        "downloadCount": 6193,
+        "downloadCount": 6213,
         "kind": "Archive",
         "functionCategory": "Learning and Knowledge",
         "releaseName": "dsh-obsidian v0.1.0-alpha.0",
@@ -9766,7 +9811,7 @@
         "assetName": "dsh-control-plane-0.1.0.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
         "size": 106806,
-        "downloadCount": 5804,
+        "downloadCount": 5824,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-control-plane v0.1.0",
@@ -9802,7 +9847,7 @@
         "assetName": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "assetUrl": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
         "size": 21023,
-        "downloadCount": 6732,
+        "downloadCount": 6753,
         "kind": "Archive",
         "functionCategory": "General Utilities",
         "releaseName": "dsh-uvm v0.1.0-alpha.1",
@@ -9825,7 +9870,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-28T08:06:09Z",
+      "pushedAt": "2026-12-28T23:22:20Z",
       "updatedAt": "2026-12-03T07:06:14Z",
       "createdAt": "2026-05-12T09:49:47Z",
       "defaultBranchRef": {
@@ -10520,6 +10565,51 @@
       "latestRelease": null
     },
     {
+      "name": "CodeModels",
+      "nameWithOwner": "Harzva/CodeModels",
+      "url": "https://github.com/Harzva/CodeModels",
+      "description": "Compile-Time AI, Runtime Pure Code — Open-source registry, air-gapped AST/sandbox verifier, and Apple M1 Max benchmark factory for zero-weight, zero-token AI code models.",
+      "isPrivate": false,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Python"
+      },
+      "pushedAt": "2026-12-29T08:16:23Z",
+      "updatedAt": "2026-12-29T05:40:27Z",
+      "createdAt": "2026-12-29T05:37:44Z",
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "homepageUrl": "https://harzva.github.io/CodeModels/",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "repositoryTopics": [
+        "alphaevolve",
+        "apple-silicon",
+        "awesome-list",
+        "code-models",
+        "funsearch",
+        "interpretable-ml",
+        "program-synthesis",
+        "pure-python",
+        "symbolic-regression",
+        "zero-token"
+      ],
+      "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/CodeModels",
+      "pages": {
+        "enabled": true,
+        "url": "https://harzva.github.io/CodeModels/",
+        "status": null,
+        "source": {
+          "branch": "main",
+          "path": "/"
+        },
+        "httpsEnforced": true
+      },
+      "latestRelease": null
+    },
+    {
       "name": "context-wrapped",
       "nameWithOwner": "Harzva/context-wrapped",
       "url": "https://github.com/Harzva/context-wrapped",
@@ -10587,7 +10677,7 @@
       "primaryLanguage": {
         "name": "HTML"
       },
-      "pushedAt": "2026-12-28T07:07:51Z",
+      "pushedAt": "2026-12-29T01:52:08Z",
       "updatedAt": "2026-12-28T05:35:52Z",
       "createdAt": "2026-12-10T22:29:51Z",
       "defaultBranchRef": {
@@ -10837,7 +10927,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 16,
+            "downloadCount": 19,
             "contentType": "application/octet-stream"
           },
           {
@@ -10909,7 +10999,7 @@
       "primaryLanguage": {
         "name": "JavaScript"
       },
-      "pushedAt": "2026-12-22T09:26:18Z",
+      "pushedAt": "2026-12-29T09:55:15Z",
       "updatedAt": "2026-11-10T10:16:45Z",
       "createdAt": "2026-06-19T08:47:36Z",
       "defaultBranchRef": {
@@ -11106,7 +11196,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-27T10:20:55Z",
+      "pushedAt": "2026-12-28T11:34:56Z",
       "updatedAt": "2026-11-12T12:15:33Z",
       "createdAt": "2026-05-14T09:29:39Z",
       "defaultBranchRef": {
@@ -11140,7 +11230,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-27T10:16:05Z",
+      "pushedAt": "2026-12-28T11:28:31Z",
       "updatedAt": "2026-11-12T12:07:09Z",
       "createdAt": "2026-05-14T09:27:13Z",
       "defaultBranchRef": {
@@ -11174,7 +11264,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-27T10:27:41Z",
+      "pushedAt": "2026-12-28T11:44:59Z",
       "updatedAt": "2026-11-12T12:26:19Z",
       "createdAt": "2026-05-14T09:29:34Z",
       "defaultBranchRef": {
@@ -11208,7 +11298,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-27T10:16:58Z",
+      "pushedAt": "2026-12-28T11:29:27Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -11359,7 +11449,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-28T07:07:47Z",
+      "pushedAt": "2026-12-29T07:30:06Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -11674,7 +11764,7 @@
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           }
         ]
@@ -12637,7 +12727,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6691,
+            "downloadCount": 6711,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12682,7 +12772,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6484,
+            "downloadCount": 6504,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12727,7 +12817,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5804,
+            "downloadCount": 5824,
             "contentType": "application/x-gtar"
           }
         ]
@@ -12986,7 +13076,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 6193,
+            "downloadCount": 6213,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13076,7 +13166,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6732,
+            "downloadCount": 6753,
             "contentType": "application/x-gtar"
           }
         ]
@@ -13230,7 +13320,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 16,
+            "downloadCount": 19,
             "contentType": "application/octet-stream"
           },
           {
@@ -13446,7 +13536,7 @@
       "primaryLanguage": {
         "name": "TypeScript"
       },
-      "pushedAt": "2026-12-28T07:07:47Z",
+      "pushedAt": "2026-12-29T07:30:06Z",
       "updatedAt": "2026-12-19T01:01:32Z",
       "createdAt": "2026-04-01T03:55:26Z",
       "defaultBranchRef": {
@@ -13697,7 +13787,7 @@
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           }
         ]
@@ -14387,7 +14477,7 @@
             "name": "dsh-agent-project-sync-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-agent-project-sync/releases/download/v0.1.0/dsh-agent-project-sync-0.1.0.tgz",
             "size": 14057,
-            "downloadCount": 6691,
+            "downloadCount": 6711,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14432,7 +14522,7 @@
             "name": "dsh-cli-store-0.3.0.tgz",
             "url": "https://github.com/Harzva/dsh-cli-store/releases/download/v0.3.0/dsh-cli-store-0.3.0.tgz",
             "size": 24798,
-            "downloadCount": 6484,
+            "downloadCount": 6504,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14477,7 +14567,7 @@
             "name": "dsh-control-plane-0.1.0.tgz",
             "url": "https://github.com/Harzva/dsh-control-plane/releases/download/v0.1.0/dsh-control-plane-0.1.0.tgz",
             "size": 106806,
-            "downloadCount": 5804,
+            "downloadCount": 5824,
             "contentType": "application/x-gtar"
           }
         ]
@@ -14721,7 +14811,7 @@
             "name": "harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "url": "https://github.com/Harzva/dsh-obsidian/releases/download/v0.1.0-alpha.0/harness-flow-dsh-obsidian-0.1.0-alpha.0.tgz",
             "size": 21393,
-            "downloadCount": 6193,
+            "downloadCount": 6213,
             "contentType": "application/x-gtar"
           }
         ]
@@ -15069,7 +15159,7 @@
             "name": "harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "url": "https://github.com/Harzva/dsh-uvm/releases/download/v0.1.0-alpha.1/harness-flow-dsh-uvm-0.1.0-alpha.1.tgz",
             "size": 21023,
-            "downloadCount": 6732,
+            "downloadCount": 6753,
             "contentType": "application/x-gtar"
           }
         ]
@@ -15206,7 +15296,7 @@
             "name": "appcast.xml",
             "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
             "size": 1071,
-            "downloadCount": 16,
+            "downloadCount": 19,
             "contentType": "application/octet-stream"
           },
           {
@@ -15496,7 +15586,7 @@
       "primaryLanguage": {
         "name": "Python"
       },
-      "pushedAt": "2026-12-27T10:16:58Z",
+      "pushedAt": "2026-12-28T11:29:27Z",
       "updatedAt": "2026-11-12T12:09:21Z",
       "createdAt": "2026-05-14T09:29:45Z",
       "defaultBranchRef": {
@@ -15707,7 +15797,7 @@
             "name": "main-figure-site-v2.7.0.zip",
             "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
             "size": 4676658,
-            "downloadCount": 9,
+            "downloadCount": 10,
             "contentType": "application/zip"
           }
         ]
